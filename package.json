@@ -1,0 +1,30 @@
+{
+  "name": "nightingale",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nightingale: an open-source, offline, AI-free writing assistant.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "demo": "tsx scripts/demo.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build:extension": "npm run build -w @nightingale/extension",
+    "eval": "tsx bench/eval.ts",
+    "bench:spelling": "tsx bench/spelling.ts"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "harper.js": "^3.2.0"
+  }
+}

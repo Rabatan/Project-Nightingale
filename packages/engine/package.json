@@ -1,0 +1,12 @@
+{
+  "name": "@nightingale/engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {
+    "@nightingale/core": "*",
+    "wordlist-english": "^1.2.1"
+  }
+}

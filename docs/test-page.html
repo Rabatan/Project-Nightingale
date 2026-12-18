@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Nightingale test page</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 16px; }
+  textarea, .rich { width: 100%; min-height: 140px; font: inherit; padding: 12px; border: 1px solid #ccc; border-radius: 8px; box-sizing: border-box; }
+  .rich { outline: none; } .rich:focus { border-color: #888; }
+</style></head>
+<body>
+  <h1>Nightingale test page</h1>
+  <p>Click into a box. Mistakes get underlined; click an underlined word to see fixes.</p>
+  <h2>Plain text box</h2>
+  <textarea>their is a speling mistake  here and and he go to school. i ate a apple.</textarea>
+  <h2>Rich editor (like Gmail)</h2>
+  <div class="rich" id="rich" contenteditable="true"><div>Hi <b>Sam</b>,</div><div>i could of sent the report sooner , due to the fact that the data was <i>late</i>.</div><div>Its a good idea to recieve it on time.</div></div>
+</body>
+</html>

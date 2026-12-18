@@ -1,0 +1,55 @@
+.ng-mirror {
+  position: absolute;
+  pointer-events: none;
+  color: transparent !important;
+  overflow: hidden;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  box-sizing: border-box;
+  z-index: 2147483646;
+  background: transparent !important;
+  border-color: transparent !important;
+}
+.ng-mark {
+  text-decoration: underline wavy;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  text-decoration-skip-ink: none;
+}
+.ng-spelling, .ng-grammar { text-decoration-color: #d9534f; }
+.ng-mechanics { text-decoration-color: #e8a33d; }
+.ng-clarity, .ng-style, .ng-tone, .ng-other { text-decoration-color: #4a7fd6; }
+
+.ng-card {
+  position: absolute;
+  z-index: 2147483647;
+  min-width: 220px;
+  max-width: 320px;
+  padding: 10px 12px;
+  background: #fff;
+  color: #1f1f1f;
+  border: 1px solid #e3e3e3;
+  border-radius: 10px;
+  box-shadow: 0 6px 24px rgba(0,0,0,.12);
+  font: 13px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.ng-card .ng-cat { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: #888; }
+.ng-card .ng-msg { margin: 4px 0 8px; }
+.ng-card .ng-fix {
+  display: inline-block; margin: 0 6px 6px 0; padding: 3px 10px;
+  border: 0; border-radius: 6px; background: #2e7d4f; color: #fff;
+  font: inherit; cursor: pointer;
+}
+.ng-card .ng-fix:hover { background: #25663f; }
+.ng-card .ng-actions { display: flex; gap: 12px; margin-top: 2px; }
+.ng-card .ng-link { border: 0; background: none; padding: 0; color: #666; font: inherit; font-size: 12px; cursor: pointer; }
+.ng-card .ng-link:hover { color: #111; text-decoration: underline; }
+
+/* Rich editors: underlines drawn with the CSS Custom Highlight API (no DOM changes). */
+::highlight(ng-spelling), ::highlight(ng-grammar) { text-decoration: underline wavy #d9534f; text-decoration-skip-ink: none; }
+::highlight(ng-mechanics) { text-decoration: underline wavy #e8a33d; text-decoration-skip-ink: none; }
+::highlight(ng-clarity), ::highlight(ng-style), ::highlight(ng-tone), ::highlight(ng-other) { text-decoration: underline wavy #4a7fd6; text-decoration-skip-ink: none; }
+
+/* Only the best fix is the solid button; the others are outlined. */
+.ng-card .ng-fix ~ .ng-fix { background: #fff; color: #2e7d4f; box-shadow: inset 0 0 0 1.5px #2e7d4f; }
+.ng-card .ng-fix ~ .ng-fix:hover { background: #eef6f1; }

@@ -1,0 +1,22 @@
+Nightingale
+Copyright 2026 Muhammad Safwan
+
+This product includes software developed by others:
+
+Harper (harper.js) — https://github.com/Automattic/harper
+Copyright Automattic and Harper contributors.
+Licensed under the Apache License, Version 2.0.
+Used as a temporary grammar and spelling detector. "Harper" is a name of its
+authors; Nightingale is not affiliated with or endorsed by Automattic.
+
+SCOWL (Spell Checker Oriented Word Lists), via the wordlist-english package
+Copyright 2000-2016 by Kevin Atkinson, and the other copyright holders
+named in node_modules/wordlist-english/Copyright.
+Permission to use, copy, modify, distribute and sell these word lists, the
+associated scripts, the output created from the scripts, and its
+documentation for any purpose is hereby granted without fee, provided that
+the above copyright notice appears in all copies and that both that
+copyright notice and this permission notice appear in supporting
+documentation. Kevin Atkinson makes no representations about the
+suitability of this array for any purpose. It is provided "as is" without
+express or implied warranty.

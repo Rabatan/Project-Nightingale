@@ -1,0 +1,20 @@
+{"text": "their is a speling mistake here.", "expect": [{"original": "their", "fix": "There"}, {"original": "speling", "fix": "spelling"}], "tags": ["spelling", "confused-words"]}
+{"text": "He go to school every day.", "expect": [{"original": "go", "fix": "goes"}], "tags": ["agreement"]}
+{"text": "I ate a apple and an banana.", "expect": [{"original": "a", "fix": "an"}, {"original": "an", "fix": "a"}], "tags": ["articles"]}
+{"text": "It was the the best day.", "expect": [{"original": " the", "fix": ""}], "tags": ["repetition"]}
+{"text": "I could of won the game.", "expect": [{"original": "could of", "fix": "could have"}], "tags": ["common-errors"]}
+{"text": "Thanks alot for the help.", "expect": [{"original": "alot", "fix": "a lot"}], "tags": ["common-errors"]}
+{"text": "Its a good day to go out.", "expect": [{"original": "Its a", "fix": "It's a"}], "tags": ["confused-words"]}
+{"text": "This is better then that.", "expect": [{"original": "better then", "fix": "better than"}], "tags": ["confused-words"]}
+{"text": "Hello , world.", "expect": [{"original": " ", "fix": ""}], "tags": ["punctuation"]}
+{"text": "Red,green and blue are colors.", "expect": [{"original": ",", "fix": ", "}], "tags": ["punctuation"]}
+{"text": "Then i went home.", "expect": [{"original": "i", "fix": "I"}], "tags": ["capitalization"]}
+{"text": "we left early.", "expect": [{"original": "we", "fix": "We"}], "tags": ["capitalization"]}
+{"text": "I will recieve the parcel tomorrow.", "expect": [{"original": "recieve", "fix": "receive"}], "tags": ["spelling"]}
+{"text": "It is definately true.", "expect": [{"original": "definately", "fix": "definitely"}], "tags": ["spelling"]}
+{"text": "We met in order to plan the trip.", "expect": [{"original": "in order to", "fix": "to"}], "tags": ["wordy"]}
+{"text": "Wow!! That was fast.", "expect": [{"original": "!!", "fix": "!"}], "tags": ["punctuation"]}
+{"text": "She had had enough of it.", "expect": [], "tags": ["no-false-alarm"]}
+{"text": "It costs 1,000 dollars at 10:30 in the U.S. and e.g. here.", "expect": [], "tags": ["no-false-alarm", "numbers", "abbreviations"]}
+{"text": "Safwan emailed NASA about the iPhone app at https://example.com today.", "expect": [], "tags": ["no-false-alarm", "names", "urls"]}
+{"text": "I can't believe it's already December, isn't it?", "expect": [], "tags": ["no-false-alarm", "contractions"]}

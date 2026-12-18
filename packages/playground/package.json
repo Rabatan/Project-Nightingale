@@ -1,0 +1,16 @@
+{
+  "name": "@nightingale/playground",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@nightingale/core": "*",
+    "@nightingale/library": "*",
+    "@nightingale/adapter-harper": "*",
+    "harper.js": "^3.2.0",
+    "@nightingale/engine": "*"
+  }
+}

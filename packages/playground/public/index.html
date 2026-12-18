@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nightingale playground</title>
+<meta name="claude:search" content="A live playground for Nightingale, an open-source, offline, AI-free grammar and spelling checker. Type or paste text in the editor and mistakes are underlined; click one to see fixes, or fix everything at once. A clean map-legend style layout with an editor and an issue panel, like a private Grammarly alternative.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--sea:light-dark(#bfe3ee,#123544);--ink:light-dark(#13242e,#e6efe9);--soft:light-dark(#4e5f66,#9fb3b8);--line:light-dark(#d9dccb,#22404d);--card:light-dark(#ffffff,#132a35);--acc:#d6127e;--brown:#a8551b;--red:#d43b3b;--amber:#d98a12;--blue:#2f6fd0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;cursor:pointer}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--sea);border-bottom:2px solid var(--brown)}
+header .in{max-width:1240px;margin:0 auto;padding:22px 20px 18px;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between}
+h1{margin:0;font-weight:800;font-size:clamp(32px,5vw,46px);line-height:1.05}
+header p{margin:0;color:var(--soft);max-width:60ch}
+</style>
+<header><div class="in">
+  <h1>Nightingale</h1>
+  <p>Open-source writing assistant. Runs entirely in your browser: no AI, no server, your text never leaves this page.</p>
+</div></header>
+
+<style>
+main{max-width:1240px;margin:0 auto;padding:20px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+.ed{position:relative;background:var(--card);border:1.5px solid var(--line);border-radius:12px}
+.ed textarea,.ed .mir{display:block;width:100%;min-height:52vh;margin:0;padding:22px 24px;border:0;font:18px/1.75 Overpass,system-ui,sans-serif;letter-spacing:0;white-space:pre-wrap;overflow-wrap:break-word;tab-size:4}
+.ed textarea{position:relative;z-index:1;background:transparent;color:var(--ink);resize:vertical;border-radius:12px;outline-offset:-3px}
+.ed .mir{position:absolute;inset:0;color:transparent;pointer-events:none;overflow:hidden}
+.mk{text-decoration:underline wavy;text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-skip-ink:none;border-radius:3px}
+.mk.spelling,.mk.grammar{text-decoration-color:var(--red)}
+.mk.mechanics{text-decoration-color:var(--amber)}
+.mk.clarity,.mk.style,.mk.tone,.mk.other{text-decoration-color:var(--blue)}
+.mk.on{background:color-mix(in srgb,var(--acc) 16%,transparent)}
+.status{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;color:var(--soft);font-size:14px}
+.status b{color:var(--ink)}
+.sample{font-size:13px;color:var(--soft)}
+</style>
+<main>
+<section class="ed-wrap" aria-label="Editor">
+  <div class="ed">
+    <div class="mir" id="mir" aria-hidden="true"></div>
+    <textarea id="txt" spellcheck="false" aria-label="Your text">their is alot of speling mistakes  here and and he go to school , i think. Due to the fact that it rained,we could of left early.The report was written by Sam. Its a good idea to recieve feedback irregardless!!
+
+Nightingale checks spelling, grammar, punctuation and clarity locally. Try typing a sentence with a error in it.</textarea>
+  </div>
+  <div class="status">
+    <span id="st-state">Loading the engine…</span>
+    <span><b id="st-words">0</b> words</span>
+    <span>last check <b id="st-ms">–</b> ms</span>
+    <span class="sample">Sample text, replace it with your own.</span>
+  </div>
+</section>
+
+<style>
+aside{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:18px;align-self:start;position:sticky;top:16px}
+@media(max-width:860px){aside{position:static}}
+aside h2{margin:0 0 4px;font-size:22px;font-weight:800;line-height:1.1}
+.score{display:flex;align-items:baseline;gap:10px;margin:2px 0 12px}
+.score b{font-size:44px;font-weight:800;line-height:1;color:var(--acc)}
+.score span{color:var(--soft)}
+.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:14px}
+.legend div{border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:13px}
+.legend b{display:block;font-size:20px}
+.legend i{display:inline-block;width:18px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.read{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 0;margin-bottom:12px;font-size:14px;color:var(--soft)}
+.read b{color:var(--ink);font-size:18px}
+.fixall{width:100%;min-height:44px;border:0;border-radius:8px;background:var(--acc);color:#fff;font-weight:600;margin-bottom:12px}
+.fixall:disabled{opacity:.4;cursor:default}
+#list{list-style:none;margin:0;padding:0;display:grid;gap:8px;max-height:46vh;overflow:auto}
+#list li{border:1px solid var(--line);border-left:4px solid var(--c,var(--blue));border-radius:8px;padding:9px 10px;cursor:pointer}
+#list li.on{border-color:var(--acc);border-left-color:var(--acc)}
+#list .cat{font-size:12px;color:var(--soft)}
+#list .msg{font-size:14px;margin:2px 0 6px}
+#list .orig{text-decoration:line-through;color:var(--soft);margin-right:6px}
+.fx{min-height:32px;margin:0 6px 4px 0;padding:2px 12px;border:1.5px solid var(--ink);border-radius:6px;background:transparent;color:var(--ink);font-size:14px}
+.fx.p{background:var(--ink);color:var(--bg)}
+.ig{border:0;background:none;color:var(--soft);font-size:13px;padding:4px 2px}
+.empty{color:var(--soft);font-size:14px;padding:8px 0}
+</style>
+<aside aria-label="Issues">
+  <h2>Issues</h2>
+  <div class="score"><b id="count">–</b><span id="count-l">checking…</span></div>
+  <div class="legend">
+    <div><i style="background:var(--red)"></i>Correctness<b id="n-cor">0</b></div>
+    <div><i style="background:var(--amber)"></i>Mechanics<b id="n-mec">0</b></div>
+    <div><i style="background:var(--blue)"></i>Clarity<b id="n-cla">0</b></div>
+  </div>
+  <div class="read"><span>Readability <b id="rd-score">–</b> <span id="rd-label"></span></span><span id="rd-grade"></span></div>
+  <button class="fixall" id="fixall" disabled>Fix all</button>
+  <ul id="list"></ul>
+</aside>
+</main>
+
+<style>
+footer{max-width:1240px;margin:0 auto;padding:8px 20px 40px;color:var(--soft);font-size:14px}
+footer p{margin:4px 0}
+</style>
+<footer>
+  <p>Engine: Nightingale's own rule library and spelling engine (word lists from SCOWL by Kevin Atkinson), plus <a href="https://github.com/Automattic/harper">Harper</a> (Apache-2.0) for grammar, compiled to WebAssembly.</p>
+  <p>Spelling benchmark on 122 common misspellings (our own test list): Nightingale picks the right word first 95.9% of the time, Harper 82.0%.</p>
+  <p>Built by Muhammad Safwan. Apache-2.0.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
