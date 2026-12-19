@@ -10,6 +10,8 @@ Used as a temporary grammar and spelling detector. "Harper" is a name of its
 authors; Nightingale is not affiliated with or endorsed by Automattic.
 
 SCOWL (Spell Checker Oriented Word Lists), via the wordlist-english package
+(English and American lists, plus the British, Canadian and Australian lists
+for dialect spellings)
 Copyright 2000-2016 by Kevin Atkinson, and the other copyright holders
 named in node_modules/wordlist-english/Copyright.
 Permission to use, copy, modify, distribute and sell these word lists, the

@@ -88,6 +88,7 @@ export class SpellingChecker implements Checker {
       if (tier >= 70) score += 0.3;      // rare words only when nothing else fits
       if (c[0] !== key[0]) score += 0.3; // first letters are rarely mistyped
       if (c.length === 1 && key.length > 2) score += 1;
+      if (this.dict.isVariant(c)) score += VARIANT_PENALTY;
       if (score <= 2.6) scored.push({ word: c, score });
     }
     scored.sort((a, b) => a.score - b.score || a.word.localeCompare(b.word));
@@ -102,6 +103,9 @@ export class SpellingChecker implements Checker {
     return !!best && best.score <= 1.0 && (this.dict.tier(best.word) ?? 70) <= 35;
   }
 }
+
+/** Dialect spellings stay valid fixes but lose near-ties (up to ~1 edit) to the shared/US form. */
+const VARIANT_PENALTY = 0.9;
 
 function splitParts(t: Token): { text: string; start: number; end: number }[] {
   if (!t.text.includes("-")) return [{ text: t.text, start: t.start, end: t.end }];

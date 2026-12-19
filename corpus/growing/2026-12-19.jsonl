@@ -1,0 +1,44 @@
+{"text": "Dear parents, the Year 4 trip to the theatre has been cancelled because of a problem with the coach.", "expect": [], "tags": ["en-GB", "no-false-alarm", "dialect-spelling"]}
+{"text": "I travelled up to Edinburgh on Friday and learnt a lot about the city's history.", "expect": [], "tags": ["en-GB", "no-false-alarm", "dialect-spelling"]}
+{"text": "Mum says the new bakery in our neighbourhood is worth a visit, and the sausage rolls are a real favourite.", "expect": [], "tags": ["en-AU", "no-false-alarm", "dialect-spelling"]}
+{"text": "The community centre is hosting a neighbourhood barbecue on Saturday, so please bring a chair and your favourite recipe.", "expect": [], "tags": ["en-CA", "no-false-alarm", "dialect-spelling"]}
+{"text": "Councillors have voted to approve the new kerb and cycle lane on the High Street after analysing the traffic data.", "expect": [], "tags": ["en-GB", "no-false-alarm", "dialect-spelling"]}
+{"text": "Sorry I'm late, the tyre on my grey car went flat and I had to wait for the breakdown service.", "expect": [], "tags": ["en-GB", "no-false-alarm", "dialect-spelling"]}
+{"text": "Please find attached the updated catalogue and a cheque for the deposit, which I posted on Tuesday.", "expect": [], "tags": ["en-GB", "no-false-alarm", "dialect-spelling"]}
+{"text": "Parents, please organise your child's sports uniform early, as the uniform shop at the sports centre closes next week.", "expect": [], "tags": ["en-AU", "no-false-alarm", "dialect-spelling"]}
+{"text": "The theatre has recognised the work of its volunteers with a special award at last night's gala.", "expect": [], "tags": ["en-GB", "no-false-alarm", "dialect-spelling"]}
+{"text": "Mum and Dad travelled to the coast for a long weekend, but the ferry was cancelled because of the storm.", "expect": [], "tags": ["en-GB", "no-false-alarm", "dialect-spelling"]}
+{"text": "I'm sure the council will receive the planning application on time, but I beleive the deadline is Thursday.", "expect": [{"original": "beleive", "fix": "believe"}], "tags": ["en-GB", "spelling"]}
+{"text": "The new sports centre opens on Monday, and the staff are definately looking forward to welcoming everyone.", "expect": [{"original": "definately", "fix": "definitely"}], "tags": ["en-GB", "spelling"]}
+{"text": "Unfortunately the train was cancelled, so we had to walk the rest of the way, which was quite a wierd experience.", "expect": [{"original": "wierd", "fix": "weird"}], "tags": ["en-GB", "spelling"]}
+{"text": "The headteacher wrote to parents to say that the school will be closed untill the end of the week.", "expect": [{"original": "untill", "fix": "until"}], "tags": ["en-GB", "spelling"]}
+{"text": "The hotel has agreed to accomodate the extra guests in the new wing, which has a lovely view of the harbour.", "expect": [{"original": "accomodate", "fix": "accommodate"}], "tags": ["en-GB", "spelling"]}
+{"text": "My favourate colour has always been green.", "expect": [{"original": "favourate", "fix": "favourite"}], "tags": ["en-GB", "spelling", "dialect-spelling"]}
+{"text": "Our nieghbours have organised a street party for the jubilee.", "expect": [{"original": "nieghbours", "fix": "neighbours"}], "tags": ["en-GB", "spelling", "dialect-spelling"]}
+{"text": "The teacher praised his behavour during the school trip.", "expect": [{"original": "behavour", "fix": "behaviour"}], "tags": ["en-GB", "spelling", "dialect-spelling"]}
+{"text": "Dear parents, the annual sports day will be held on Saturday at the school ground, inshallah, so please arrive by eight.", "expect": [], "tags": ["en-PK", "no-false-alarm", "dialect-spelling"]}
+{"text": "We organised a small meeting in the committee room to discuss the Diwali programme and the budget for decorations.", "expect": [], "tags": ["en-IN", "no-false-alarm", "dialect-spelling"]}
+{"text": "The cheque for the tuition fee of two lakh rupees has been deposited at the head office in Lahore.", "expect": [], "tags": ["en-PK", "no-false-alarm", "dialect-spelling"]}
+{"text": "Could you please check whether the licence renewal for the shop is still valid before the end of this month?", "expect": [], "tags": ["en-IN", "no-false-alarm", "dialect-spelling"]}
+{"text": "Mummy has travelled to Karachi with the kids, and she will call us once she reaches home safely.", "expect": [], "tags": ["en-PK", "no-false-alarm"]}
+{"text": "Please remember that the centre will be closed on Eid, so the revised timings are on the notice board.", "expect": [], "tags": ["en-IN", "no-false-alarm", "dialect-spelling"]}
+{"text": "Mashallah, the children performed beautifully at the cultural evening, and the parents were very proud of them.", "expect": [], "tags": ["en-PK", "no-false-alarm"]}
+{"text": "Our favourite chai stall near the railway station serves the best masala tea in the whole neighbourhood.", "expect": [], "tags": ["en-IN", "no-false-alarm", "dialect-spelling"]}
+{"text": "The cricket match against the neighbouring school was postponed because of heavy rain last Sunday afternoon.", "expect": [], "tags": ["en-PK", "no-false-alarm"]}
+{"text": "Kindly organise the mehndi arrangements for my cousin's wedding and confirm the final programme with the caterer by Friday.", "expect": [], "tags": ["en-IN", "no-false-alarm", "dialect-spelling"]}
+{"text": "Please confirm that you have recieved the biryani order for the family dinner on Saturday evening.", "expect": [{"original": "recieved", "fix": "received"}], "tags": ["en-PK", "spelling"]}
+{"text": "The comittee has decided to hold the annual meeting in the community hall next month.", "expect": [{"original": "comittee", "fix": "committee"}], "tags": ["en-IN", "spelling"]}
+{"text": "Kindly send the revised adress of the office so that the courier can deliver the documents on time.", "expect": [{"original": "adress", "fix": "address"}], "tags": ["en-PK", "spelling"]}
+{"text": "We hope the Eid fair is a sucess, so please wear your kurta and help with the stalls.", "expect": [{"original": "sucess", "fix": "success"}], "tags": ["en-IN", "spelling"]}
+{"text": "Please wait untill the electricity is restored before you switch on the generator at home.", "expect": [{"original": "untill", "fix": "until"}], "tags": ["en-PK", "spelling"]}
+{"text": "We met for coffee at a cozy cafe near the station last Tuesday.", "expect": [], "tags": ["no-false-alarm", "loanwords"]}
+{"text": "Honestly, the film felt like pure deja vu, but in a good way.", "expect": [], "tags": ["no-false-alarm", "loanwords"]}
+{"text": "Our signature dessert is a light creme brulee topped with fresh raspberries and mint.", "expect": [], "tags": ["no-false-alarm", "loanwords"]}
+{"text": "Hi Anna, please find my updated resume attached, and let me know if you need anything else.", "expect": [], "tags": ["no-false-alarm", "loanwords"]}
+{"text": "The chef's souffle rose beautifully, though the center was a little underbaked.", "expect": [], "tags": ["no-false-alarm", "loanwords"]}
+{"text": "Her debut novel is a sharp, funny look at life in a small town.", "expect": [], "tags": ["no-false-alarm", "loanwords"]}
+{"text": "The speech was full of cliches, but the naive audience loved every word of it.", "expect": [], "tags": ["no-false-alarm", "loanwords"]}
+{"text": "My sister's fiance is a wonderful cook who makes the best pasta.", "expect": [], "tags": ["no-false-alarm", "loanwords"]}
+{"text": "The protege learned quickly, and by spring she was leading the whole research team.", "expect": [], "tags": ["no-false-alarm", "loanwords"]}
+{"text": "The hotel had a stunning facade, with marble columns and tall arched windows.", "expect": [], "tags": ["no-false-alarm", "loanwords"]}
+{"text": "For the entree I ordered the salmon, which came with a lemon puree.", "expect": [], "tags": ["no-false-alarm", "loanwords"]}

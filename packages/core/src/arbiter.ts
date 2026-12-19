@@ -28,7 +28,16 @@ const SEVERITY: Record<Category, number> = {
   spelling: 3, grammar: 3, mechanics: 2, clarity: 1, style: 1, tone: 1, other: 0,
 };
 
+// The engine only flags words missing from the dictionary, so on the very same span its
+// spelling fix outranks a Harper guess (Harper's own spelling is switched off, and its
+// word-choice rules can misfire on unknown words, e.g. "untill" → "distill").
+const engineSpellingWins = (a: Suggestion, b: Suggestion) =>
+  a.source === "engine" && a.category === "spelling" && b.source === "harper" &&
+  a.start === b.start && a.end === b.end;
+
 function beats(a: Suggestion, b: Suggestion, o: ArbiterOptions): boolean {
+  if (engineSpellingWins(a, b)) return true;
+  if (engineSpellingWins(b, a)) return false;
   const sa = SEVERITY[a.category], sb = SEVERITY[b.category];
   if (sa !== sb) return sa > sb;
   const pa = o.priority[a.source], pb = o.priority[b.source];
