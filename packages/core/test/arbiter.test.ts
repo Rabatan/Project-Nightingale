@@ -30,6 +30,20 @@ describe("arbitrate", () => {
     ]);
     expect(out.map((x) => x.category)).toEqual(["grammar"]);
   });
+  it("engine spelling beats harper on the exact same span", () => {
+    const out = arbitrate([
+      s({ start: 0, end: 6, source: "harper", category: "grammar" }),
+      s({ start: 0, end: 6, source: "engine", category: "spelling" }),
+    ]);
+    expect(out.map((x) => x.source)).toEqual(["engine"]);
+  });
+  it("harper still wins a wider overlapping span", () => {
+    const out = arbitrate([
+      s({ start: 0, end: 10, source: "harper", category: "grammar" }),
+      s({ start: 0, end: 6, source: "engine", category: "spelling" }),
+    ]);
+    expect(out.map((x) => x.source)).toEqual(["harper"]);
+  });
   it("drops low-confidence engine suggestions", () => {
     expect(arbitrate([s({ start: 0, end: 1, source: "engine", confidence: 0.5 })])).toEqual([]);
   });

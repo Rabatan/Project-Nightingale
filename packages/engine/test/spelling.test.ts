@@ -27,6 +27,21 @@ describe("spelling engine", () => {
     const q = new Pipeline({ checkers: [sc], userDictionary: ["nightingale", "houney"] });
     expect((await q.check("houney is great")).length).toBe(0);
   });
+  it("accepts British, Canadian and Australian spellings", async () => {
+    expect(await flagged("The organisers travelled to the theatre centre; my favourite colour is grey, and the cheque bounced."))
+      .toEqual([]);
+  });
+  it("accepts loanwords typed without accents", async () => {
+    expect(await flagged("We met at a cafe; her fiance ordered a souffle, then creme brulee, with deja vu.")).toEqual([]);
+  });
+  it("accepts common South Asian English words", async () => {
+    expect(await flagged("Bring chai, biryani and a kurta for the mehndi, inshallah.")).toEqual([]);
+  });
+  it("still catches typos, and offers dialect fixes", () => {
+    expect(sc.suggest("favourate")).toContain("favourite");
+    expect(sc.suggest("behavour")).toContain("behaviour");
+    expect(sc.suggest("colur")[0]).toBe("color"); // US form wins a tie with "colour"
+  });
   it("weights typing mistakes as cheap", () => {
     expect(typoDistance("teh", "the")).toBeLessThan(typoDistance("teh", "tea"));
     expect(typoDistance("untill", "until")).toBeLessThan(1);
