@@ -25,7 +25,7 @@ Every part speaks one format, the `Suggestion` type in `packages/core/src/types.
 | Package | What it is |
 |---|---|
 | `core` | Shared `Suggestion` format, tokenizer, arbiter, pipeline |
-| `library` | Nightingale's own rules: mechanics (`repeated-word`, `a-an`, `sentence-capital`, `extra-spaces`, `punctuation`, `lowercase-i`), grammar (`common-errors`), clarity and style (`wordy`, `long-sentence`, `passive`), plus a readability score |
+| `library` | Nightingale's own rules: mechanics (`repeated-word`, `a-an`, `sentence-capital`, `extra-spaces`, `punctuation`, `lowercase-i`), grammar (`common-errors`, `learner-phrases`, `did-past`), clarity and style (`wordy`, `long-sentence`, `passive`), plus a readability score |
 | `engine` | Nightingale's own spelling engine: SCOWL dictionary, trie search within two edits, typo-weighted ranking |
 | `adapter-harper` | Wraps [Harper](https://github.com/Automattic/harper) into the `Suggestion` format |
 | `extension` | Chrome extension (Manifest V3) that underlines mistakes in text boxes |

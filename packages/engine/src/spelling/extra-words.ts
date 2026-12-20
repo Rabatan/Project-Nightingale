@@ -10,6 +10,7 @@ export const EXTRA_WORDS: [number, string[]][] = [
     "chai", "masala", "biryani", "mehndi", "kurta", "kurtas", "salwar", "kameez", "dupatta", "dupattas",
     "paratha", "parathas", "roti", "rotis", "chapati", "chapatis", "pakora", "pakoras", "jalebi", "jalebis",
     "tandoori", "dhaba", "dhabas", "inshallah", "mashallah", "alhamdulillah", "assalamualaikum", "yaar",
+    "prepone", "prepones", "preponed", "preponing",
   ]],
   // Loanword parts usually typed without accents ("deja vu", "creme brulee").
   [60, ["deja", "vu", "creme", "brulee"]],

@@ -1,0 +1,48 @@
+{"text": "Yesterday we met in the conference room to discuss about the new project timeline with the client.", "expect": [{"original": "discuss about", "fix": "discuss"}], "tags": ["non-native", "en-PK", "en-IN", "redundant-preposition"]}
+{"text": "The committee discussed about the budget cuts for next year, but no final decision was made.", "expect": [{"original": "discussed about", "fix": "discussed"}], "tags": ["non-native", "en-PK", "en-IN", "redundant-preposition"]}
+{"text": "Please return back the signed contract to my office by Friday so we can proceed.", "expect": [{"original": "return back", "fix": "return"}], "tags": ["non-native", "en-PK", "en-IN", "redundancy"]}
+{"text": "After the meeting, the manager returned back to his desk and started writing the report.", "expect": [{"original": "returned back", "fix": "returned"}], "tags": ["non-native", "en-PK", "en-IN", "redundancy"]}
+{"text": "I am finding it hard to cope up with the workload since the new team joined last month.", "expect": [{"original": "cope up with", "fix": "cope with"}], "tags": ["non-native", "en-PK", "en-IN", "prepositions"]}
+{"text": "Many students from rural areas struggle to cope up with the pressure of the entrance exams.", "expect": [{"original": "cope up with", "fix": "cope with"}], "tags": ["non-native", "en-PK", "en-IN", "prepositions"]}
+{"text": "I have been working in this company since two years.", "expect": [{"original": "since two years", "fix": "for two years"}], "tags": ["non-native", "en-PK", "en-IN", "prepositions"]}
+{"text": "She has been living in Dubai since 3 months.", "expect": [{"original": "since 3 months", "fix": "for 3 months"}], "tags": ["non-native", "en-PK", "en-IN", "prepositions"]}
+{"text": "I think the new software is more better than the old one for managing our accounts.", "expect": [{"original": "more better", "fix": "better"}], "tags": ["non-native", "en-PK", "en-IN", "comparatives"]}
+{"text": "This method is more easier to follow, so I suggest we use it for the next assignment.", "expect": [{"original": "more easier", "fix": "easier"}], "tags": ["non-native", "en-PK", "en-IN", "comparatives"]}
+{"text": "Despite of the heavy rain, the team arrived at the site on time and finished the inspection.", "expect": [{"original": "Despite of", "fix": "Despite"}], "tags": ["non-native", "en-PK", "en-IN", "redundant-preposition"]}
+{"text": "We decided to go ahead with the plan despite of the risks mentioned in the report.", "expect": [{"original": "despite of", "fix": "despite"}], "tags": ["non-native", "en-PK", "en-IN", "redundant-preposition"]}
+{"text": "Dear Sir, I am agree with your suggestion about moving the meeting to Monday morning.", "expect": [{"original": "am agree", "fix": "agree"}], "tags": ["non-native", "en-PK", "en-IN", "verb-form"]}
+{"text": "We are agree that the deadline should be extended, so please send the updated schedule.", "expect": [{"original": "are agree", "fix": "agree"}], "tags": ["non-native", "en-PK", "en-IN", "verb-form"]}
+{"text": "In my essay, I want to emphasize on the role of teachers in building student confidence.", "expect": [{"original": "emphasize on", "fix": "emphasize"}], "tags": ["non-native", "en-PK", "en-IN", "redundant-preposition"]}
+{"text": "The professor emphasised on the importance of citing sources correctly in every assignment.", "expect": [{"original": "emphasised on", "fix": "emphasised"}], "tags": ["non-native", "en-PK", "en-IN", "redundant-preposition"]}
+{"text": "Sorry, I didn't went to the meeting because my bus was late.", "expect": [{"original": "didn't went", "fix": "didn't go"}], "tags": ["non-native", "en-PK", "en-IN", "verb-form"]}
+{"text": "She did not told me about the test.", "expect": [{"original": "did not told", "fix": "did not tell"}], "tags": ["non-native", "en-PK", "en-IN", "verb-form"]}
+{"text": "Did you saw my message about the invoice?", "expect": [{"original": "Did you saw", "fix": "Did you see"}], "tags": ["non-native", "en-PK", "en-IN", "verb-form"]}
+{"text": "He didn't came to the office today because of the strike.", "expect": [{"original": "didn't came", "fix": "didn't come"}], "tags": ["non-native", "en-PK", "en-IN", "verb-form"]}
+{"text": "Why did they took the files without asking?", "expect": [{"original": "did they took", "fix": "did they take"}], "tags": ["non-native", "en-PK", "en-IN", "verb-form"]}
+{"text": "She doesn't knew the answer, so she asked the teacher.", "expect": [{"original": "doesn't knew", "fix": "doesn't know"}], "tags": ["non-native", "en-PK", "en-IN", "verb-form"]}
+{"text": "One of my friend is coming to the wedding with me on Saturday.", "expect": [{"original": "One of my friend", "fix": "One of my friends"}], "tags": ["non-native", "en-PK", "en-IN", "agreement"]}
+{"text": "I think one of the student in my class cheated on the exam.", "expect": [{"original": "one of the student", "fix": "one of the students"}], "tags": ["non-native", "en-PK", "en-IN", "agreement"]}
+{"text": "Can you explain me how this formula works?", "expect": [{"original": "explain me", "fix": "explain to me"}], "tags": ["non-native", "en-PK", "en-IN", "prepositions"]}
+{"text": "Please explain us the reason for the delay.", "expect": [{"original": "explain us", "fix": "explain to us"}], "tags": ["non-native", "en-PK", "en-IN", "prepositions"]}
+{"text": "Kindly revert back and let me know the price.", "expect": [{"original": "revert back", "fix": "revert"}], "tags": ["non-native", "en-PK", "en-IN", "redundancy"]}
+{"text": "My mother was very angry on him because he broke the window.", "expect": [{"original": "angry on", "fix": "angry with"}], "tags": ["non-native", "en-PK", "en-IN", "prepositions"]}
+{"text": "She was angry on me for forgetting her birthday.", "expect": [{"original": "angry on", "fix": "angry with"}], "tags": ["non-native", "en-PK", "en-IN", "prepositions"]}
+{"text": "The food was cheap. In the other hand, the service was very slow.", "expect": [{"original": "In the other hand", "fix": "On the other hand"}], "tags": ["non-native", "en-PK", "en-IN", "prepositions"]}
+{"text": "I like the new job a lot. In the other hand, the salary is quite low.", "expect": [{"original": "In the other hand", "fix": "On the other hand"}], "tags": ["non-native", "en-PK", "en-IN", "prepositions"]}
+{"text": "The course comprises of five modules and one final exam.", "expect": [{"original": "comprises of", "fix": "comprises"}], "tags": ["non-native", "en-PK", "en-IN", "redundant-preposition"]}
+{"text": "The team comprises of ten engineers from different countries.", "expect": [{"original": "comprises of", "fix": "comprises"}], "tags": ["non-native", "en-PK", "en-IN", "redundant-preposition"]}
+{"text": "In your email, you mentioned about the new schedule.", "expect": [{"original": "mentioned about", "fix": "mentioned"}], "tags": ["non-native", "en-PK", "en-IN", "redundant-preposition"]}
+{"text": "The teacher mentioned about the homework but I forgot to write it down.", "expect": [{"original": "mentioned about", "fix": "mentioned"}], "tags": ["non-native", "en-PK", "en-IN", "redundant-preposition"]}
+{"text": "Sorry, can you repeat again? I did not hear you.", "expect": [{"original": "repeat again", "fix": "repeat"}], "tags": ["non-native", "en-PK", "en-IN", "redundancy"]}
+{"text": "We had a discussion about the new hiring policy yesterday.", "expect": [], "tags": ["non-native", "en-PK", "en-IN", "no-false-alarm"]}
+{"text": "Please return to the office by ten o'clock tomorrow.", "expect": [], "tags": ["non-native", "en-PK", "en-IN", "no-false-alarm"]}
+{"text": "She has coped with the stress very well since last March.", "expect": [], "tags": ["non-native", "en-PK", "en-IN", "no-false-alarm"]}
+{"text": "I have read the new rules, and the manager will explain them tomorrow.", "expect": [], "tags": ["non-native", "en-PK", "en-IN", "no-false-alarm"]}
+{"text": "Nobody could understand why she did not explain her decision clearly.", "expect": [], "tags": ["non-native", "en-PK", "en-IN", "no-false-alarm"]}
+{"text": "He is married with two kids and lives in Karachi.", "expect": [], "tags": ["non-native", "en-PK", "en-IN", "no-false-alarm"]}
+{"text": "I did not find the file you mentioned in the shared folder.", "expect": [], "tags": ["non-native", "en-PK", "en-IN", "no-false-alarm"]}
+{"text": "Did you go to the bank yesterday? I did, but it was closed.", "expect": [], "tags": ["non-native", "en-PK", "en-IN", "no-false-alarm"]}
+{"text": "Since three of the members were absent, we postponed the vote.", "expect": [], "tags": ["non-native", "en-PK", "en-IN", "no-false-alarm"]}
+{"text": "On the other hand, the new design is much better than the old one.", "expect": [], "tags": ["non-native", "en-PK", "en-IN", "no-false-alarm"]}
+{"text": "The company was founded in 2001, and it didn't grow much until 2010.", "expect": [], "tags": ["non-native", "en-PK", "en-IN", "no-false-alarm"]}
+{"text": "I am having lunch right now, so I will call you later.", "expect": [], "tags": ["non-native", "en-PK", "en-IN", "no-false-alarm"]}
