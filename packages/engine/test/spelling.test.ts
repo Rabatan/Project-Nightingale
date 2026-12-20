@@ -36,6 +36,7 @@ describe("spelling engine", () => {
   });
   it("accepts common South Asian English words", async () => {
     expect(await flagged("Bring chai, biryani and a kurta for the mehndi, inshallah.")).toEqual([]);
+    expect(await flagged("Can we prepone the meeting? It was preponed last week too.")).toEqual([]);
   });
   it("still catches typos, and offers dialect fixes", () => {
     expect(sc.suggest("favourate")).toContain("favourite");

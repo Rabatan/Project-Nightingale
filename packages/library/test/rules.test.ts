@@ -57,6 +57,47 @@ describe("new rules", () => {
   });
 });
 
+describe("learner phrases", () => {
+  it("drops redundant particles", async () => {
+    expect(await fixAll("Please return back the form.")).toBe("Please return the form.");
+    expect(await fixAll("Kindly revert back soon.")).toBe("Kindly revert soon.");
+    expect(await fixAll("She coped up with it.")).toBe("She coped with it.");
+    expect(await fixAll("He emphasised on quality.")).toBe("He emphasised quality.");
+    expect(await fixAll("You mentioned about the fee.")).toBe("You mentioned the fee.");
+    expect(await fixAll("Can you repeat again?")).toBe("Can you repeat?");
+  });
+  it("fixes prepositions and plurals", async () => {
+    expect(await fixAll("Can you explain me this?")).toBe("Can you explain to me this?");
+    expect(await fixAll("She was angry on him.")).toBe("She was angry with him.");
+    expect(await fixAll("It is cheap. In the other hand, it is slow.")).toBe("It is cheap. On the other hand, it is slow.");
+    expect(await fixAll("One of my friend called.")).toBe("One of my friends called.");
+  });
+  it("leaves correct look-alikes alone", async () => {
+    for (const t of [
+      "He finally got his back pay.", "We should return back issues to the shelf.",
+      "Please explain US trade policy.", "She was angry on her behalf.", "I was annoyed on Monday.",
+      "He mentioned about 20 problems.", "The warning is emphasized on the label.",
+      "She held a pen in one hand and a cup in the other hand.", "We tried again and again; it repeated again and again.",
+      "One of my friend's cars broke down.", "We had a discussion about it.",
+    ]) expect(await lib.check(t), t).toEqual([]);
+  });
+});
+
+describe("did + past", () => {
+  it("uses the base form after do/does/did", async () => {
+    expect(await fixAll("I didn't went there.")).toBe("I didn't go there.");
+    expect(await fixAll("She did not told me.")).toBe("She did not tell me.");
+    expect(await fixAll("Did you saw it?")).toBe("Did you see it?");
+    expect(await fixAll("He doesn't knew.")).toBe("He doesn't know.");
+  });
+  it("leaves correct uses alone", async () => {
+    for (const t of [
+      "Did you go home?", "They did not find it.", "The company was founded and did not grow.",
+      "Whatever she did went well.", "I did, and then I left.", "What they did made sense.",
+    ]) expect(await lib.check(t), t).toEqual([]);
+  });
+});
+
 import { readability, syllables } from "../src/index.js";
 describe("readability", () => {
   it("counts syllables roughly", () => {

@@ -7,6 +7,8 @@ export interface Phrase {
   /** Replacement; "$1" etc. refer to capture groups. Omit to flag without a fix. */
   fix?: string;
   why: string;
+  /** Match case exactly (default: ignore case). */
+  caseSensitive?: boolean;
 }
 
 /**
@@ -16,7 +18,7 @@ export interface Phrase {
 export function phraseRule(o: {
   id: string; category: Category; description: string; confidence: number; phrases: Phrase[];
 }): Rule {
-  const compiled = o.phrases.map((p) => ({ ...p, re: new RegExp(`(?<![\\p{L}'’])${p.find}(?![\\p{L}'’])`, "giu") }));
+  const compiled = o.phrases.map((p) => ({ ...p, re: new RegExp(`(?<![\\p{L}'’])${p.find}(?![\\p{L}'’])`, p.caseSensitive ? "gu" : "giu") }));
   return {
     id: o.id,
     category: o.category,
