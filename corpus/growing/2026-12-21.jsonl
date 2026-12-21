@@ -1,0 +1,56 @@
+{"text": "Hi Tom, I have 30 years and I just started working here.", "expect": [{"original": "I have 30 years", "fix": "I am 30 years old"}], "tags": ["non-native", "es", "false-friends"]}
+{"text": "Could you explain me how the new billing system works?", "expect": [{"original": "explain me", "fix": "explain to me"}], "tags": ["non-native", "es", "prepositions"]}
+{"text": "The final price depend of the number of hours you work.", "expect": [{"original": "depend of", "fix": "depends on"}], "tags": ["non-native", "es", "prepositions"]}
+{"text": "Please assist to the meeting on Thursday at 10 a.m.", "expect": [{"original": "assist to", "fix": "attend"}], "tags": ["non-native", "es", "false-friends"]}
+{"text": "The people is waiting in the lobby for the presentation.", "expect": [{"original": "people is", "fix": "people are"}], "tags": ["non-native", "es", "agreement"]}
+{"text": "I need some informations about the warranty for this laptop.", "expect": [{"original": "informations", "fix": "information"}], "tags": ["non-native", "es", "uncountable"]}
+{"text": "I am agree with your proposal, but we need more time to test it.", "expect": [{"original": "am agree", "fix": "agree"}], "tags": ["non-native", "es", "verb-form"]}
+{"text": "The team consist in five engineers and two designers.", "expect": [{"original": "consist in", "fix": "consists of"}], "tags": ["non-native", "es", "prepositions"]}
+{"text": "She entered in the room quietly before the presentation started.", "expect": [{"original": "entered in", "fix": "entered"}], "tags": ["non-native", "es", "prepositions"]}
+{"text": "The most of the students passed the exam last semester.", "expect": [{"original": "The most of", "fix": "Most of"}], "tags": ["non-native", "es", "articles"]}
+{"text": "I have been living in Chicago since two years.", "expect": [{"original": "since two years", "fix": "for two years"}], "tags": ["non-native", "es", "prepositions"]}
+{"text": "Thank you for your patience. We have some equipments ready for the demo on Monday.", "expect": [{"original": "equipments", "fix": "equipment"}], "tags": ["non-native", "zh", "uncountable"]}
+{"text": "Although the meeting ran late, but everyone stayed to finish the slides.", "expect": [{"original": "but"}], "tags": ["non-native", "zh", "conjunctions"]}
+{"text": "Because the deadline was close, so we worked through the weekend.", "expect": [{"original": "so"}], "tags": ["non-native", "zh", "conjunctions"]}
+{"text": "He don't have access to the shared drive yet, so please ask IT.", "expect": [{"original": "don't", "fix": "doesn't"}], "tags": ["non-native", "zh", "agreement"]}
+{"text": "I am an university student majoring in economics.", "expect": [{"original": "an", "fix": "a"}], "tags": ["non-native", "zh", "articles"]}
+{"text": "She is study hard for the IELTS exam this month.", "expect": [{"original": "is study", "fix": "is studying"}], "tags": ["non-native", "zh", "verb-form"]}
+{"text": "Could you borrow me your charger for the afternoon?", "expect": [{"original": "borrow me", "fix": "lend me"}], "tags": ["non-native", "zh", "word-choice"]}
+{"text": "Let's discuss about the budget during tomorrow's call.", "expect": [{"original": "discuss about", "fix": "discuss"}], "tags": ["non-native", "zh", "prepositions"]}
+{"text": "Please give me some advices on how to improve the proposal.", "expect": [{"original": "advices", "fix": "advice"}], "tags": ["non-native", "zh", "uncountable"]}
+{"text": "It is dark in the room, can you open the light?", "expect": [{"original": "open the light", "fix": "turn on the light"}], "tags": ["non-native", "zh", "word-choice"]}
+{"text": "I very like the new layout, it looks much cleaner.", "expect": [{"original": "very like", "fix": "really like"}], "tags": ["non-native", "zh", "word-choice"]}
+{"text": "The reason is because the price is too high for us.", "expect": [{"original": "because", "fix": "that"}], "tags": ["non-native", "zh", "conjunctions"]}
+{"text": "My roommate is very diligent; he always study late at night.", "expect": [{"original": "study", "fix": "studies"}], "tags": ["non-native", "zh", "agreement"]}
+{"text": "The students is ready for the exam tomorrow.", "expect": [{"original": "students is", "fix": "students are"}], "tags": ["non-native", "ar", "agreement"]}
+{"text": "My brother work at the hospital in Cairo.", "expect": [{"original": "work", "fix": "works"}], "tags": ["non-native", "ar", "agreement"]}
+{"text": "Each of the reports need a signature before Friday.", "expect": [{"original": "need", "fix": "needs"}], "tags": ["non-native", "ar", "agreement"]}
+{"text": "Thank you for the informations you sent me yesterday.", "expect": [{"original": "informations", "fix": "information"}], "tags": ["non-native", "ar", "uncountable"]}
+{"text": "We need more advices before we make the decision.", "expect": [{"original": "advices", "fix": "advice"}], "tags": ["non-native", "ar", "uncountable"]}
+{"text": "We ordered new furnitures for the office.", "expect": [{"original": "furnitures", "fix": "furniture"}], "tags": ["non-native", "ar", "uncountable"]}
+{"text": "We discussed about the new schedule in the meeting.", "expect": [{"original": "discussed about", "fix": "discussed"}], "tags": ["non-native", "ar", "prepositions"]}
+{"text": "She is married with a doctor from Jordan.", "expect": [{"original": "married with", "fix": "married to"}], "tags": ["non-native", "ar", "prepositions"]}
+{"text": "I have been waiting here since three years.", "expect": [{"original": "since three years", "fix": "for three years"}], "tags": ["non-native", "ar", "prepositions"]}
+{"text": "The life is hard for students who work at night.", "expect": [{"original": "The life", "fix": "Life"}], "tags": ["non-native", "ar", "articles"]}
+{"text": "I am student of computer science at the university.", "expect": [{"original": "am student", "fix": "am a student"}], "tags": ["non-native", "ar", "articles"]}
+{"text": "Yesterday I go to the bank to pay the bill.", "expect": [{"original": "go", "fix": "went"}], "tags": ["non-native", "ar", "verb-form"]}
+{"text": "This new method is more better than the old one.", "expect": [{"original": "more better", "fix": "better"}], "tags": ["non-native", "ar", "comparatives"]}
+{"text": "It depends on the weather, so we might move the picnic.", "expect": [], "tags": ["no-false-alarm", "es"]}
+{"text": "Most of the staff agreed with the new schedule.", "expect": [], "tags": ["no-false-alarm", "es"]}
+{"text": "I am 30 years old and I work in Madrid.", "expect": [], "tags": ["no-false-alarm", "es"]}
+{"text": "I have 30 years of experience in sales and marketing.", "expect": [], "tags": ["no-false-alarm", "es"]}
+{"text": "Could you explain this to me one more time?", "expect": [], "tags": ["no-false-alarm", "es"]}
+{"text": "The team consists of five engineers and two designers.", "expect": [], "tags": ["no-false-alarm", "es"]}
+{"text": "For him, happiness consists in small daily routines.", "expect": [], "tags": ["no-false-alarm", "es"]}
+{"text": "The figures were entered in the spreadsheet on Monday.", "expect": [], "tags": ["no-false-alarm", "es"]}
+{"text": "Although it rained, we went out.", "expect": [], "tags": ["no-false-alarm", "zh"]}
+{"text": "The research shows a clear trend.", "expect": [], "tags": ["no-false-alarm", "zh"]}
+{"text": "Because the deadline was close, we worked through the weekend.", "expect": [], "tags": ["no-false-alarm", "zh"]}
+{"text": "Could you lend me your charger for the afternoon?", "expect": [], "tags": ["no-false-alarm", "zh"]}
+{"text": "The equipment arrived on Monday, and the lab manager signed for it.", "expect": [], "tags": ["no-false-alarm", "zh"]}
+{"text": "We discussed the budget during the meeting.", "expect": [], "tags": ["no-false-alarm", "ar"]}
+{"text": "The information in this report is accurate.", "expect": [], "tags": ["no-false-alarm", "ar"]}
+{"text": "She is married to a doctor from Jordan.", "expect": [], "tags": ["no-false-alarm", "ar"]}
+{"text": "Married with two young children, she still finished her degree.", "expect": [], "tags": ["no-false-alarm", "ar"]}
+{"text": "I have worked here for three years.", "expect": [], "tags": ["no-false-alarm", "ar"]}
+{"text": "This method is better than the old one.", "expect": [], "tags": ["no-false-alarm", "ar"]}
