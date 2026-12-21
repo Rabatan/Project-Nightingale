@@ -98,6 +98,56 @@ describe("did + past", () => {
   });
 });
 
+describe("learner grammar (Arabic, Spanish, Chinese speakers)", () => {
+  it("fixes agreement", async () => {
+    expect(await fixAll("He always study late.")).toBe("He always studies late.");
+    expect(await fixAll("My brother work at a bank.")).toBe("My brother works at a bank.");
+    expect(await fixAll("Each of the reports need a signature.")).toBe("Each of the reports needs a signature.");
+    expect(await fixAll("The people is waiting.")).toBe("The people are waiting.");
+  });
+  it("fixes verb forms and tense", async () => {
+    expect(await fixAll("She is study hard.")).toBe("She is studying hard.");
+    expect(await fixAll("Yesterday I go to the bank.")).toBe("Yesterday I went to the bank.");
+    expect(await fixAll("I am agree with you.")).toBe("I agree with you.");
+    expect(await fixAll("I have 30 years and I work here.")).toBe("I am 30 years old and I work here.");
+  });
+  it("fixes prepositions and linking words", async () => {
+    expect(await fixAll("The price depend of the hours.")).toBe("The price depends on the hours.");
+    expect(await fixAll("We depend of you.")).toBe("We depend on you.");
+    expect(await fixAll("The team consist in five people.")).toBe("The team consists of five people.");
+    expect(await fixAll("I lived there since three years.")).toBe("I lived there for three years.");
+    expect(await fixAll("Although it rained, but we went out.")).toBe("Although it rained, we went out.");
+    expect(await fixAll("Because it was late, so we left.")).toBe("Because it was late, we left.");
+  });
+  it("fixes learner phrases", async () => {
+    expect(await fixAll("Please assist to the meeting.")).toBe("Please attend the meeting.");
+    expect(await fixAll("She entered in the room.")).toBe("She entered the room.");
+    expect(await fixAll("Could you borrow me your pen?")).toBe("Could you lend me your pen?");
+    expect(await fixAll("Can you open the light?")).toBe("Can you turn on the light?");
+    expect(await fixAll("I very like it.")).toBe("I really like it.");
+    expect(await fixAll("The reason is because it rained.")).toBe("The reason is that it rained.");
+    expect(await fixAll("The most of the staff left.")).toBe("Most of the staff left.");
+    expect(await fixAll("She is married with a doctor.")).toBe("She is married to a doctor.");
+    expect(await fixAll("The life is hard.")).toBe("Life is hard.");
+    expect(await fixAll("I am student of law.")).toBe("I am a student of law.");
+    expect(await fixAll("He is engineer at Siemens.")).toBe("He is an engineer at Siemens.");
+  });
+  it("leaves correct look-alikes alone", async () => {
+    for (const t of [
+      "Does he always study late?", "Let her go home.", "I insist that she study harder.", "We made him work late.",
+      "Did my brother work here?", "My sister and his brother live in Leeds.", "Her husband work permit expired.",
+      "Neither of the options works.", "They are study partners.", "It is work, not play.", "We are live on air now.",
+      "Happiness consists in small things.", "I have 30 years of experience.", "I have been here since two years ago.",
+      "Since three years had passed, they reopened the case.", "We are agreed on the plan.",
+      "Because he was late, so many people left.", "Because of the rain, so what?", "Although tired, she worked, but slowly.",
+      "He assisted the nurse.", "The data was entered in the system.", "Open the lights menu in settings.",
+      "It is very like him to say that.", "I very much like it.", "Make the most of the day.",
+      "She is married with two children.", "The life of a soldier is hard.", "He is student of the month.",
+      "Last week my team finished the project.",
+    ]) expect(await lib.check(t), t).toEqual([]);
+  });
+});
+
 import { readability, syllables } from "../src/index.js";
 describe("readability", () => {
   it("counts syllables roughly", () => {
