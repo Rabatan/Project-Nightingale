@@ -1,0 +1,7 @@
+On Windows, the installer writes its logs to C:\Users\dev\AppData\Local\Nightingale\logs. Thanks, @example-user, for catching the off-by-one error in the pagination logic. Look for the #breaking-change label on pull requests that touch the public API.
+
+The new --dry-run flag prints what would change without writing any files. Our tests finish in about 40 seconds on a typical laptop, i.e., well within the CI timeout. Many contributors use editor plugins, e.g., the Prettier and ESLint extensions for VS Code.
+
+The README lists the supported Node versions, starting with v20.11.0. Visit https://example.com/docs/setup?lang=en&platform=linux for the full installation guide. The parser now accepts trailing commas, so tests/fixtures/broken.json no longer triggers the error.
+
+The parseDocument() method returns a Promise that resolves to a Document object. The on-disk format stores a schema_version field, so bump it whenever the shape changes. The npm test command fails on main because of a timeout in the snapshot test.

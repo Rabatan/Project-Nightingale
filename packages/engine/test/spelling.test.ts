@@ -20,6 +20,9 @@ describe("spelling engine", () => {
     expect(await flagged("Safwan said NASA's iPhone can't open https://github.com/quasaar or a 5km gr8 run, isn't it?"))
       .toEqual([]);
   });
+  it("knows everyday software terms", async () => {
+    expect(await flagged("Run npm, rebase the fixup, then refactor the config on localhost.")).toEqual([]);
+  });
   it("flags unknown words even without a fix", async () => {
     expect(await flagged("this is xqzvbt here")).toEqual(["xqzvbt"]);
   });

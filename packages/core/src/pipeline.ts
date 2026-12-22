@@ -1,4 +1,5 @@
 import { arbitrate, DEFAULT_ARBITER, type ArbiterOptions } from "./arbiter.js";
+import { overlapsAny, protectedSpans } from "./protect.js";
 import { tokenize } from "./tokenize.js";
 import type { Checker, Suggestion } from "./types.js";
 
@@ -39,8 +40,11 @@ export class Pipeline {
         }
       }),
     );
+    const code = protectedSpans(text);
     const merged = results.flat().filter(
-      (s) => !(s.category === "spelling" && this.userDictionary.has(s.original.toLowerCase())),
+      (s) => !(s.category === "spelling" && this.userDictionary.has(s.original.toLowerCase())) &&
+        // URLs, file names, identifiers and other non-prose spans aren't checked as words.
+        !(s.scope !== "sentence" && overlapsAny(s, code)),
     );
     return arbitrate(merged, this.arbiter);
   }

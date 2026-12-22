@@ -12,6 +12,12 @@ export const EXTRA_WORDS: [number, string[]][] = [
     "tandoori", "dhaba", "dhabas", "inshallah", "mashallah", "alhamdulillah", "assalamualaikum", "yaar",
     "prepone", "prepones", "preponed", "preponing",
   ]],
+  // Everyday software terms (developer chat, READMEs, bug reports).
+  [50, [
+    "npm", "lockfile", "lockfiles", "rebase", "rebases", "rebased", "rebasing", "fixup", "fixups",
+    "config", "configs", "localhost", "stdout", "stderr", "stdin", "codebase", "codebases",
+    "refactor", "refactors", "refactored", "refactoring", "linter", "linters", "frontend", "backend",
+  ]],
   // Loanword parts usually typed without accents ("deja vu", "creme brulee").
   [60, ["deja", "vu", "creme", "brulee"]],
 ];

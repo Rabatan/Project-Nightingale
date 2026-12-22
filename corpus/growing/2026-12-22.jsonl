@@ -1,0 +1,38 @@
+{"text": "The parse_config() function return a dict, so the caller in config.py can read the keys directly.", "expect": [{"original": "return", "fix": "returns"}], "tags": ["technical", "agreement"]}
+{"text": "The CI logs from the nightly run shows a timeout in tests/test_auth.py, so we should rerun the suite.", "expect": [{"original": "shows", "fix": "show"}], "tags": ["technical", "agreement"]}
+{"text": "The v2.3 release notes say the CHANGELOG.md file lost it's table of contents.", "expect": [{"original": "it's", "fix": "its"}], "tags": ["technical", "confused-words"]}
+{"text": "The package is pinned to 4.1.0, and it's lockfile was regenerated on Monday.", "expect": [{"original": "it's", "fix": "its"}], "tags": ["technical", "confused-words"]}
+{"text": "I think your going to need to set NODE_ENV=production before running npm run build.", "expect": [{"original": "your", "fix": "you're"}], "tags": ["technical", "confused-words"]}
+{"text": "Once your done with the migration in db/0042_add_index.sql, merge the branch.", "expect": [{"original": "your", "fix": "you're"}], "tags": ["technical", "confused-words"]}
+{"text": "The new cache in src/cache.ts is faster then the old LRU implementation in src/lru.ts.", "expect": [{"original": "faster then", "fix": "faster than"}], "tags": ["technical", "confused-words"]}
+{"text": "Lint rules in .eslintrc.json are stricter then the defaults we used before.", "expect": [{"original": "stricter then", "fix": "stricter than"}], "tags": ["technical", "confused-words"]}
+{"text": "If you loose the connection during the upload to S3, the retry logic in uploader.ts will handle it.", "expect": [{"original": "loose", "fix": "lose"}], "tags": ["technical", "confused-words"]}
+{"text": "Make sure the staging DB doesn't loose its seed data when the containers restart.", "expect": [{"original": "loose", "fix": "lose"}], "tags": ["technical", "confused-words"]}
+{"text": "The timeout change in config/http.yaml will effect p99 latency for every service.", "expect": [{"original": "effect", "fix": "affect"}], "tags": ["technical", "confused-words"]}
+{"text": "This refactor shouldn't have any affect on the public API exported from index.ts.", "expect": [{"original": "affect", "fix": "effect"}], "tags": ["technical", "confused-words"]}
+{"text": "Add a empty array check in parseHeaders() before calling reduce on the result.", "expect": [{"original": "a", "fix": "an"}], "tags": ["technical", "articles"]}
+{"text": "This is a important fix for the auth middleware in src/middleware/auth.ts, so please prioritize it.", "expect": [{"original": "a", "fix": "an"}], "tags": ["technical", "articles"]}
+{"text": "Keep the migration scripts seperate from the seed data in db/seeds/ so the CI job stays fast.", "expect": [{"original": "seperate", "fix": "separate"}], "tags": ["technical", "spelling"]}
+{"text": "The webhook handler in api/hooks.ts should recieve events from Stripe with a valid signature header.", "expect": [{"original": "recieve", "fix": "receive"}], "tags": ["technical", "spelling"]}
+{"text": "The race condition in worker.ts occured only when two jobs share the same lock key.", "expect": [{"original": "occured", "fix": "occurred"}], "tags": ["technical", "spelling"]}
+{"text": "We definately need a retry with backoff in the fetchUser() helper in client/api.ts.", "expect": [{"original": "definately", "fix": "definitely"}], "tags": ["technical", "spelling"]}
+{"text": "The enviroment variable API_BASE_URL in .env.example is missing from the Helm chart values.yaml.", "expect": [{"original": "enviroment", "fix": "environment"}], "tags": ["technical", "spelling"]}
+{"text": "Bumping the dependancy lodash to 4.17.21 in package.json fixes the prototype pollution warning.", "expect": [{"original": "dependancy", "fix": "dependency"}], "tags": ["technical", "spelling"]}
+{"text": "The new SDK is compatable with Node 20 and later, per the engines field in package.json.", "expect": [{"original": "compatable", "fix": "compatible"}], "tags": ["technical", "spelling"]}
+{"text": "Set the the timeout value in config/retry.json to 30 seconds for the payments service.", "expect": [{"original": " the", "fix": ""}], "tags": ["technical", "repeated-word"]}
+{"text": "The deploy script could of failed silently if kubectl wasn't on the PATH in deploy.sh.", "expect": [{"original": "could of", "fix": "could have"}], "tags": ["technical", "common-errors"]}
+{"text": "The Docker image was build yesterday, but the latest tag still points at the old digest.", "expect": [{"original": "was build", "fix": "was built"}], "tags": ["technical", "tense"]}
+{"text": "The hotfix branch was push to origin yesterday, so the release tag v2.4.1 should be cut from it.", "expect": [{"original": "was push", "fix": "was pushed"}], "tags": ["technical", "tense"]}
+{"text": "Please pull the latest changes before you run npm install, or the lockfile will drift from main.", "expect": [], "tags": ["technical", "tricky-correct"]}
+{"text": "The Docker image is tagged v2.4.1, so update the deployment manifest to match.", "expect": [], "tags": ["technical", "tricky-correct"]}
+{"text": "If the build still fails, send the stack trace to maintainers@example.org.", "expect": [], "tags": ["technical", "tricky-correct"]}
+{"text": "Set NODE_ENV=production before you start the server, or the debug logging will stay enabled.", "expect": [], "tags": ["technical", "tricky-correct"]}
+{"text": "The default settings live in config.yaml at the root of the repository.", "expect": [], "tags": ["technical", "tricky-correct"]}
+{"text": "I refactored getUser() so that it returns null instead of throwing an error.", "expect": [], "tags": ["technical", "tricky-correct"]}
+{"text": "Use git rebase -i HEAD~3 to squash the three fixup commits before you open the pull request.", "expect": [], "tags": ["technical", "tricky-correct"]}
+{"text": "The cache is capped at 16 GB on most machines, so large repositories may need a cleanup.", "expect": [], "tags": ["technical", "tricky-correct"]}
+{"text": "Each request now completes in under 250 ms, down from roughly 900 ms.", "expect": [], "tags": ["technical", "tricky-correct"]}
+{"text": "The CI runner uses a 3.2 GHz processor, so timing numbers can vary from one run to the next.", "expect": [], "tags": ["technical", "tricky-correct"]}
+{"text": "Please mask bearer tokens in the logs, e.g., by replacing them with asterisks.", "expect": [], "tags": ["technical", "tricky-correct"]}
+{"text": "The sample config in the README uses retry_count instead of retries.", "expect": [], "tags": ["technical", "tricky-correct"]}
+{"text": "Open ~/.bashrc and append the bin directory to the end of the file.", "expect": [], "tags": ["technical", "tricky-correct"]}
