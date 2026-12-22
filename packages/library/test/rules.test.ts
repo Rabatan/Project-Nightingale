@@ -160,3 +160,38 @@ describe("readability", () => {
     expect(readability("Notwithstanding considerable organizational complexities, interdepartmental collaboration necessitates comprehensive institutional restructuring.")!.score).toBeLessThan(30);
   });
 });
+
+describe("technical writing", () => {
+  it("leaves the abbreviation i.e. alone", async () => expect(await lib.check("Fast, i.e. under a second.")).toEqual([]));
+  it("lose / loose", async () => {
+    expect(await fixAll("If you loose the connection, retry.")).toBe("If you lose the connection, retry.");
+    expect(await lib.check("The screw is loose. Wear loose clothes.")).toEqual([]);
+  });
+  it("affect on → effect on", async () => {
+    expect(await fixAll("It has no affect on speed.")).toBe("It has no effect on speed.");
+    expect(await lib.check("Heat can affect on-call staff.")).toEqual([]);
+  });
+  it("your going → you're going", async () => {
+    expect(await fixAll("I think your going to need it.")).toBe("I think you're going to need it.");
+    expect(await lib.check("Your going-away party and your not-for-profit work.")).toEqual([]);
+  });
+  it("more comparatives before then", async () => {
+    expect(await fixAll("It is stricter then before.")).toBe("It is stricter than before.");
+  });
+  it("was build → was built", async () => {
+    expect(await fixAll("The image was build yesterday.")).toBe("The image was built yesterday.");
+    expect(await lib.check("The last good one was build 42.")).toEqual([]);
+  });
+  it("singular software subject + bare verb", async () => {
+    expect(await fixAll("The parse() function return a dict.")).toBe("The parse() function returns a dict.");
+    expect(await fixAll("The handler crash the server.")).toBe("The handler crashes the server.");
+    expect(await lib.check("Does the function return a value? Make the method return null.")).toEqual([]);
+    expect(await lib.check("The test function return value is null.")).toEqual([]);
+  });
+  it("plural subject before a prepositional phrase", async () => {
+    expect(await fixAll("The logs from the nightly run shows a timeout.")).toBe("The logs from the nightly run show a timeout.");
+    expect(await fixAll("The results of the survey is clear.")).toBe("The results of the survey are clear.");
+    expect(await lib.check("The news from the front shows progress. The status of the jobs is fine.")).toEqual([]);
+    expect(await lib.check("The users of the app that is popular left.")).toEqual([]);
+  });
+});

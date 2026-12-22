@@ -84,7 +84,49 @@ const W = (s: string) => new RegExp(`(?<![\\p{L}'’])${s}(?![\\p{L}'’])`, "gu
 const WI = (s: string) => new RegExp(`(?<![\\p{L}'’])${s}(?![\\p{L}'’])`, "giu");
 const verbs3 = Object.keys(S3).join("|");
 
+/** Regular -s form of a verb: return → returns, crash → crashes, try → tries. */
+const plus3 = (v: string) => /(?:s|sh|ch|x|z)$/.test(v) ? v + "es" : /[^aeiou]y$/.test(v) ? v.slice(0, -1) + "ies" : v + "s";
+
+// Singular software nouns that are the subject in bug reports and code reviews.
+const TECH_SUBJ = "function|method|script|command|endpoint|service|module|class|query|job|server|handler|helper|" +
+  "parser|worker|hook|component|library|package|program|app|tool|request|plugin|middleware|controller|test";
+// Verbs whose base form can't be a noun right before "a"/"the"/"null" in this slot.
+// Left out: verbs that also form compounds with these nouns ("function call", "server load", "app store").
+const TECH_VERB = "return|fail|throw|crash|need|send|create|contain|include|expect|require|accept|handle|" +
+  "print|save|cause|trigger|skip|ignore|generate|produce|emit|parse|fetch|take";
+const OBJ_START = "a|an|the|null|undefined|true|false|nothing|no|all|every|each|this|that|these|those|its|my|our|your|their|\\d";
+
+// Heads that end in -s but are singular or uncountable ("The news from…", "The status of…").
+const SINGULAR_S = /(?:ss|us|is|ics|ous)$|^(?:news|series|species|means|lens|gas|atlas|canvas|chaos|bias|odds|headquarters|whereabouts)$/;
+const AGREE_PL: Record<string, string> = {
+  is: "are", was: "were", has: "have", does: "do", shows: "show", says: "say", contains: "contain",
+  includes: "include", needs: "need", fails: "fail", looks: "look", seems: "seem", returns: "return",
+};
+const NOT_SLOT = "(?!(?:that|which|who|whom|whose|where|when|and|or|but|is|are|was|were|has|have)\\b)";
+
 const PATTERNS: Pattern[] = [
+  {
+    // "The parse() function return a dict" → "returns"
+    re: WI(`(?:the|this|that|each|every|our|my|your|its) (?:[\\p{L}\\p{N}_.()-]+ )?(?:${TECH_SUBJ}) (${TECH_VERB})(?= (?:${OBJ_START})(?![\\p{L}'’]))`),
+    fix(m, text) {
+      // "does the function return", "make the function return": the bare verb is right.
+      const before = prevWord(text, m.index ?? 0);
+      if (BLOCK_BEFORE.has(before) || before.endsWith("n't") || ["sure", "and", "or"].includes(before)) return null;
+      const verb = m[1]!;
+      return { at: m[0].length - verb.length, span: verb, to: cap(verb, plus3(verb.toLowerCase())) };
+    },
+    why: "The subject is singular, so the verb takes -s.",
+  },
+  {
+    // "The logs from the nightly run shows" → "show": the verb agrees with "logs", not "run".
+    re: new RegExp(`(?<=(?:^|[.!?]\\s+))(?:The|These|Those|All the|Our|My|Your|Their|Its|His|Her) (?:[\\p{L}\\p{N}-]+ )?(\\p{Ll}+s) (?:from|in|of|on|for|with|at|about|inside|under) (?:the|a|an|this|that|our|my|your|their|his|her|its|each|every) (?:${NOT_SLOT}[\\p{L}\\p{N}-]+ ){0,2}(${Object.keys(AGREE_PL).join("|")})(?![\\p{L}'’])`, "gu"),
+    fix(m) {
+      if (SINGULAR_S.test(m[1]!)) return null;
+      const verb = m[2]!;
+      return { at: m[0].length - verb.length, span: verb, to: AGREE_PL[verb]! };
+    },
+    why: "The subject is plural, so the verb must be plural too.",
+  },
   {
     // "he always study" → "studies"; "My brother work" → "works"
     re: W(`((?:[Hh]e|[Ss]he)|(?:[Mm]y|[Hh]is|[Hh]er|[Oo]ur|[Yy]our|[Tt]heir) (?:${FAMILY})) ${ADV}(${verbs3})(?! (?:permit|visa|ethic|schedule|shift|experience|place|load|hours|station|history|life|ID|card)s?\\b)`),
