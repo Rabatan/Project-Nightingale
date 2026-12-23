@@ -13,6 +13,7 @@ import { wordy } from "./rules/wordy.js";
 import { learnerPhrases } from "./rules/learner-phrases.js";
 import { didPast } from "./rules/did-past.js";
 import { learnerGrammar } from "./rules/learner-grammar.js";
+import { confusedWords } from "./rules/confused-words.js";
 
 export type { Rule } from "./rule.js";
 
@@ -22,7 +23,7 @@ export const ALL_RULES: Rule[] = [
   // mechanics
   repeatedWord, aAn, sentenceCapital, extraSpaces, punctuation, lowercaseI,
   // grammar
-  commonErrors, learnerPhrases, didPast, learnerGrammar,
+  commonErrors, learnerPhrases, didPast, learnerGrammar, confusedWords,
   // clarity and style
   wordy, longSentence, passive,
 ];

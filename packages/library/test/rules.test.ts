@@ -195,3 +195,52 @@ describe("technical writing", () => {
     expect(await lib.check("The users of the app that is popular left.")).toEqual([]);
   });
 });
+
+describe("confused words", () => {
+  it("your / their / who's / whose / were in contractions", async () => {
+    expect(await fixAll("Honestly, your the best.")).toBe("Honestly, you're the best.");
+    expect(await fixAll("Their so proud of you.")).toBe("They're so proud of you.");
+    expect(await fixAll("Their is a cat outside.")).toBe("There is a cat outside.");
+    expect(await fixAll("Who's phone is this?")).toBe("Whose phone is this?");
+    expect(await fixAll("I know whose coming.")).toBe("I know who's coming.");
+    expect(await fixAll("Were going to be late.")).toBe("We're going to be late.");
+    expect(await fixAll("Meet me were the bus stops.")).toBe("Meet me where the bus stops.");
+    expect(await lib.check("Your very own copy. Your so-called fix. Their right to vote. Their late father.")).toEqual([]);
+    expect(await lib.check("Your welcome email is ready. Who's driving, and whose car is it?")).toEqual([]);
+    expect(await lib.check("Were you going to call? Were ready meals available? The man whose running shoes were lost.")).toEqual([]);
+  });
+  it("too much / too many", async () => {
+    expect(await fixAll("Don't spend to much time on it.")).toBe("Don't spend too much time on it.");
+    expect(await fixAll("There are way to many tabs.")).toBe("There are way too many tabs.");
+    expect(await lib.check("It came to much less than we feared. I spoke to many people. It led to much confusion.")).toEqual([]);
+  });
+  it("quite / quiet", async () => {
+    expect(await fixAll("It was quiet amazing.")).toBe("It was quite amazing.");
+    expect(await fixAll("It took quiet a while.")).toBe("It took quite a while.");
+    expect(await lib.check("The street was quiet late at night. It is quiet enough. Please quiet the crowd. A quiet small town.")).toEqual([]);
+  });
+  it("advise / advice", async () => {
+    expect(await fixAll("Can anyone advice me on this?")).toBe("Can anyone advise me on this?");
+    expect(await fixAll("Thanks for your advise.")).toBe("Thanks for your advice.");
+    expect(await lib.check("The lawyers that advise us agree. Some advise caution. Thanks for the advice you gave. Access to advice on tax.")).toEqual([]);
+  });
+  it("whether / weather", async () => {
+    expect(await fixAll("I'm not sure weather we should go.")).toBe("I'm not sure whether we should go.");
+    expect(await lib.check("We checked weather forecasts. The weather we had was awful. Talk about weather the whole time.")).toEqual([]);
+  });
+  it("except / accept, piece / peace, more X then", async () => {
+    expect(await fixAll("All files were included accept the two drafts.")).toBe("All files were included except the two drafts.");
+    expect(await fixAll("Can I have a peace of cake?")).toBe("Can I have a piece of cake?");
+    expect(await fixAll("It was more significant then we thought.")).toBe("It was more significant than we thought.");
+    expect(await lib.check("Will everyone accept the two offers? It gives peace of mind. The Peace of Westphalia. We bought more milk then went home.")).toEqual([]);
+  });
+});
+
+describe("confused words: were after thanks / interjections", () => {
+  it("were → we're only where no subject precedes", async () => {
+    expect(await fixAll("Thanks for the invite, but were not able to come.")).toBe("Thanks for the invite, but we're not able to come.");
+    expect(await fixAll("Sorry, were running late.")).toBe("Sorry, we're running late.");
+    expect(await fixAll("Sorry, were going to be late.")).toBe("Sorry, we're going to be late.");
+    expect(await lib.check("They came but were not able to stay. Sorry, were you going to call? Thanks to the team, who were not told.")).toEqual([]);
+  });
+});
