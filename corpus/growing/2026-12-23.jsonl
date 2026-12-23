@@ -1,0 +1,54 @@
+{"text": "Thanks for the update! I think their going to finish the report by Friday.", "expect": [{"original": "their", "fix": "they're"}], "tags": ["confused-words", "email"]}
+{"text": "Wow, that was to funny. I actually cried.", "expect": [{"original": "to", "fix": "too"}], "tags": ["confused-words", "texting"]}
+{"text": "Honestly, your the best team I have ever worked with.", "expect": [{"original": "your", "fix": "you're"}], "tags": ["confused-words", "social-media"]}
+{"text": "Please don't spend to much time on the slides; the draft is already fine.", "expect": [{"original": "to", "fix": "too"}], "tags": ["confused-words", "email"]}
+{"text": "Who's phone is this sitting on the kitchen counter?", "expect": [{"original": "Who's", "fix": "Whose"}], "tags": ["confused-words", "texting"]}
+{"text": "Does anyone know who's bike is parked outside the library?", "expect": [{"original": "who's", "fix": "whose"}], "tags": ["confused-words", "social-media"]}
+{"text": "Thanks for the invite, but were not able to make it on Friday.", "expect": [{"original": "were", "fix": "we're"}], "tags": ["confused-words", "email"]}
+{"text": "Were going to be late because the train got delayed again.", "expect": [{"original": "Were", "fix": "We're"}], "tags": ["confused-words", "texting"]}
+{"text": "Meet me were the old oak tree used to be.", "expect": [{"original": "were", "fix": "where"}], "tags": ["confused-words", "texting"]}
+{"text": "Please leave the boxes over they're by the loading dock.", "expect": [{"original": "they're", "fix": "there"}], "tags": ["confused-words", "email"]}
+{"text": "Their is no way I'm driving in this snow.", "expect": [{"original": "Their", "fix": "There"}], "tags": ["confused-words", "texting"]}
+{"text": "Their so proud of the kids for finishing the marathon.", "expect": [{"original": "Their", "fix": "They're"}], "tags": ["confused-words", "social-media"]}
+{"text": "I'd like to know whose going to present on the quarterly results.", "expect": [{"original": "whose", "fix": "who's"}], "tags": ["confused-words", "email"]}
+{"text": "Your going to love this place, trust me.", "expect": [{"original": "Your", "fix": "You're"}], "tags": ["confused-words", "texting"]}
+{"text": "The team has finished there part of the project, so we can move on.", "expect": [{"original": "there", "fix": "their"}], "tags": ["confused-words", "email"]}
+{"text": "Honestly, the new layout looks better then the old one, so let's keep it.", "expect": [{"original": "better then", "fix": "better than"}], "tags": ["confused-words", "email"]}
+{"text": "The new tariff had little affect on the regional economy.", "expect": [{"original": "affect", "fix": "effect"}], "tags": ["confused-words", "academic"]}
+{"text": "Everyone on the team is coming to the offsite accept Maria, who is on leave.", "expect": [{"original": "accept", "fix": "except"}], "tags": ["confused-words", "email"]}
+{"text": "Honestly, that concert was quiet amazing and I'd go again.", "expect": [{"original": "quiet", "fix": "quite"}], "tags": ["confused-words", "social-media"]}
+{"text": "Can anyone advice me on which laptop to buy for coding?", "expect": [{"original": "advice", "fix": "advise"}], "tags": ["confused-words", "social-media"]}
+{"text": "I'm not sure weather we should book the large room for Friday.", "expect": [{"original": "weather", "fix": "whether"}], "tags": ["confused-words", "email"]}
+{"text": "Students who miss the deadline may loose credit for the assignment.", "expect": [{"original": "loose", "fix": "lose"}], "tags": ["confused-words", "academic"]}
+{"text": "Before the oral exam, students should breath deeply to calm their nerves.", "expect": [{"original": "breath", "fix": "breathe"}], "tags": ["confused-words", "academic"]}
+{"text": "Can I have a peace of that cake?", "expect": [{"original": "peace", "fix": "piece"}], "tags": ["confused-words", "social-media"]}
+{"text": "The results were more significant then we had expected.", "expect": [{"original": "significant then", "fix": "significant than"}], "tags": ["confused-words", "academic"]}
+{"text": "Don't loose your phone at the festival this weekend!", "expect": [{"original": "loose", "fix": "lose"}], "tags": ["confused-words", "social-media"]}
+{"text": "All sources were included accept the two unpublished interviews.", "expect": [{"original": "accept", "fix": "except"}], "tags": ["confused-words", "academic"]}
+{"text": "Please take this advise into account before the meeting.", "expect": [{"original": "advise", "fix": "advice"}], "tags": ["confused-words", "email"]}
+{"text": "The study examined weather the policy reduced emissions.", "expect": [{"original": "weather", "fix": "whether"}], "tags": ["confused-words", "academic"]}
+{"text": "The team finally got a peace of good news after a long quarter.", "expect": [{"original": "peace", "fix": "piece"}], "tags": ["confused-words", "email"]}
+{"text": "The committee will accept the proposal if the budget stays flat.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "Except for Sam, everyone agreed to meet here before the show.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "Lay the blanket flat, then lie down beside the fire and rest.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "The principal shared three principles that guide the school.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "Whether you stay or leave, the decision is still yours.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "Their dog found its way home, even though it's a long distance.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "Fewer cookies means less sugar in the house.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "Heavy rain can affect the harvest in ways few farmers expect.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "Don't lose your ticket, because loose change won't get you in.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "The bear was too close for comfort, so we moved quietly away.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "It's not that I don't care; it's that I'm exhausted.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "The desert was hot, but the dessert was cold and sweet.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "The stationary bike stayed in place, while my stationery sat in the drawer.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "Your going-away party was the best night of the year.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "Their being late cost us the table by the window.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "Were you at the meeting when they announced the new budget?", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "The repairs came to much less than we feared.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "Who's driving, and whose car are we taking?", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "There they're waiting, right where we left them.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "The weather was fine, so we went to the beach.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "My advice is to sleep on it, and I'd advise you to wait.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "We finished the first draft, and then we had lunch.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "After the race she struggled to catch her breath.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
+{"text": "The village was quiet and peaceful after the festival ended.", "expect": [], "tags": ["confused-words", "no-false-alarm", "tricky-correct"]}
