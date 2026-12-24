@@ -244,3 +244,29 @@ describe("confused words: were after thanks / interjections", () => {
     expect(await lib.check("They came but were not able to stay. Sorry, were you going to call? Thanks to the team, who were not told.")).toEqual([]);
   });
 });
+
+describe("verb forms after have, modals and to", () => {
+  it("has went → has gone", async () => {
+    expect(await fixAll("The payment has went through.")).toBe("The payment has gone through.");
+    expect(await fixAll("She had already ate.")).toBe("She had already eaten.");
+  });
+  it("should came → should come", async () => {
+    expect(await fixAll("I should came by noon.")).toBe("I should come by noon.");
+    expect(await fixAll("We can't went today.")).toBe("We can't go today.");
+    expect(await fixAll("They could saw the pattern.")).toBe("They could see the pattern.");
+  });
+  it("want to went → want to go", async () => {
+    expect(await fixAll("I want to went home.")).toBe("I want to go home.");
+    expect(await fixAll("I need to paid the bill.")).toBe("I need to pay the bill.");
+  });
+  it("must to submit → must submit", async () => expect(await fixAll("You must to submit it.")).toBe("You must submit it."));
+  it("leaves nouns, names and adjectives alone", async () => {
+    const ok = [
+      "The will gave everything to his son.", "With all his might, he threw it.", "The can broke open.",
+      "Will gave a talk.", "You can saw the plank in half.", "We could saw through the pipe.", "Her strong will to live surprised them.",
+      "The union agreed to paid overtime.", "Move it to sent items.", "She gave it to Saw Lwin.",
+      "They have read access.", "She should have gone.", "I have broken glass in the car.",
+    ];
+    for (const t of ok) expect((await lib.check(t)).filter((s) => s.ruleId === "verb-forms"), t).toEqual([]);
+  });
+});
