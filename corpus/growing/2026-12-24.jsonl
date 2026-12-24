@@ -1,0 +1,58 @@
+{"text": "Hi Ahmed, I have sent the revised invoice to accounts, but the system still has not updated. Could you check whether the payment has went through on your side?", "expect": [{"original": "has went", "fix": "has gone"}], "tags": ["verb-form", "tense", "non-native", "en-PK", "email"]}
+{"text": "Mummy called again. She says the parcel has came, but nobody in the house has signed for it.", "expect": [{"original": "has came", "fix": "has come"}], "tags": ["verb-form", "tense", "non-native", "en-IN", "texting"]}
+{"text": "The survey showed that most of the students had ate lunch at the campus cafeteria before their afternoon lectures.", "expect": [{"original": "had ate", "fix": "had eaten"}], "tags": ["verb-form", "tense", "non-native", "es", "academic"]}
+{"text": "Dear Mr. Hussain, I am writing to confirm that our team has took the decision to extend the warranty period by one year.", "expect": [{"original": "has took", "fix": "has taken"}], "tags": ["verb-form", "tense", "non-native", "en-PK", "email"]}
+{"text": "The shop had closed already, and we had drove all the way there for nothing.", "expect": [{"original": "had drove", "fix": "had driven"}], "tags": ["verb-form", "tense", "non-native", "es", "texting"]}
+{"text": "Hi all, the rest of the delegation has flew to Dubai ahead of us, and they will meet us at the hotel.", "expect": [{"original": "has flew", "fix": "has flown"}], "tags": ["verb-form", "tense", "non-native", "ar", "email"]}
+{"text": "The commentators say that the captain has chose to bat first, which surprised almost everyone in the stadium.", "expect": [{"original": "has chose", "fix": "has chosen"}], "tags": ["verb-form", "tense", "non-native", "en-IN"]}
+{"text": "Dad has wrote the cheque but forgot to sign it, so the bank will not accept it.", "expect": [{"original": "has wrote", "fix": "has written"}], "tags": ["verb-form", "tense", "non-native", "en-PK", "texting"]}
+{"text": "Dear Professor Garcia, I have wrote the first draft of my thesis and I will send it to you by Friday.", "expect": [{"original": "have wrote", "fix": "have written"}], "tags": ["verb-form", "tense", "non-native", "es", "email"]}
+{"text": "During the orientation week, several new students have began to form study groups for the midterm exams.", "expect": [{"original": "have began", "fix": "have begun"}], "tags": ["verb-form", "tense", "non-native", "en-IN", "academic"]}
+{"text": "The seller said the screen had broke before I opened the box, but he gave me a new one.", "expect": [{"original": "had broke", "fix": "had broken"}], "tags": ["verb-form", "tense", "non-native", "ar", "texting"]}
+{"text": "Dear Ms. Lopez, we have saw your application and we would like to invite you for an interview next week.", "expect": [{"original": "have saw", "fix": "have seen"}], "tags": ["verb-form", "tense", "non-native", "es", "email"]}
+{"text": "Hi Sana, I hope your trip to Murree went well. I have drank the local tea there many times.", "expect": [{"original": "have drank", "fix": "have drunk"}], "tags": ["verb-form", "tense", "non-native", "en-PK", "email"]}
+{"text": "After the seminar, the group had spoke about the results for almost an hour.", "expect": [{"original": "had spoke", "fix": "had spoken"}], "tags": ["verb-form", "tense", "non-native", "ar", "academic"]}
+{"text": "The match has stopped because of rain, and the umpires have gave the players a long break.", "expect": [{"original": "have gave", "fix": "have given"}], "tags": ["verb-form", "tense", "non-native", "en-PK", "texting"]}
+{"text": "Hi team, as you know, the client has gave us no feedback on the draft, so let's follow up on Monday.", "expect": [{"original": "has gave", "fix": "has given"}], "tags": ["verb-form", "tense", "non-native", "en-IN", "email"]}
+{"text": "Several participants had knew the answer, but they were too nervous to speak in front of the class.", "expect": [{"original": "had knew", "fix": "had known"}], "tags": ["verb-form", "tense", "non-native", "es", "academic"]}
+{"text": "Ugh, the shopkeeper has threw away my receipt, so I can't return the jacket.", "expect": [{"original": "has threw", "fix": "has thrown"}], "tags": ["verb-form", "tense", "non-native", "ar", "texting"]}
+{"text": "Thanks for your patience. I will took the signed contracts to the office on Monday morning.", "expect": [{"original": "will took", "fix": "will take"}], "tags": ["verb-form", "non-native", "en-PK", "email"]}
+{"text": "Hey, my bus is running late, so I should came in about twenty minutes. Can you save me a seat?", "expect": [{"original": "should came", "fix": "should come"}], "tags": ["verb-form", "non-native", "zh", "texting"]}
+{"text": "If the researchers use a larger sample, they could saw a clearer pattern in the data.", "expect": [{"original": "could saw", "fix": "could see"}], "tags": ["verb-form", "non-native", "es", "academic"]}
+{"text": "If your package does not arrive by Friday, we will gave you a full refund with no extra charge.", "expect": [{"original": "will gave", "fix": "will give"}], "tags": ["verb-form", "non-native", "en-IN", "email"]}
+{"text": "The client might forgot the deadline, so please send them a reminder today.", "expect": [{"original": "might forgot", "fix": "might forget"}], "tags": ["verb-form", "non-native", "zh", "email"]}
+{"text": "Visitors must left their bags at the front desk before entering the museum.", "expect": [{"original": "must left", "fix": "must leave"}], "tags": ["verb-form", "non-native", "ar"]}
+{"text": "Hey, I need to bought some milk on the way home. Can you help me?", "expect": [{"original": "to bought", "fix": "to buy"}], "tags": ["verb-form", "non-native", "en-PK", "texting"]}
+{"text": "Sorry, I tried to spoke with an agent twice, but nobody answered my call.", "expect": [{"original": "to spoke", "fix": "to speak"}], "tags": ["verb-form", "non-native", "es", "email"]}
+{"text": "I want to went to the party tonight, but my mom said no. Sorry!", "expect": [{"original": "to went", "fix": "to go"}], "tags": ["verb-form", "non-native", "ar", "texting"]}
+{"text": "Please remember to brought your ID card on Monday, otherwise you cannot enter.", "expect": [{"original": "to brought", "fix": "to bring"}], "tags": ["verb-form", "non-native", "en-IN", "email"]}
+{"text": "Our driver hopes to drove you to the airport at 6 AM, so please be ready.", "expect": [{"original": "to drove", "fix": "to drive"}], "tags": ["verb-form", "non-native", "zh", "email"]}
+{"text": "Students often choose to met their classmates in the library to study.", "expect": [{"original": "to met", "fix": "to meet"}], "tags": ["verb-form", "non-native", "en-IN", "academic"]}
+{"text": "You must to submit the form by Friday, otherwise your application will be cancelled.", "expect": [{"original": "must to submit", "fix": "must submit"}], "tags": ["verb-form", "non-native", "ar", "email"]}
+{"text": "You should to come tonight, everyone is going to be there.", "expect": [{"original": "should to come", "fix": "should come"}], "tags": ["verb-form", "non-native", "en-IN", "texting"]}
+{"text": "Customers can to pay online or at the counter, whichever is easier.", "expect": [{"original": "can to pay", "fix": "can pay"}], "tags": ["verb-form", "non-native", "en-PK", "email"]}
+{"text": "Every citizen must to think about the future of our planet.", "expect": [{"original": "must to think", "fix": "must think"}], "tags": ["verb-form", "non-native", "zh", "academic"]}
+{"text": "Our team can to send the final report by Friday if you need it.", "expect": [{"original": "can to send", "fix": "can send"}], "tags": ["verb-form", "non-native", "es", "email"]}
+{"text": "Hey, you should to bring your charger, because the hall is far from the station.", "expect": [{"original": "should to bring", "fix": "should bring"}], "tags": ["verb-form", "non-native", "ar", "texting"]}
+{"text": "I look forward to the meeting on Thursday, so please send the agenda by Tuesday.", "expect": [], "tags": ["verb-form", "email"]}
+{"text": "She gave the book to Saw Lwin after the class ended.", "expect": [], "tags": ["verb-form", "en-IN"]}
+{"text": "The shop is open from 9 to 5 on weekdays.", "expect": [], "tags": ["verb-form", "en-GB"]}
+{"text": "We have left the keys with the neighbour.", "expect": [], "tags": ["verb-form", "en-GB"]}
+{"text": "I had sent the invoices before the deadline, so the payment should arrive soon.", "expect": [], "tags": ["verb-form", "email"]}
+{"text": "They have read access to the shared folder, but they cannot edit anything.", "expect": [], "tags": ["verb-form", "email"]}
+{"text": "We have spoken English at home since we moved to Karachi.", "expect": [], "tags": ["verb-form", "en-PK"]}
+{"text": "By the time we arrived, the children had eaten all the sweets.", "expect": [], "tags": ["verb-form", "en-IN"]}
+{"text": "Many participants had drunk coffee before the test, which may have affected the results.", "expect": [], "tags": ["verb-form", "academic"]}
+{"text": "The festival has begun, and the streets are full of music.", "expect": [], "tags": ["verb-form", "news"]}
+{"text": "Our cousins have been to Lahore twice this year.", "expect": [], "tags": ["verb-form", "en-PK"]}
+{"text": "You should have gone to the dentist last month instead of waiting.", "expect": [], "tags": ["verb-form", "texting"]}
+{"text": "She must have taken the wrong bus, because she still has not arrived.", "expect": [], "tags": ["verb-form", "texting"]}
+{"text": "I could have seen the signs if I had looked up from my phone.", "expect": [], "tags": ["verb-form", "email"]}
+{"text": "The will gave everything to his son, which surprised the rest of the family.", "expect": [], "tags": ["verb-form", "news"]}
+{"text": "The bank took over the farm against her will, and the case went to court.", "expect": [], "tags": ["verb-form", "news"]}
+{"text": "The can broke open when the boy dropped it on the stairs.", "expect": [], "tags": ["verb-form", "texting"]}
+{"text": "With all his might, the athlete threw the javelin across the field.", "expect": [], "tags": ["verb-form", "academic"]}
+{"text": "She had made dinner before her parents came home, so they ate together.", "expect": [], "tags": ["verb-form", "en-GB"]}
+{"text": "I have broken glass in the kitchen, so please mind your feet.", "expect": [], "tags": ["verb-form", "texting"]}
+{"text": "Nobody knew what the new manager would say, so we waited to see.", "expect": [], "tags": ["verb-form", "email"]}
+{"text": "The first thing I want to say is thank you to everyone who came.", "expect": [], "tags": ["verb-form", "email"]}
