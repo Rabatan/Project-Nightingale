@@ -39,7 +39,8 @@ export class SpellingChecker implements Checker {
 
     for (let i = 0; i < tokens.length; i++) {
       const t = tokens[i]!;
-      if (t.kind === "punct" && /[.!?]/.test(t.text)) sentenceStart = true;
+      // A period after a title ("Mr. Khan") doesn't end the sentence: the next word is a name.
+      if (t.kind === "punct" && /[.!?]/.test(t.text) && !(t.text === "." && TITLE.test(tokens[i - 1]?.text ?? ""))) sentenceStart = true;
       if (t.kind === "newline") sentenceStart = true;
       if (t.kind !== "word") { if (t.kind === "number") sentenceStart = false; continue; }
 
@@ -118,6 +119,9 @@ function splitParts(t: Token): { text: string; start: number; end: number }[] {
   return parts;
 }
 
+/** Titles written before a name, usually with a period. */
+const TITLE = /^(?:Mr|Mrs|Ms|Mx|Dr|Prof)$/;
+
 function skipWord(t: Token, tokens: Token[], i: number, text: string, atStart: boolean, userDict: ReadonlySet<string>): boolean {
   const w = t.text;
   if (userDict.has(w.toLowerCase())) return true;
@@ -125,6 +129,7 @@ function skipWord(t: Token, tokens: Token[], i: number, text: string, atStart: b
   if (/\p{Lu}/u.test(w.slice(1))) return true;                      // camelCase, iPhone, McDonald
   if (/[^\p{Script=Latin}'’\-]/u.test(w)) return true;              // other scripts
   if (/^\p{Lu}/u.test(w) && !atStart) return true;                  // names mid-sentence
+  if ((TITLE.test(w) || /^(?:Jr|Sr|St)$/.test(w)) && text[t.end] === ".") return true; // "Mr. Khan" at a sentence start
   // Inside a URL, email, path, @handle or #tag.
   const before = text.slice(Math.max(0, t.start - 8), t.start);
   const after = text.slice(t.end, t.end + 2);

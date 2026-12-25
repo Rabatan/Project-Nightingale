@@ -270,3 +270,43 @@ describe("verb forms after have, modals and to", () => {
     for (const t of ok) expect((await lib.check(t)).filter((s) => s.ruleId === "verb-forms"), t).toEqual([]);
   });
 });
+
+describe("learner nouns: comparatives, uncountables, articles", () => {
+  const nouns = async (t: string) => (await lib.check(t)).filter((s) => s.ruleId === "learner-nouns");
+  it("fixes comparatives", async () => {
+    expect(await fixAll("He sings gooder than me.")).toBe("He sings better than me.");
+    expect(await fixAll("This is more good than that. It was more bad than before.")).toBe("This is better than that. It was worse than before.");
+    expect(await fixAll("It is superior than ours and he is senior than me.")).toBe("It is superior to ours and he is senior to me.");
+    expect(await fixAll("She is elder than him.")).toBe("She is older than him.");
+    expect(await fixAll("It is not as good than the old one.")).toBe("It is not as good as the old one.");
+  });
+  it("fixes counted uncountable nouns", async () => {
+    expect(await fixAll("Send the feedbacks and homeworks.")).toBe("Send the feedback and homework.");
+    expect(await fixAll("We bought machineries, stationeries and jewelleries.")).toBe("We bought machinery, stationery and jewellery.");
+    expect(await fixAll("Not enough evidences. We need more staffs.")).toBe("Not enough evidence. We need more staff.");
+    expect(await fixAll("I have a good news for you and a homework to do.")).toBe("I have good news for you and homework to do.");
+    expect(await fixAll("The traffic were bad. The software have bugs.")).toBe("The traffic was bad. The software has bugs.");
+    expect(await fixAll("Much people came.")).toBe("Many people came.");
+  });
+  it("fixes missing and extra articles", async () => {
+    expect(await fixAll("I have question about it. There is problem with the app.")).toBe("I have a question about it. There is a problem with the app.");
+    expect(await fixAll("He is best player in the team. She is most reliable employee here.")).toBe("He is the best player in the team. She is the most reliable employee here.");
+    expect(await fixAll("She speaks the English well. We need the both reports in a same folder.")).toBe("She speaks English well. We need both reports in the same folder.");
+    expect(await fixAll("She was teacher before.")).toBe("She was a teacher before.");
+  });
+  it("leaves correct look-alikes alone", async () => {
+    for (const t of [
+      "It does more good than harm.", "He is regarded as better than his rivals.", "She is a do-gooder than most.",
+      "She is my elder sister.", "We need more cheap housing.", "Most good teachers agree.",
+      "Let me give you a little advice.", "I read a news article and filled in a feedback form.",
+      "She has a good knowledge of German and a vocabulary of 5,000 words.", "It was a homework assignment.",
+      "If the traffic were lighter, we would walk.", "The staff are in the staffroom.", "Both hospitals cut their staffs.",
+      "This evidences a trend.", "Thank you so much people!", "The both of us went.", "They are a same-sex couple.",
+      "The English we speak differs from the English language exam.", "He is best friends with Sam.", "He was best man at my wedding.",
+      "It is most commonly used in schools.", "It is best left in the fridge.", "She is most helpful in meetings.",
+      "I have questions about it.", "We have pen and paper.", "I have problem-solving skills.", "I have no idea.",
+      "Is there problem-solving training?", "There is change in the air.", "She is head of research.",
+      "He studies the English of Shakespeare.", "We received three pieces of feedback.", "The news is good.",
+    ]) expect(await nouns(t), t).toEqual([]);
+  });
+});
