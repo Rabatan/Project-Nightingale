@@ -1,0 +1,58 @@
+{"text": "This new laptop is more cheaper than the old one, so we should buy it.", "expect": [{"original": "more cheaper", "fix": "cheaper"}], "tags": ["non-native", "en-IN", "comparatives"]}
+{"text": "Our new office is more bigger than the previous one.", "expect": [{"original": "more bigger", "fix": "bigger"}], "tags": ["non-native", "zh", "comparatives"]}
+{"text": "The smartphone screen looks more smaller in the photo.", "expect": [{"original": "more smaller", "fix": "smaller"}], "tags": ["non-native", "es", "comparatives"]}
+{"text": "The weather today is more worse than yesterday.", "expect": [{"original": "more worse", "fix": "worse"}], "tags": ["non-native", "en-PK", "comparatives"]}
+{"text": "This is the most cheapest hotel in the city.", "expect": [{"original": "most cheapest", "fix": "cheapest"}], "tags": ["non-native", "ar", "comparatives"]}
+{"text": "Karachi is the most biggest city in Pakistan.", "expect": [{"original": "most biggest", "fix": "biggest"}], "tags": ["non-native", "en-PK", "comparatives"]}
+{"text": "Of all the candidates, Sara is the most best for this job.", "expect": [{"original": "most best", "fix": "best"}], "tags": ["non-native", "es", "comparatives"]}
+{"text": "Ahmed plays cricket gooder than his brother.", "expect": [{"original": "gooder", "fix": "better"}], "tags": ["non-native", "en-PK", "comparatives"]}
+{"text": "This year's results are more good than last year's.", "expect": [{"original": "more good than", "fix": "better than"}], "tags": ["non-native", "zh", "comparatives"]}
+{"text": "The sound quality of this speaker is more bad than the earlier model.", "expect": [{"original": "more bad than", "fix": "worse than"}], "tags": ["non-native", "ar", "comparatives"]}
+{"text": "This model is superior than the one we tested last month.", "expect": [{"original": "superior than", "fix": "superior to"}], "tags": ["non-native", "en-PK", "comparatives"]}
+{"text": "Mr. Khan is senior than me in the company.", "expect": [{"original": "senior than", "fix": "senior to"}], "tags": ["non-native", "en-IN", "comparatives"]}
+{"text": "She is elder than her cousin.", "expect": [{"original": "elder than", "fix": "older than"}], "tags": ["non-native", "ar", "comparatives"]}
+{"text": "The new route is as good than the old one.", "expect": [{"original": "as good than", "fix": "as good as"}], "tags": ["non-native", "es", "comparatives"]}
+{"text": "We need more cheap housing in this district.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "comparatives"]}
+{"text": "This is the more difficult of the two options.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "comparatives"]}
+{"text": "Most good teachers agree that feedback matters.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "comparatives"]}
+{"text": "She is my elder sister, and she lives in Lahore.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "comparatives"]}
+{"text": "The new manager brought more good news than we expected.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "comparatives"]}
+{"text": "Please send me the feedbacks on my draft before Friday.", "expect": [{"original": "feedbacks", "fix": "feedback"}], "tags": ["non-native", "en-IN", "uncountable"]}
+{"text": "I packed three luggages for the trip to Lahore.", "expect": [{"original": "luggages", "fix": "luggage"}], "tags": ["non-native", "en-PK", "uncountable"]}
+{"text": "There is not enough evidences to support the claim.", "expect": [{"original": "evidences", "fix": "evidence"}], "tags": ["non-native", "en-IN", "uncountable"]}
+{"text": "We need more staffs to handle the summer orders.", "expect": [{"original": "staffs", "fix": "staff"}], "tags": ["non-native", "ar", "uncountable"]}
+{"text": "Our company bought new machineries last year.", "expect": [{"original": "machineries", "fix": "machinery"}], "tags": ["non-native", "es", "uncountable"]}
+{"text": "We ordered new stationeries for the office.", "expect": [{"original": "stationeries", "fix": "stationery"}], "tags": ["non-native", "en-IN", "uncountable"]}
+{"text": "She gave me a good feedback about my presentation.", "expect": [{"original": "a good feedback", "fix": "good feedback"}], "tags": ["non-native", "zh", "uncountable"]}
+{"text": "I have a good news for you.", "expect": [{"original": "a good news", "fix": "good news"}], "tags": ["non-native", "zh", "uncountable"]}
+{"text": "I have a homework to finish tonight.", "expect": [{"original": "a homework", "fix": "homework"}], "tags": ["non-native", "de", "uncountable"]}
+{"text": "The traffic were terrible this morning, so I was late.", "expect": [{"original": "traffic were", "fix": "traffic was"}], "tags": ["non-native", "en-PK", "uncountable"]}
+{"text": "Much people attended the conference this year.", "expect": [{"original": "Much people", "fix": "Many people"}], "tags": ["non-native", "es", "uncountable"]}
+{"text": "We received three pieces of feedback on the draft.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "uncountable"]}
+{"text": "The baggage carousel at gate 4 is out of service.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "uncountable"]}
+{"text": "The hotel offers accommodations for 200 guests.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "uncountable", "en-US"]}
+{"text": "Recent research papers have questioned that claim.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "uncountable"]}
+{"text": "The software updates were released last night.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "uncountable"]}
+{"text": "Both hospitals cut their staffs by ten percent last year.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "uncountable"]}
+{"text": "She was teacher before she joined the company.", "expect": [{"original": "was teacher", "fix": "was a teacher"}], "tags": ["non-native", "zh", "articles"]}
+{"text": "I have question about the invoice.", "expect": [{"original": "have question", "fix": "have a question"}], "tags": ["non-native", "ru", "articles"]}
+{"text": "Do you have pen I can borrow?", "expect": [{"original": "have pen", "fix": "have a pen"}], "tags": ["non-native", "en-PK", "articles"]}
+{"text": "There is problem with the printer again.", "expect": [{"original": "is problem", "fix": "is a problem"}], "tags": ["non-native", "en-IN", "articles"]}
+{"text": "I need a hour to finish the report.", "expect": [{"original": "a", "fix": "an"}], "tags": ["non-native", "zh", "articles"]}
+{"text": "She sent me an useful link yesterday.", "expect": [{"original": "an", "fix": "a"}], "tags": ["non-native", "ar", "articles"]}
+{"text": "He is studying for a MBA at night.", "expect": [{"original": "a", "fix": "an"}], "tags": ["non-native", "ru", "articles"]}
+{"text": "We met a honest mechanic in the town.", "expect": [{"original": "a", "fix": "an"}], "tags": ["non-native", "en-PK", "articles"]}
+{"text": "She is an European citizen living in Lyon.", "expect": [{"original": "an", "fix": "a"}], "tags": ["non-native", "zh", "articles"]}
+{"text": "He is best player in the team.", "expect": [{"original": "best", "fix": "the best"}], "tags": ["non-native", "ar", "articles"]}
+{"text": "She is most reliable employee in our office.", "expect": [{"original": "most", "fix": "the most"}], "tags": ["non-native", "ru", "articles"]}
+{"text": "She speaks the English very well.", "expect": [{"original": "the English", "fix": "English"}], "tags": ["non-native", "zh", "articles"]}
+{"text": "We need the both reports before Monday.", "expect": [{"original": "the both", "fix": "both"}], "tags": ["non-native", "ar", "articles"]}
+{"text": "Please put this file in a same folder as the others.", "expect": [{"original": "a same", "fix": "the same"}], "tags": ["non-native", "ru", "articles"]}
+{"text": "She is head of research at the institute.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "articles"]}
+{"text": "He was elected president in 2020.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "articles"]}
+{"text": "The company charges a one-time fee.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "articles"]}
+{"text": "He finished an MBA last year and joined a European bank.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "articles"]}
+{"text": "Is there problem-solving training for new staff?", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "articles"]}
+{"text": "Do you have time to talk, or do you have questions first?", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "articles"]}
+{"text": "The English we speak at home is different from the English taught at school.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "articles"]}
+{"text": "Best regards, and thanks again for the help.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "articles"]}

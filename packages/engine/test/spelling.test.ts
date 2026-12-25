@@ -20,6 +20,10 @@ describe("spelling engine", () => {
     expect(await flagged("Safwan said NASA's iPhone can't open https://github.com/quasaar or a 5km gr8 run, isn't it?"))
       .toEqual([]);
   });
+  it("skips titles like Mr. and Dr. at a sentence start", async () => {
+    expect(await flagged("Mr. Khan is here. Dr. Rao left. Mrs. Ali called.")).toEqual([]);
+    expect(await flagged("Mr is not a word on its own.")).toEqual(["Mr"]);
+  });
   it("knows everyday software terms", async () => {
     expect(await flagged("Run npm, rebase the fixup, then refactor the config on localhost.")).toEqual([]);
   });
