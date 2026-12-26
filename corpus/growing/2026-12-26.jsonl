@@ -1,0 +1,49 @@
+{"text": "My brother work at a bank in Lahore and he likes his job very much.", "expect": [{"original": "work", "fix": "works"}], "tags": ["agreement", "non-native", "en-PK", "third-person"]}
+{"text": "She always reply to my messages late at night.", "expect": [{"original": "reply", "fix": "replies"}], "tags": ["agreement", "non-native", "third-person"]}
+{"text": "The manager want the report by Monday, so please send it today.", "expect": [{"original": "want", "fix": "wants"}], "tags": ["agreement", "non-native", "email", "third-person"]}
+{"text": "Hey, my sister call me every evening after her classes, lol.", "expect": [{"original": "call", "fix": "calls"}], "tags": ["agreement", "non-native", "texting", "third-person"]}
+{"text": "The students is waiting outside the library for the exam results.", "expect": [{"original": "students is", "fix": "students are"}], "tags": ["agreement", "non-native", "plural-subject"]}
+{"text": "They was very happy when they heard the news about the scholarship.", "expect": [{"original": "was", "fix": "were"}], "tags": ["agreement", "non-native", "plural-subject"]}
+{"text": "We was planning to visit Karachi next month if the weather stays good.", "expect": [{"original": "was", "fix": "were"}], "tags": ["agreement", "non-native", "en-PK", "plural-subject"]}
+{"text": "The results of both experiments shows a clear trend in the data.", "expect": [{"original": "shows", "fix": "show"}], "tags": ["agreement", "non-native", "academic", "plural-subject"]}
+{"text": "The invoices from last quarter is still not approved by finance.", "expect": [{"original": "is", "fix": "are"}], "tags": ["agreement", "non-native", "email", "plural-subject"]}
+{"text": "He don't understand why the printer keeps jamming every morning.", "expect": [{"original": "don't", "fix": "doesn't"}], "tags": ["agreement", "non-native", "do-does"]}
+{"text": "She don't want to join the meeting because she is sick.", "expect": [{"original": "don't", "fix": "doesn't"}], "tags": ["agreement", "non-native", "do-does"]}
+{"text": "It don't matter which option you choose as long as you reply by Friday.", "expect": [{"original": "don't", "fix": "doesn't"}], "tags": ["agreement", "non-native", "do-does"]}
+{"text": "My father don't like the new car because he says it is too expensive.", "expect": [{"original": "don't", "fix": "doesn't"}], "tags": ["agreement", "non-native", "en-IN", "do-does"]}
+{"text": "The app don't load on my phone after the latest update.", "expect": [{"original": "don't", "fix": "doesn't"}], "tags": ["agreement", "non-native", "texting", "do-does"]}
+{"text": "They doesn't have enough time to finish the project before the deadline.", "expect": [{"original": "doesn't", "fix": "don't"}], "tags": ["agreement", "non-native", "do-does"]}
+{"text": "There is many problems with the new system that the team must fix.", "expect": [{"original": "is", "fix": "are"}], "tags": ["agreement", "non-native", "there-is"]}
+{"text": "There is three reasons why we should postpone the launch.", "expect": [{"original": "is", "fix": "are"}], "tags": ["agreement", "non-native", "there-is"]}
+{"text": "Each of the boys have brought their own laptops to the workshop.", "expect": [{"original": "have", "fix": "has"}], "tags": ["agreement", "non-native", "each-of"]}
+{"text": "Every one of the teachers are invited to the annual dinner on Saturday.", "expect": [{"original": "are", "fix": "is"}], "tags": ["agreement", "non-native", "each-of"]}
+{"text": "Every student in the class have to submit the assignment by noon.", "expect": [{"original": "have", "fix": "has"}], "tags": ["agreement", "non-native", "every"]}
+{"text": "One of my friends live in Toronto and works as a nurse.", "expect": [{"original": "live", "fix": "lives"}], "tags": ["agreement", "non-native", "one-of"]}
+{"text": "One of the best features of this phone are its camera.", "expect": [{"original": "are", "fix": "is"}], "tags": ["agreement", "non-native", "one-of"]}
+{"text": "She have two daughters and one son who lives in Dubai.", "expect": [{"original": "have", "fix": "has"}], "tags": ["agreement", "non-native", "en-IN", "have-has"]}
+{"text": "It have a small problem with the battery but it works fine.", "expect": [{"original": "have", "fix": "has"}], "tags": ["agreement", "non-native", "have-has"]}
+{"text": "My phone have no storage left so I can't install anything.", "expect": [{"original": "have", "fix": "has"}], "tags": ["agreement", "non-native", "texting", "have-has"]}
+{"text": "The team are confident that they will finish the report by Friday.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm", "en-GB"]}
+{"text": "The government have announced a new review of the tax system.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm", "en-GB"]}
+{"text": "The data are consistent with the hypothesis proposed in section two.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm", "academic"]}
+{"text": "A number of people are waiting outside the lecture hall.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm"]}
+{"text": "The number of cases is falling steadily across the region.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm"]}
+{"text": "Everyone has submitted their assignment, so we can begin marking.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm"]}
+{"text": "Neither of them is available on Thursday, so the meeting will move to Monday.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm"]}
+{"text": "The news is better than we expected, although the committee remains cautious.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm"]}
+{"text": "Mathematics is a compulsory subject for all first-year students.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm", "academic"]}
+{"text": "I insist that he leave the building before the alarm is tested.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm", "subjunctive"]}
+{"text": "If she were the director, she would change the schedule immediately.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm", "subjunctive"]}
+{"text": "Does he know that the deadline has been moved to Wednesday?", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm"]}
+{"text": "He can go home once the paperwork has been signed.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm"]}
+{"text": "Let him go; he has already apologised twice.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm", "en-GB"]}
+{"text": "The manager asked us to help her finish the audit before noon.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm"]}
+{"text": "The unexpected verdict made him cry, though he tried hard to hide it.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm"]}
+{"text": "The people who live here have lobbied for a new crossing.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm"]}
+{"text": "One of the students who are enrolled in the course has withdrawn.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm"]}
+{"text": "Here are the files you requested, attached in a single PDF.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm", "email"]}
+{"text": "The Joneses live on the corner of the high street.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm", "names"]}
+{"text": "Kindly revert with your comments by Monday, as the committee are meeting on Tuesday to finalise the budget.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm", "en-IN"]}
+{"text": "The results of the experiment are summarised in Table 2.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm", "academic"]}
+{"text": "The cooks are preparing lunch for two hundred guests.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm"]}
+{"text": "His plans have changed since the meeting, so he is rethinking the timeline.", "expect": [], "tags": ["agreement", "tricky-correct", "no-false-alarm"]}

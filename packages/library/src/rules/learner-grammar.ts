@@ -18,6 +18,8 @@ const S3: Record<string, string> = {
   send: "sends", stay: "stays", leave: "leaves", wake: "wakes", sleep: "sleeps", own: "owns",
   require: "requires", include: "includes", contain: "contains", show: "shows", agree: "agrees",
   depend: "depends", consist: "consists", belong: "belongs", mean: "means", cost: "costs",
+  reply: "replies", ask: "asks", feel: "feels", enjoy: "enjoys", prefer: "prefers", understand: "understands",
+  remember: "remembers", give: "gives", tell: "tells", bring: "brings", keep: "keeps",
 };
 
 /** Bare verb → -ing form, for "she is study" → "she is studying". */
@@ -102,6 +104,16 @@ const AGREE_PL: Record<string, string> = {
   is: "are", was: "were", has: "have", does: "do", shows: "show", says: "say", contains: "contain",
   includes: "include", needs: "need", fails: "fail", looks: "look", seems: "seem", returns: "return",
 };
+// Singular people and things that can't take a plural verb in British English either
+// (collective nouns such as team, family, company and government are left out on purpose).
+const ROLES = "manager|boss|teacher|principal|landlord|landlady|client|doctor|director|owner|driver|supervisor|professor|tutor";
+const THINGS = "phone|laptop|computer|car|house|flat|apartment|room|bike|account|printer|app|website|fridge|camera|battery|bag|router|charger";
+const POSS = "(?:My|Your|His|Her|Our|Their|my|your|his|her|our|their)";
+const NUM_PL = "two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|many|several|dozens|hundreds|thousands";
+// Sums of time or money take a singular verb: "There is ten minutes left".
+const AMOUNT = "minutes|hours|seconds|days|weeks|months|years|dollars|pounds|rupees|euros|miles|kilometres|kilometers|km|percent|per";
+const TO_SING: Record<string, string> = { are: "is", were: "was", have: "has", do: "does", "don't": "doesn't" };
+const toSing = (v: string) => TO_SING[v.toLowerCase()] ?? S3[v.toLowerCase()];
 const NOT_SLOT = "(?!(?:that|which|who|whom|whose|where|when|and|or|but|is|are|was|were|has|have)\\b)";
 
 const PATTERNS: Pattern[] = [
@@ -119,7 +131,7 @@ const PATTERNS: Pattern[] = [
   },
   {
     // "The logs from the nightly run shows" → "show": the verb agrees with "logs", not "run".
-    re: new RegExp(`(?<=(?:^|[.!?]\\s+))(?:The|These|Those|All the|Our|My|Your|Their|Its|His|Her) (?:[\\p{L}\\p{N}-]+ )?(\\p{Ll}+s) (?:from|in|of|on|for|with|at|about|inside|under) (?:the|a|an|this|that|our|my|your|their|his|her|its|each|every) (?:${NOT_SLOT}[\\p{L}\\p{N}-]+ ){0,2}(${Object.keys(AGREE_PL).join("|")})(?![\\p{L}'’])`, "gu"),
+    re: new RegExp(`(?<=(?:^|[.!?]\\s+))(?:The|These|Those|All the|Our|My|Your|Their|Its|His|Her) (?:[\\p{L}\\p{N}-]+ )?(\\p{Ll}+s) (?:from|in|of|on|for|with|at|about|inside|under) (?:the|a|an|this|that|our|my|your|their|his|her|its|each|every|both|all|last|next) (?:${NOT_SLOT}[\\p{L}\\p{N}-]+ ){0,2}(${Object.keys(AGREE_PL).join("|")})(?![\\p{L}'’])`, "gu"),
     fix(m) {
       if (SINGULAR_S.test(m[1]!)) return null;
       const verb = m[2]!;
@@ -129,7 +141,7 @@ const PATTERNS: Pattern[] = [
   },
   {
     // "he always study" → "studies"; "My brother work" → "works"
-    re: W(`((?:[Hh]e|[Ss]he)|(?:[Mm]y|[Hh]is|[Hh]er|[Oo]ur|[Yy]our|[Tt]heir) (?:${FAMILY})) ${ADV}(${verbs3})(?! (?:permit|visa|ethic|schedule|shift|experience|place|load|hours|station|history|life|ID|card)s?\\b)`),
+    re: W(`((?:[Hh]e|[Ss]he)|(?:[Mm]y|[Hh]is|[Hh]er|[Oo]ur|[Yy]our|[Tt]heir) (?:${FAMILY})|(?<=(?:^|[.!?]\\s+))The (?:${FAMILY}|${ROLES})) ${ADV}(${verbs3})(?! (?:permit|visa|ethic|schedule|shift|experience|place|load|hours|station|history|life|ID|card)s?\\b)`),
     fix(m, text) {
       const at = m.index ?? 0;
       const before = prevWord(text, at);
@@ -139,6 +151,9 @@ const PATTERNS: Pattern[] = [
       // A past-time sentence wants the past tense, not -s: leave it to the past-tense pattern.
       const sentence = text.slice(0, at).split(/[.!?]\s+/).pop() ?? "";
       if (/\b(?:yesterday|last (?:night|week|month|year|weekend)|ago)\b/i.test(sentence)) return null;
+      // "The client work was late": the verb-looking word is a noun in a compound.
+      const after = text.slice(at + m[0].length).match(/^\s+([\p{L}'’]+)/u)?.[1]?.toLowerCase() ?? "";
+      if (/^(?:is|was|were|are|has|had|will|would|can|could|should|must|may|might)$/.test(after)) return null;
       const verb = m[2]!;
       return { at: m[0].length - verb.length, span: verb, to: S3[verb]! };
     },
@@ -146,10 +161,12 @@ const PATTERNS: Pattern[] = [
   },
   {
     // "Each of the reports need" → "needs"
-    re: WI(`(?:each|every one|neither|either) of (?:the|these|those|my|our|your|their|his|her) \\p{L}+s (${verbs3})`),
+    re: WI(`(each|every one|neither|either) of (?:the|these|those|my|our|your|their|his|her) \\p{L}+s (${verbs3}|are|were|don't)(?![\\p{L}'’])`),
     fix(m) {
-      const verb = m[1]!;
-      return { at: m[0].length - verb.length, span: verb, to: S3[verb.toLowerCase()]! };
+      const verb = m[2]!;
+      // "Neither of them are…" is common and widely accepted; only each/every one is strict.
+      if (TO_SING[verb.toLowerCase()] && !/^(?:each|every one)$/i.test(m[1]!) && !S3[verb.toLowerCase()]) return null;
+      return { at: m[0].length - verb.length, span: verb, to: toSing(verb)! };
     },
     why: "\"Each of…\" is singular, so the verb takes -s.",
   },
@@ -237,6 +254,49 @@ const PATTERNS: Pattern[] = [
       return { at: 0, span: m[0], to: "" };
     },
     why: "Use one linking word, not two: \"Although it rained, we went\" (no \"but\").",
+  },
+
+  {
+    // "Every student in the class have to…" → "has" (sentence start, singular head noun)
+    re: new RegExp(`(?<=(?:^|[.!?]\\s+))(?:Every|Each) (\\p{Ll}+) (?:(?:in|of|on|at|from|with) (?:the|this|that|our|my|your|their|his|her) \\p{Ll}+ )?(have|are|were|don't)(?![\\p{L}'’])`, "gu"),
+    fix(m) {
+      if (/(?<![su])s$/.test(m[1]!) || /^(?:one|day|time|week|year|morning|night|evening)$/.test(m[1]!)) return null;
+      const verb = m[2]!;
+      return { at: m[0].length - verb.length, span: verb, to: toSing(verb)! };
+    },
+    why: "\"Every…\" and \"Each…\" are singular, so the verb is singular too.",
+  },
+  {
+    // "One of my friends live in Toronto" → "lives"; "One of the best features of this phone are" → "is"
+    re: new RegExp(`(?<=(?:^|[.!?]\\s+))One of (?:the|my|our|your|his|her|their|these|those) (?:${NOT_SLOT}\\p{Ll}+ ){0,2}?(\\p{Ll}+s) (?:(?:of|in|at|from|on|for|with) (?:the|this|that|our|my|your|their|his|her|its|these|those) (?:${NOT_SLOT}[\\p{L}\\p{N}-]+ ){1,2}?)?(${verbs3}|are|were|don't)(?![\\p{L}'’])`, "gu"),
+    fix(m) {
+      if (SINGULAR_S.test(m[1]!)) return null;
+      const verb = m[2]!;
+      return { at: m[0].length - verb.length, span: verb, to: toSing(verb)! };
+    },
+    why: "The subject is \"one\", so the verb is singular.",
+  },
+  {
+    // "There is many problems" → "There are many problems"
+    re: new RegExp(`(?<![\\p{L}'’])(?:There|there) (is|was) (?=(?:${NUM_PL})(?![\\p{L}'’-]) (?!(?:${AMOUNT})\\b|of\\b))`, "gu"),
+    fix(m) {
+      const verb = m[1]!;
+      return { at: m[0].length - verb.length - 1, span: verb, to: verb === "is" ? "are" : "were" };
+    },
+    why: "The noun after \"there\" is plural, so use \"there are\" / \"there were\".",
+  },
+  {
+    // "My father don't like…" / "The app don't load" → "doesn't"; "My phone have no storage" / "It have" → "has"
+    re: new RegExp(`(?<=(?:^|[.!?]\\s+|\\b(?:but|because|so|since|when|if) ))(?:${POSS} (?:${FAMILY})|(?:The|This|the|this|${POSS}) (?:${THINGS})|It|it) (have|don't)(?![\\p{L}'’])`, "gu"),
+    fix(m, text) {
+      const verb = m[1]!;
+      if (/^it /i.test(m[0]) && verb === "don't") return null; // Harper already handles "it don't"
+      // "make it have", "does it have", "will it have": the bare form is right after these.
+      const before = prevWord(text, m.index ?? 0);
+      if (BLOCK_BEFORE.has(before) || before.endsWith("n't")) return null;
+      return { at: m[0].length - verb.length, span: verb, to: toSing(verb)! };
+    },
+    why: "The subject is singular, so the verb is singular too.",
   },
 ];
 

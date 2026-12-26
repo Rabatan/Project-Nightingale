@@ -310,3 +310,42 @@ describe("learner nouns: comparatives, uncountables, articles", () => {
     ]) expect(await nouns(t), t).toEqual([]);
   });
 });
+
+describe("subject–verb agreement", () => {
+  const lg = async (t: string) => (await lib.check(t)).filter((s) => s.ruleId === "learner-grammar");
+  it("one of + plural noun takes a singular verb", async () => {
+    expect(await fixAll("One of my friends live in Toronto.")).toBe("One of my friends lives in Toronto.");
+    expect(await fixAll("One of the best features of this phone are its camera.")).toBe("One of the best features of this phone is its camera.");
+    expect(await lg("One of the students who are enrolled has withdrawn.")).toEqual([]);
+    expect(await lg("One of the boxes that were delivered is damaged.")).toEqual([]);
+  });
+  it("every/each + singular noun", async () => {
+    expect(await fixAll("Every student in the class have to sign.")).toBe("Every student in the class has to sign.");
+    expect(await fixAll("Every one of the teachers are invited.")).toBe("Every one of the teachers is invited.");
+    expect(await lg("Every day we have a meeting.")).toEqual([]);
+    expect(await lg("Neither of the options are perfect.")).toEqual([]);
+  });
+  it("there is + plural quantity", async () => {
+    expect(await fixAll("There is many problems.")).toBe("There are many problems.");
+    expect(await fixAll("There was three calls.")).toBe("There were three calls.");
+    expect(await lg("There is ten minutes left.")).toEqual([]);
+    expect(await lg("There was two-factor login.")).toEqual([]);
+    expect(await lg("There is plenty of time.")).toEqual([]);
+  });
+  it("singular people and things with don't/have", async () => {
+    expect(await fixAll("My father don't like it.")).toBe("My father doesn't like it.");
+    expect(await fixAll("The app don't load.")).toBe("The app doesn't load.");
+    expect(await fixAll("My phone have no storage.")).toBe("My phone has no storage.");
+    expect(await fixAll("It have a small problem.")).toBe("It has a small problem.");
+    expect(await lg("My parents don't like it. Does my phone have room? Let it have air.")).toEqual([]);
+  });
+  it("plural subject before a prepositional phrase", async () => {
+    expect(await fixAll("The invoices from last quarter is late.")).toBe("The invoices from last quarter are late.");
+    expect(await fixAll("The results of both experiments shows a trend.")).toBe("The results of both experiments show a trend.");
+  });
+  it("singular role nouns and new verbs, but not noun compounds", async () => {
+    expect(await fixAll("The manager want the report.")).toBe("The manager wants the report.");
+    expect(await fixAll("She always reply late.")).toBe("She always replies late.");
+    expect(await lg("The client work was delayed. Did the manager want a copy?")).toEqual([]);
+  });
+});
