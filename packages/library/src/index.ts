@@ -16,6 +16,7 @@ import { learnerGrammar } from "./rules/learner-grammar.js";
 import { confusedWords } from "./rules/confused-words.js";
 import { verbForms } from "./rules/verb-forms.js";
 import { learnerNouns } from "./rules/learner-nouns.js";
+import { prepositions } from "./rules/prepositions.js";
 
 export type { Rule } from "./rule.js";
 
@@ -25,7 +26,7 @@ export const ALL_RULES: Rule[] = [
   // mechanics
   repeatedWord, aAn, sentenceCapital, extraSpaces, punctuation, lowercaseI,
   // grammar
-  commonErrors, learnerPhrases, didPast, learnerGrammar, confusedWords, verbForms, learnerNouns,
+  commonErrors, learnerPhrases, didPast, learnerGrammar, confusedWords, verbForms, learnerNouns, prepositions,
   // clarity and style
   wordy, longSentence, passive,
 ];

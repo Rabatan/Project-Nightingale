@@ -2,6 +2,7 @@ import { makeSuggestion, type CheckContext, type Checker, type Suggestion, type 
 import { knownCandidates } from "./candidates.js";
 import { Dictionary } from "./dictionary.js";
 import { typoDistance } from "./distance.js";
+import { COMMON_NAMES } from "./extra-words.js";
 
 export interface SpellingOptions {
   dictionary?: Dictionary;
@@ -55,7 +56,7 @@ export class SpellingChecker implements Checker {
           .filter((c) => !this.accepts || this.accepts(text, part.start, part.end, c.word))
           .map((c) => matchCase(part.text, c.word));
         // A capitalised unknown word is probably a name unless there's a very close common fix.
-        if (/^\p{Lu}/u.test(part.text) && !this.isLikelyTypo(part.text)) continue;
+        if (/^\p{Lu}/u.test(part.text) && (COMMON_NAMES.has(part.text.toLowerCase().replace(/['’]s$/, "")) || !this.isLikelyTypo(part.text))) continue;
         out.push(makeSuggestion({
           start: part.start, end: part.end, original: part.text,
           replacements: ranked,
