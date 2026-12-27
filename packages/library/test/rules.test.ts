@@ -349,3 +349,41 @@ describe("subject–verb agreement", () => {
     expect(await lg("The client work was delayed. Did the manager want a copy?")).toEqual([]);
   });
 });
+
+describe("prepositions", () => {
+  const pr = async (t: string) => (await lib.check(t)).filter((s) => s.ruleId === "prepositions");
+  it("adjective and verb + preposition", async () => {
+    expect(await fixAll("I am interested for the job.")).toBe("I am interested in the job.");
+    expect(await fixAll("He is good in maths.")).toBe("He is good at maths.");
+    expect(await fixAll("Kids are afraid from dogs.")).toBe("Kids are afraid of dogs.");
+    expect(await fixAll("It depends from the weather.")).toBe("It depends on the weather.");
+    expect(await fixAll("We arrived to the airport.")).toBe("We arrived at the airport.");
+    expect(await fixAll("We arrived to Lahore.")).toBe("We arrived in Lahore.");
+    expect(await fixAll("She is capable to handle it.")).toBe("She is capable of handling it.");
+    expect(await fixAll("He is capable to run fast.")).toBe("He is capable of running fast.");
+    expect(await fixAll("We are proud on our team.")).toBe("We are proud of our team.");
+    expect(await fixAll("Who is responsible of the server?")).toBe("Who is responsible for the server?");
+    expect(await fixAll("I listen music daily.")).toBe("I listen to music daily.");
+    expect(await fixAll("Sara married with Ahmed.")).toBe("Sara married Ahmed.");
+  });
+  it("time prepositions", async () => {
+    expect(await fixAll("See you in Monday.")).toBe("See you on Monday.");
+    expect(await fixAll("I run at the morning.")).toBe("I run in the morning.");
+    expect(await fixAll("He wakes up in night.")).toBe("He wakes up at night.");
+    expect(await fixAll("It was founded on 2019 by us.")).toBe("It was founded in 2019 by us.");
+    expect(await fixAll("Call me on 5 pm today.")).toBe("Call me at 5 pm today.");
+    expect(await fixAll("She was born at January.")).toBe("She was born in January.");
+    const w = await pr("I work in the weekend.");
+    expect(w[0]?.replacements).toEqual(["at the weekend", "on the weekend"]);
+  });
+  it("leaves correct look-alikes alone", async () => {
+    for (const t of [
+      "She is good in a crisis and looks good in red.", "I was afraid from the start.", "We arrived to find it locked.",
+      "It was very responsible of the company to recall the cars.", "That was responsible of you.", "He was proud on the day.",
+      "She was proud on her wedding day.", "It depended from day to day.", "Prices fell in Friday's session.",
+      "A dip in Monday trading.", "We met at the morning briefing.", "She teaches in night school.", "Use night mode or work in night mode.",
+      "We reported on 2019 and 2020.", "Let's look at January.", "We met at January's meeting.", "The flight leaves at 1900.",
+      "Prices at 2019 levels.", "Read the weekend edition, in the weekend edition.", "Anyone interested, for details call me.",
+    ]) expect(await pr(t), t).toEqual([]);
+  });
+});

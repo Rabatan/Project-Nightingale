@@ -6,6 +6,10 @@ export interface Phrase {
   find: string;
   /** Replacement; "$1" etc. refer to capture groups. Omit to flag without a fix. */
   fix?: string;
+  /** Several replacements, best first ("$1" etc. allowed). Used instead of `fix`. */
+  fixes?: string[];
+  /** Computes the replacements from the match, for fixes a template can't express. */
+  replace?: (m: RegExpMatchArray) => string[];
   why: string;
   /** Match case exactly (default: ignore case). */
   caseSensitive?: boolean;
@@ -30,12 +34,9 @@ export function phraseRule(o: {
         p.re.lastIndex = 0;
         for (const m of text.matchAll(p.re)) {
           const start = m.index ?? 0, original = m[0];
-          let replacements: string[] = [];
-          if (p.fix !== undefined) {
-            let r = p.fix.replace(/\$(\d)/g, (_, g) => m[Number(g)] ?? "");
-            if (/^\p{Lu}/u.test(original) && r) r = r[0]!.toUpperCase() + r.slice(1);
-            replacements = [r];
-          }
+          const templates = p.fixes ?? (p.fix !== undefined ? [p.fix] : []);
+          const raw = p.replace ? p.replace(m) : templates.map((t) => t.replace(/\$(\d)/g, (_, g) => m[Number(g)] ?? ""));
+          const replacements = raw.map((r) => (/^\p{Lu}/u.test(original) && r ? r[0]!.toUpperCase() + r.slice(1) : r));
           out.push(makeSuggestion({
             start, end: start + original.length, original, replacements,
             category: o.category, confidence: o.confidence, source: "library",

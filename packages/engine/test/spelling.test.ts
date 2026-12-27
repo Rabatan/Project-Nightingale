@@ -54,4 +54,8 @@ describe("spelling engine", () => {
     expect(typoDistance("teh", "the")).toBeLessThan(typoDistance("teh", "tea"));
     expect(typoDistance("untill", "until")).toBeLessThan(1);
   });
+  it("accepts common first names when capitalised, and maths / pm", async () => {
+    expect(await flagged("Ahmed and Ayesha met Ravi at 5 pm. Ahmed's maths class ended.")).toEqual([]);
+    expect(sc.suggest("ahmed")).not.toEqual([]);
+  });
 });

@@ -1,0 +1,67 @@
+{"text": "Dear Ms. Patel, I am interested for the marketing internship and would like to know the next steps.", "expect": [{"original": "interested for", "fix": "interested in"}], "tags": ["non-native", "prepositions", "en-IN", "email"]}
+{"text": "Many students are interested on learning a second language.", "expect": [{"original": "interested on", "fix": "interested in"}], "tags": ["non-native", "prepositions", "es"]}
+{"text": "Ravi is very good in data analysis, so the team asked him to lead the report.", "expect": [{"original": "good in", "fix": "good at"}], "tags": ["non-native", "prepositions", "en-IN"]}
+{"text": "My brother is not good in math, but he is excellent at drawing.", "expect": [{"original": "good in", "fix": "good at"}], "tags": ["non-native", "prepositions", "ar"]}
+{"text": "Don't be afraid from the dog, he is very friendly.", "expect": [{"original": "afraid from", "fix": "afraid of"}], "tags": ["non-native", "prepositions", "ar"]}
+{"text": "Many children are afraid from spiders.", "expect": [{"original": "afraid from", "fix": "afraid of"}], "tags": ["non-native", "prepositions", "ar"]}
+{"text": "The delivery date depends from the weather, so I will confirm it tomorrow.", "expect": [{"original": "depends from", "fix": "depends on"}], "tags": ["non-native", "prepositions", "es"]}
+{"text": "Our budget depends from the approval of the new project.", "expect": [{"original": "depends from", "fix": "depends on"}], "tags": ["non-native", "prepositions", "es"]}
+{"text": "The train will arrive to the station at 9 pm, so please pick me up then.", "expect": [{"original": "arrive to", "fix": "arrive at"}], "tags": ["non-native", "prepositions", "es"]}
+{"text": "We will arrive to Delhi on Monday morning.", "expect": [{"original": "arrive to", "fix": "arrive in"}], "tags": ["non-native", "prepositions", "en-PK"]}
+{"text": "Our new assistant is capable to handle the client calls without help.", "expect": [{"original": "capable to handle", "fix": "capable of handling"}], "tags": ["non-native", "prepositions", "en-IN"]}
+{"text": "I think she is capable to finish the project by Friday.", "expect": [{"original": "capable to finish", "fix": "capable of finishing"}], "tags": ["non-native", "prepositions", "zh"]}
+{"text": "We are proud on the team's results this quarter.", "expect": [{"original": "proud on", "fix": "proud of"}], "tags": ["non-native", "prepositions", "en-PK", "email"]}
+{"text": "My mother is very proud on my exam results.", "expect": [{"original": "proud on", "fix": "proud of"}], "tags": ["non-native", "prepositions", "en-PK"]}
+{"text": "Who is responsible of the server maintenance this week?", "expect": [{"original": "responsible of", "fix": "responsible for"}], "tags": ["non-native", "prepositions", "es", "technical"]}
+{"text": "The class monitor is responsible of closing the windows.", "expect": [{"original": "responsible of", "fix": "responsible for"}], "tags": ["non-native", "prepositions", "en-IN"]}
+{"text": "I usually listen music while I study.", "expect": [{"original": "listen music", "fix": "listen to music"}], "tags": ["non-native", "prepositions", "zh"]}
+{"text": "Students should not listen music during the exam.", "expect": [{"original": "listen music", "fix": "listen to music"}], "tags": ["non-native", "prepositions", "zh"]}
+{"text": "Did you know that Sara married with Ahmed last year?", "expect": [{"original": "married with", "fix": "married"}], "tags": ["non-native", "prepositions", "ar"]}
+{"text": "Hi team, Nadia married with Omar in June, so she will be on leave for two weeks.", "expect": [{"original": "married with", "fix": "married"}], "tags": ["non-native", "prepositions", "ar", "email"]}
+{"text": "The team meeting got moved in Monday at 10.", "expect": [{"original": "in Monday", "fix": "on Monday"}], "tags": ["non-native", "prepositions", "en-PK"]}
+{"text": "Sorry I missed the call, I'm off in Friday so I'll reply next week.", "expect": [{"original": "in Friday", "fix": "on Friday"}], "tags": ["non-native", "prepositions", "texting"]}
+{"text": "Hi Sarah, the parcel should arrive in Friday afternoon, so please sign for it.", "expect": [{"original": "in Friday", "fix": "on Friday"}], "tags": ["non-native", "prepositions", "email"]}
+{"text": "I usually check my email at the morning before coffee.", "expect": [{"original": "at the morning", "fix": "in the morning"}], "tags": ["non-native", "prepositions", "es"]}
+{"text": "Our history class starts at the morning on weekdays.", "expect": [{"original": "at the morning", "fix": "in the morning"}], "tags": ["non-native", "prepositions", "ar"]}
+{"text": "Please send me the draft at the morning so I can review it before lunch.", "expect": [{"original": "at the morning", "fix": "in the morning"}], "tags": ["non-native", "prepositions", "email"]}
+{"text": "My little brother often wakes up in night and cries.", "expect": [{"original": "in night", "fix": "at night"}], "tags": ["non-native", "prepositions", "en-IN"]}
+{"text": "The pharmacy stays open in night for emergency prescriptions.", "expect": [{"original": "in night", "fix": "at night"}], "tags": ["non-native", "prepositions", "en-PK"]}
+{"text": "Don't text me in night, my phone is on silent and I'll see it tomorrow.", "expect": [{"original": "in night", "fix": "at night"}], "tags": ["non-native", "prepositions", "texting"]}
+{"text": "I graduated from the university on 2019 with a degree in biology.", "expect": [{"original": "on 2019", "fix": "in 2019"}], "tags": ["non-native", "prepositions", "zh"]}
+{"text": "The company was founded on 2019 by three engineers from Porto.", "expect": [{"original": "on 2019", "fix": "in 2019"}], "tags": ["non-native", "prepositions", "es"]}
+{"text": "Let's meet at the cafe in 5 o'clock tomorrow.", "expect": [{"original": "in 5 o'clock", "fix": "at 5 o'clock"}], "tags": ["non-native", "prepositions", "ar"]}
+{"text": "The store closes on 5 pm on Sundays.", "expect": [{"original": "on 5 pm", "fix": "at 5 pm"}], "tags": ["non-native", "prepositions", "es"]}
+{"text": "Can you join the Zoom call on 5 pm today?", "expect": [{"original": "on 5 pm", "fix": "at 5 pm"}], "tags": ["non-native", "prepositions", "email"]}
+{"text": "We're launching the new version at January next year.", "expect": [{"original": "at January", "fix": "in January"}], "tags": ["non-native", "prepositions", "es"]}
+{"text": "My sister was born at January, so she's a winter baby.", "expect": [{"original": "at January", "fix": "in January"}], "tags": ["non-native", "prepositions", "ar"]}
+{"text": "Let's catch up in the weekend, I'm free after the 12th.", "expect": [{"original": "in the weekend", "fix": "at the weekend"}], "tags": ["non-native", "prepositions", "texting"]}
+{"text": "Are you working in the weekend or can we go hiking?", "expect": [{"original": "in the weekend", "fix": "on the weekend"}], "tags": ["non-native", "prepositions", "zh"]}
+{"text": "The gym is closed in the weekend for maintenance.", "expect": [{"original": "in the weekend", "fix": "at the weekend"}], "tags": ["non-native", "prepositions", "en-PK"]}
+{"text": "She stays calm and is good in a crisis.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "The train will arrive at the station at nine.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "Who is responsible for the server maintenance this week?", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "I like to listen to music while I study.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "I am interested in the marketing internship.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "Ahmed is married to Sara, and they live in Lahore.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "Many workers suffer from back pain after long hours.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "I'm working at the weekend, but I'm free on Sunday.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "We usually relax on the weekend.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "In the night I heard a noise downstairs.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "Born in May, she always celebrates with a big party.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "Let's meet on January 5th to plan the trip.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "The building was finished in 2019.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "We arrived to find the office locked and the lights off.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "It was very responsible of you to call ahead.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "I was afraid from the very beginning that the plan would fail.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "She looks good in red, and he looks good in blue.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "Please bring the slides to Monday's meeting; the notes are in Monday's folder.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "The details are in the weekend edition of the paper.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "She teaches English in night school twice a week.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "Switch the app to dark mode or use it in night mode.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "Let's take a look at January before we plan February.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "The flight departs at 1900 from Gate 4.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "Prices are shown at 2019 levels for comparison.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "He was proud on the day his daughter graduated.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "We discussed the report at the morning briefing.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "The report focuses on January sales in Karachi.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
+{"text": "Anyone interested in the trip should sign up on Monday.", "expect": [], "tags": ["no-false-alarm", "tricky-correct", "prepositions"]}
