@@ -17,6 +17,7 @@ export const EXTRA_WORDS: [number, string[]][] = [
     "npm", "lockfile", "lockfiles", "rebase", "rebases", "rebased", "rebasing", "fixup", "fixups",
     "config", "configs", "localhost", "stdout", "stderr", "stdin", "codebase", "codebases",
     "refactor", "refactors", "refactored", "refactoring", "linter", "linters", "frontend", "backend",
+    "offline",
   ]],
   // British school subjects and clock abbreviations ("good at maths", "at 5 pm").
   [35, ["maths", "pm"]],

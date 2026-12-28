@@ -22,6 +22,8 @@ export const confusedWords = phraseRule({
   confidence: 0.85,
   phrases: [
     { find: `your(?= (?:the|${STATE})(?![\\p{L}'’-]))`, fix: "you're", why: "Use \"you're\" (you are) here; \"your\" shows possession." },
+    // "You're welcome to join"; not "your welcome to the team" (the noun).
+    { find: "your(?= welcome to (?!the|our|my|your|his|her|their|this|a|an)\\p{Ll})", fix: "you're", why: "Use \"you're welcome to\" (you are welcome to) to invite someone." },
     { find: `your(?= welcome\\s*[.!,]|\\s+welcome$)`, fix: "you're", why: "The reply is \"you're welcome\" (you are welcome)." },
     { find: `their(?= (?:${STATE}|going to)(?![\\p{L}'’-]))`, fix: "they're", why: "Use \"they're\" (they are) here; \"their\" shows possession." },
     { find: "their(?= (?:is|was|are|were|isn't|wasn't|aren't|weren't)(?![\\p{L}'’-]))", fix: "there", why: "Use \"there\" in \"there is / there are\"." },

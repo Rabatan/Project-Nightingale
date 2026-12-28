@@ -10,16 +10,23 @@ export class HarperChecker implements Checker {
   readonly name = "harper";
   private linter: Linter;
   private skip: Set<string>;
+  private accepts?: (text: string, start: number, end: number, replacement: string) => boolean;
 
   /**
    * @param binary Harper's WASM module. In Node use `binaryInlined` from
    *   "harper.js/binaryInlined"; in the extension load the .wasm file by URL.
    * @param options.skipKinds Harper lint kinds to ignore, e.g. ["Spelling"]
    *   once Nightingale's own engine handles spelling.
+   * @param options.accepts Veto from Nightingale's library (`Library.accepts`): replacements it
+   *   rejects are dropped, and a lint whose every replacement is rejected is dropped too.
    */
-  constructor(binary: BinaryModule, options: { skipKinds?: string[] } = {}) {
+  constructor(binary: BinaryModule, options: {
+    skipKinds?: string[];
+    accepts?: (text: string, start: number, end: number, replacement: string) => boolean;
+  } = {}) {
     this.linter = new LocalLinter({ binary });
     this.skip = new Set(options.skipKinds ?? []);
+    this.accepts = options.accepts;
   }
 
   setup(): Promise<void> {
@@ -29,26 +36,31 @@ export class HarperChecker implements Checker {
   async check(text: string): Promise<Suggestion[]> {
     const lints = await this.linter.lint(text);
     const toUtf16 = codePointToUtf16(text);
-    return lints.filter((lint) => !this.skip.has(lint.lint_kind())).map((lint) => {
+    const out: Suggestion[] = [];
+    for (const lint of lints) {
+      if (this.skip.has(lint.lint_kind())) continue;
       const span = lint.span();
       const start = toUtf16(span.start), end = toUtf16(span.end);
       const original = text.slice(start, end);
-      const replacements = unique(
+      const proposed = unique(
         lint.suggestions().map((s) =>
           s.kind() === SuggestionKind.Remove ? ""
           : s.kind() === SuggestionKind.InsertAfter ? original + s.get_replacement_text()
           : s.get_replacement_text(),
         ),
       );
-      return makeSuggestion({
+      const replacements = this.accepts ? proposed.filter((r) => this.accepts!(text, start, end, r)) : proposed;
+      if (proposed.length && !replacements.length) continue;
+      out.push(makeSuggestion({
         start, end, original, replacements,
         category: mapKind(lint.lint_kind()),
         confidence: replacements.length ? 0.75 : 0.6,
         source: "harper",
         ruleId: lint.lint_kind(),
         explanation: lint.message(),
-      });
-    });
+      }));
+    }
+    return out;
   }
 }
 

@@ -16,7 +16,7 @@ const pipeline = new Pipeline({
   checkers: [
     library,
     new SpellingChecker({ accepts: (t, s, e, r) => library.accepts(t, s, e, r) }),
-    new HarperChecker(binaryInlined, { skipKinds: ["Spelling"] }),
+    new HarperChecker(binaryInlined, { skipKinds: ["Spelling"], accepts: (t, s, e, r) => library.accepts(t, s, e, r) }),
   ],
 });
 const suggestions = await pipeline.check(text);

@@ -24,11 +24,12 @@ let active: string | null = null;
 let version = 0;
 let timer: number | undefined;
 
+const library = new Library();
 const harper = new HarperChecker(
   createBinaryModuleFromUrl(new URL("harper_wasm_slim_bg.wasm", location.href).href),
-  { skipKinds: ["Spelling"] }, // spelling comes from Nightingale's own engine
+  // spelling comes from Nightingale's own engine; the library can veto Harper's fixes
+  { skipKinds: ["Spelling"], accepts: (t, s, e, r) => library.accepts(t, s, e, r) },
 );
-const library = new Library();
 const spelling = new SpellingChecker({ accepts: (t, s, e, r) => library.accepts(t, s, e, r) });
 const pipeline = new Pipeline({ checkers: [library, spelling, harper] });
 

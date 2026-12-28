@@ -7,11 +7,12 @@ import type { CheckResponse, Request } from "./messages.js";
 
 // Everything runs locally inside the extension. No text ever leaves the browser.
 // The .wasm file is copied into dist/ by build.mjs.
+const library = new Library();
 const harper = new HarperChecker(
   createBinaryModuleFromUrl(chrome.runtime.getURL("harper_wasm_slim_bg.wasm")),
-  { skipKinds: ["Spelling"] }, // spelling comes from Nightingale's own engine
+  // spelling comes from Nightingale's own engine; the library can veto Harper's fixes
+  { skipKinds: ["Spelling"], accepts: (t, s, e, r) => library.accepts(t, s, e, r) },
 );
-const library = new Library();
 const spelling = new SpellingChecker({ accepts: (t, s, e, r) => library.accepts(t, s, e, r) });
 const pipeline = new Pipeline({ checkers: [library, spelling, harper] });
 

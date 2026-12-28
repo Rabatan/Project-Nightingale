@@ -1,0 +1,56 @@
+{"text": "Hi Priya, the report is almost ready but the figures dont match the June totals yet, so I will send it tomorrow.", "expect": [{"original": "dont", "fix": "don't"}], "tags": ["apostrophe", "contraction", "email", "en-GB"]}
+{"text": "Bro, the wifi doesnt work again. Can you check the router once?", "expect": [{"original": "doesnt", "fix": "doesn't"}], "tags": ["apostrophe", "contraction", "texting", "en-IN"]}
+{"text": "Many students didnt finish the reading before class, which made the discussion difficult.", "expect": [{"original": "didnt", "fix": "didn't"}], "tags": ["apostrophe", "contraction", "academic", "en-US"]}
+{"text": "Honestly, the new update isnt worth the wait because the app still crashes every time I open the camera.", "expect": [{"original": "isnt", "fix": "isn't"}], "tags": ["apostrophe", "contraction", "social-media", "en-PK"]}
+{"text": "Thank you for your patience. We cant approve the refund until the invoice is signed by the finance team.", "expect": [{"original": "cant", "fix": "can't"}], "tags": ["apostrophe", "contraction", "email", "non-native"]}
+{"text": "Sorry, I wont be able to come tonight because my mom needs me at home.", "expect": [{"original": "wont", "fix": "won't"}], "tags": ["apostrophe", "contraction", "texting", "en-US"]}
+{"text": "Im so proud of my team after that match!", "expect": [{"original": "Im", "fix": "I'm"}], "tags": ["apostrophe", "contraction", "social-media", "en-IN"]}
+{"text": "The kids are excited because theyre going to the zoo on Saturday, so please pack their lunch.", "expect": [{"original": "theyre", "fix": "they're"}], "tags": ["apostrophe", "contraction", "email", "en-PK", "non-native"]}
+{"text": "I havent received the parcel yet, although the tracking page says it was delivered.", "expect": [{"original": "havent", "fix": "haven't"}], "tags": ["apostrophe", "contraction", "email", "en-GB"]}
+{"text": "The manager hasnt replied to my leave application, so I will remind him on Monday.", "expect": [{"original": "hasnt", "fix": "hasn't"}], "tags": ["apostrophe", "contraction", "email", "en-IN", "non-native"]}
+{"text": "We couldnt find parking near the stadium, so we watched the match at a cafe.", "expect": [{"original": "couldnt", "fix": "couldn't"}], "tags": ["apostrophe", "contraction", "texting", "en-AU"]}
+{"text": "The meeting wasnt very useful, to be honest.", "expect": [{"original": "wasnt", "fix": "wasn't"}], "tags": ["apostrophe", "contraction", "email", "en-US"]}
+{"text": "The new interns arent sure where to sit, so could someone show them around?", "expect": [{"original": "arent", "fix": "aren't"}], "tags": ["apostrophe", "contraction", "email", "en-GB"]}
+{"text": "Ive attached the signed form and the receipt for your records.", "expect": [{"original": "Ive", "fix": "I've"}], "tags": ["apostrophe", "contraction", "email", "en-PK"]}
+{"text": "Youre going to love the new cafe near the station.", "expect": [{"original": "Youre", "fix": "You're"}], "tags": ["apostrophe", "contraction", "texting", "en-US"]}
+{"text": "You shouldnt leave your laptop unlocked in the library.", "expect": [{"original": "shouldnt", "fix": "shouldn't"}], "tags": ["apostrophe", "contraction", "academic", "en-IN"]}
+{"text": "She said she wouldnt mind covering my shift on Friday.", "expect": [{"original": "wouldnt", "fix": "wouldn't"}], "tags": ["apostrophe", "contraction", "texting", "en-CA"]}
+{"text": "Thats exactly what I told the landlord yesterday.", "expect": [{"original": "Thats", "fix": "That's"}], "tags": ["apostrophe", "contraction", "texting", "en-GB"]}
+{"text": "Lets meet at the library after lunch and finish the slides together.", "expect": [{"original": "Lets", "fix": "Let's"}], "tags": ["apostrophe", "contraction", "texting", "non-native"]}
+{"text": "The company changed it's logo last month, so please update the brand guide before printing.", "expect": [{"original": "it's", "fix": "its"}], "tags": ["apostrophe", "its-vs-it's", "email", "en-GB"]}
+{"text": "Its raining so hard here that we will watch the match at home.", "expect": [{"original": "Its", "fix": "It's"}], "tags": ["apostrophe", "its-vs-it's", "texting", "en-IN"]}
+{"text": "The cafe opened last week and its already the busiest place on the street.", "expect": [{"original": "its", "fix": "it's"}], "tags": ["apostrophe", "its-vs-it's", "social-media", "en-GB"]}
+{"text": "That phone case is cute, but its too small for my phone.", "expect": [{"original": "its", "fix": "it's"}], "tags": ["apostrophe", "its-vs-it's", "texting", "en-US"]}
+{"text": "Note: its been three years since the old bridge was repaired.", "expect": [{"original": "its been", "fix": "it's been"}], "tags": ["apostrophe", "its-vs-it's", "email", "en-PK"]}
+{"text": "I tried calling the office, but its hard to get through before ten.", "expect": [{"original": "its", "fix": "it's"}], "tags": ["apostrophe", "its-vs-it's", "email", "en-IN"]}
+{"text": "The parcel is on it's way and should arrive by Thursday.", "expect": [{"original": "it's", "fix": "its"}], "tags": ["apostrophe", "its-vs-it's", "email", "en-GB"]}
+{"text": "Each department will present the results of it's survey at the town hall.", "expect": [{"original": "it's", "fix": "its"}], "tags": ["apostrophe", "its-vs-it's", "email", "non-native"]}
+{"text": "I bought two apple's at the market, plus three bananas for the kids.", "expect": [{"original": "apple's", "fix": "apples"}], "tags": ["apostrophe", "plural", "social-media", "en-IN"]}
+{"text": "Our shop is having a sale on all T-shirt's this weekend only!", "expect": [{"original": "T-shirt's", "fix": "T-shirts"}], "tags": ["apostrophe", "plural", "social-media", "en-GB"]}
+{"text": "Please bring two chair's and one table from the store room.", "expect": [{"original": "chair's", "fix": "chairs"}], "tags": ["apostrophe", "plural", "texting", "en-IN"]}
+{"text": "We have received three complaint's about delayed deliveries this month.", "expect": [{"original": "complaint's", "fix": "complaints"}], "tags": ["apostrophe", "plural", "email", "en-GB"]}
+{"text": "Many student's in our class struggle with long essays, so the teacher gave extra time.", "expect": [{"original": "student's", "fix": "students"}], "tags": ["apostrophe", "plural", "academic", "non-native", "en-PK"]}
+{"text": "Thanks for the quick reply. Your welcome to join the call at 3 pm.", "expect": [{"original": "Your", "fix": "You're"}], "tags": ["apostrophe", "confused-words", "email", "en-GB"]}
+{"text": "Happy to help, and your welcome to borrow my charger anytime.", "expect": [{"original": "your", "fix": "you're"}], "tags": ["apostrophe", "confused-words", "texting", "en-GB"]}
+{"text": "Who's car is parked in front of the school gate? It is blocking the ambulance route.", "expect": [{"original": "Who's", "fix": "Whose"}], "tags": ["apostrophe", "confused-words", "en-IN"]}
+{"text": "The teacher asked who's pen was lying on the floor, but nobody answered.", "expect": [{"original": "who's", "fix": "whose"}], "tags": ["apostrophe", "confused-words", "academic", "non-native", "en-IN"]}
+{"text": "The team lost its best player to injury in the second half.", "expect": [], "tags": ["apostrophe", "tricky-correct", "news"]}
+{"text": "Thanks for your message. It's been a busy week here, so I'll reply in full on Monday.", "expect": [], "tags": ["apostrophe", "tricky-correct", "email"]}
+{"text": "The students' results were posted on the portal this morning.", "expect": [], "tags": ["apostrophe", "tricky-correct", "news"]}
+{"text": "We visited the Joneses' house in Leeds during the summer.", "expect": [], "tags": ["apostrophe", "tricky-correct", "en-GB"]}
+{"text": "James's car is parked outside the library.", "expect": [], "tags": ["apostrophe", "tricky-correct", "names"]}
+{"text": "Sales soared in the 1990s, and many firms expanded overseas.", "expect": [], "tags": ["apostrophe", "tricky-correct", "news"]}
+{"text": "The department hired three PhDs, and two MPs joined its advisory panel.", "expect": [], "tags": ["apostrophe", "tricky-correct", "news", "en-GB"]}
+{"text": "As is his wont, he arrived twenty minutes early.", "expect": [], "tags": ["apostrophe", "tricky-correct", "formal"]}
+{"text": "The crab hid in its shell until the tide turned.", "expect": [], "tags": ["apostrophe", "tricky-correct"]}
+{"text": "They wed in June at a small chapel near the coast.", "expect": [], "tags": ["apostrophe", "tricky-correct", "news"]}
+{"text": "She lets me drive her car on the motorway when she is tired.", "expect": [], "tags": ["apostrophe", "tricky-correct", "en-GB"]}
+{"text": "Whose umbrella is this on the hall stand?", "expect": [], "tags": ["apostrophe", "tricky-correct", "en-GB"]}
+{"text": "We spent the evening listening to rock 'n' roll records.", "expect": [], "tags": ["apostrophe", "tricky-correct"]}
+{"text": "Patrick O'Brien will chair the session on Thursday.", "expect": [], "tags": ["apostrophe", "tricky-correct", "names"]}
+{"text": "'Don't be late,' she said, 'or we'll leave without you.'", "expect": [], "tags": ["apostrophe", "tricky-correct", "en-GB", "quotes"]}
+{"text": "Running late, I'll be there in ten minutes. Don't start without me!", "expect": [], "tags": ["apostrophe", "tricky-correct", "texting"]}
+{"text": "The app works offline, and its sync engine catches up when you reconnect.", "expect": [], "tags": ["apostrophe", "tricky-correct", "technical"]}
+{"text": "Two weeks' notice is required, and many people's leave was cancelled last year.", "expect": [], "tags": ["apostrophe", "tricky-correct", "email", "en-GB"]}
+{"text": "My car's in the garage, so I'll take the bus today.", "expect": [], "tags": ["apostrophe", "tricky-correct", "texting"]}
+{"text": "The museum reopened after its hard winter, and it's busier than ever.", "expect": [], "tags": ["apostrophe", "tricky-correct", "news"]}
