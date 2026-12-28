@@ -387,3 +387,43 @@ describe("prepositions", () => {
     ]) expect(await pr(t), t).toEqual([]);
   });
 });
+
+describe("apostrophes", () => {
+  it("adds missing apostrophes to contractions", async () => {
+    expect(await fixAll("The figures dont match and I havent checked.")).toBe("The figures don't match and I haven't checked.");
+    expect(await fixAll("Im sure Ive sent it.")).toBe("I'm sure I've sent it.");
+    expect(await fixAll("We cant approve it and I wont be there.")).toBe("We can't approve it and I won't be there.");
+    expect(await fixAll("Lets meet after lunch.")).toBe("Let's meet after lunch.");
+  });
+  it("keeps the real words wont, cant, lets and Ive", async () => {
+    expect(await lib.check("As is his wont, he came early. She was wont to sing.")).toEqual([]);
+    expect(await lib.check("Their cant about values fooled nobody. She lets me drive. Jony Ive spoke.")).toEqual([]);
+  });
+  it("vetoes other checkers' changes to the idiom 'wont'", () => {
+    const l = new Library(), t = "As is his wont, he came.", at = t.indexOf("wont");
+    expect(l.accepts(t, at, at + 4, "want")).toBe(false);
+    expect(l.accepts("I wont go.", 2, 6, "won't")).toBe(true);
+  });
+  it("fixes its/it's in both directions", async () => {
+    expect(await fixAll("Its raining and its already late.")).toBe("It's raining and it's already late.");
+    expect(await fixAll("I tried, but its hard to say.")).toBe("I tried, but it's hard to say.");
+    expect(await fixAll("The parcel is on it's way.")).toBe("The parcel is on its way.");
+    expect(await fixAll("The company changed it's logo.")).toBe("The company changed its logo.");
+  });
+  it("keeps correct its and it's", async () => {
+    expect(await lib.check("The team lost its best player. It's been a long week.")).toEqual([]);
+    expect(await lib.check("The government and its never-ending reforms. The crab hid in its shell.")).toEqual([]);
+  });
+  it("removes apostrophes from plurals after quantifiers", async () => {
+    expect(await fixAll("I bought two apple's and three box's.")).toBe("I bought two apples and three boxes.");
+    expect(await fixAll("Many student's in our class agree.")).toBe("Many students in our class agree.");
+  });
+  it("keeps real possessives", async () => {
+    expect(await lib.check("Many people's cars were towed. Two weeks' notice is needed. My car's in the garage.")).toEqual([]);
+    expect(await lib.check("Some student's bag was left behind. All today's news is good.")).toEqual([]);
+  });
+  it("you're welcome to", async () => {
+    expect(await fixAll("Your welcome to join us.")).toBe("You're welcome to join us.");
+    expect(await lib.check("Your welcome to the team was lovely.")).toEqual([]);
+  });
+});
