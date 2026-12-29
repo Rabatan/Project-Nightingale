@@ -1,0 +1,60 @@
+{"text": "Yesterday I call my landlord about the broken heater.", "expect": [{"original": "call", "fix": "called"}], "tags": ["tense", "non-native", "en-PK", "texting"]}
+{"text": "Last week my manager send me the revised budget file.", "expect": [{"original": "send", "fix": "sent"}], "tags": ["tense", "non-native", "en-IN", "email"]}
+{"text": "Three years ago she move to Toronto with her husband.", "expect": [{"original": "move", "fix": "moved"}], "tags": ["tense", "non-native", "zh", "formal"]}
+{"text": "We visit the Lahore office last month to sign the contract.", "expect": [{"original": "visit", "fix": "visited"}], "tags": ["tense", "non-native", "en-PK", "email"]}
+{"text": "Last Monday the client pay the invoice in full.", "expect": [{"original": "pay", "fix": "paid"}], "tags": ["tense", "non-native", "ar", "email"]}
+{"text": "Last night the team finish the slides before the review.", "expect": [{"original": "finish", "fix": "finished"}], "tags": ["tense", "non-native", "es", "formal"]}
+{"text": "I write to the bank twelve days ago but nobody has replied.", "expect": [{"original": "write", "fix": "wrote"}], "tags": ["tense", "non-native", "en-PK", "email"]}
+{"text": "He join the football club last Monday.", "expect": [{"original": "join", "fix": "joined"}], "tags": ["tense", "non-native", "en-IN", "texting"]}
+{"text": "Yesterday my sister take the train to Karachi.", "expect": [{"original": "take", "fix": "took"}], "tags": ["tense", "non-native", "en-PK", "texting"]}
+{"text": "Two weeks ago we order sixty boxes of paper for the office.", "expect": [{"original": "order", "fix": "ordered"}], "tags": ["tense", "non-native", "ar", "email"]}
+{"text": "Last year the company give bonuses to all staff.", "expect": [{"original": "give", "fix": "gave"}], "tags": ["tense", "non-native", "zh", "formal"]}
+{"text": "The doctor see me yesterday and prescribed antibiotics.", "expect": [{"original": "see", "fix": "saw"}], "tags": ["tense", "non-native", "es", "texting"]}
+{"text": "Five minutes ago I reply to your message but the signal dropped.", "expect": [{"original": "reply", "fix": "replied"}], "tags": ["tense", "non-native", "en-IN", "texting"]}
+{"text": "Last month our supplier arrive late with the spare parts.", "expect": [{"original": "arrive", "fix": "arrived"}], "tags": ["tense", "non-native", "en-PK", "formal"]}
+{"text": "Yesterday I find my old notebook under the bed.", "expect": [{"original": "find", "fix": "found"}], "tags": ["tense", "non-native", "ar", "texting"]}
+{"text": "Three days ago the team start the migration without telling us.", "expect": [{"original": "start", "fix": "started"}], "tags": ["tense", "non-native", "zh", "email"]}
+{"text": "My cousin ask me for money again yesterday.", "expect": [{"original": "ask", "fix": "asked"}], "tags": ["tense", "non-native", "en-PK", "texting"]}
+{"text": "Two years ago my father go to Saudi Arabia for work.", "expect": [{"original": "go", "fix": "went"}], "tags": ["tense", "non-native", "en-IN", "texting"]}
+{"text": "Last week the auditors come to our office for the review.", "expect": [{"original": "come", "fix": "came"}], "tags": ["tense", "non-native", "es", "formal"]}
+{"text": "I tell the HR team about the problem yesterday, but nothing happened.", "expect": [{"original": "tell", "fix": "told"}], "tags": ["tense", "non-native", "zh", "email"]}
+{"text": "I have seen him yesterday at the mall.", "expect": [{"original": "have seen", "fix": "saw"}], "tags": ["tense", "non-native", "en-IN", "texting"]}
+{"text": "She has joined the company in 2019.", "expect": [{"original": "has joined", "fix": "joined"}], "tags": ["tense", "non-native", "en-PK", "formal"]}
+{"text": "We have visited Murree last summer.", "expect": [{"original": "have visited", "fix": "visited"}], "tags": ["tense", "non-native", "en-PK", "email"]}
+{"text": "They have finished the audit two weeks ago.", "expect": [{"original": "have finished", "fix": "finished"}], "tags": ["tense", "non-native", "en-IN", "formal"]}
+{"text": "My manager has sent the report last Friday.", "expect": [{"original": "has sent", "fix": "sent"}], "tags": ["tense", "non-native", "en-IN", "email"]}
+{"text": "I have bought this phone three years ago.", "expect": [{"original": "have bought", "fix": "bought"}], "tags": ["tense", "non-native", "ar", "texting"]}
+{"text": "He has gone to Lahore last week for the wedding.", "expect": [{"original": "has gone", "fix": "went"}], "tags": ["tense", "non-native", "en-PK", "email"]}
+{"text": "I have written the proposal last month.", "expect": [{"original": "have written", "fix": "wrote"}], "tags": ["tense", "non-native", "zh", "academic"]}
+{"text": "We have launched the app in 2021 and it became popular.", "expect": [{"original": "have launched", "fix": "launched"}], "tags": ["tense", "non-native", "en-PK", "academic"]}
+{"text": "She has taken her son to the doctor two days ago.", "expect": [{"original": "has taken", "fix": "took"}], "tags": ["tense", "non-native", "en-IN", "texting"]}
+{"text": "I am living in Karachi since 2015.", "expect": [{"original": "am living", "fix": "have been living"}], "tags": ["tense", "non-native", "en-PK", "email"]}
+{"text": "She is working here since March.", "expect": [{"original": "is working", "fix": "has been working"}], "tags": ["tense", "non-native", "en-IN", "formal"]}
+{"text": "I know him since childhood.", "expect": [{"original": "know", "fix": "have known"}], "tags": ["tense", "non-native", "en-PK", "texting"]}
+{"text": "We are waiting since 9 am.", "expect": [{"original": "are waiting", "fix": "have been waiting"}], "tags": ["tense", "non-native", "en-IN", "texting"]}
+{"text": "He is staying at this hotel since Monday.", "expect": [{"original": "is staying", "fix": "has been staying"}], "tags": ["tense", "non-native", "ar", "formal"]}
+{"text": "My brother works in Dubai since last year.", "expect": [{"original": "works", "fix": "has been working"}], "tags": ["tense", "non-native", "en-PK", "email"]}
+{"text": "I am studying at this university since 2022.", "expect": [{"original": "am studying", "fix": "have been studying"}], "tags": ["tense", "non-native", "zh", "academic"]}
+{"text": "They are living together since the wedding.", "expect": [{"original": "are living", "fix": "have been living"}], "tags": ["tense", "non-native", "en-PK", "texting"]}
+{"text": "I am feeling sick since morning.", "expect": [{"original": "am feeling", "fix": "have been feeling"}], "tags": ["tense", "non-native", "en-IN", "texting"]}
+{"text": "We are using this software since 2018.", "expect": [{"original": "are using", "fix": "have been using"}], "tags": ["tense", "non-native", "ar", "formal"]}
+{"text": "Yesterday's meeting is cancelled.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "email"]}
+{"text": "Last year's figures show a rise in customer numbers.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "news"]}
+{"text": "The parcel I ordered last week still hasn't arrived.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "texting"]}
+{"text": "The man we met yesterday works at the bank.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "email"]}
+{"text": "I have lived here since 2015.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "texting"]}
+{"text": "She has been working since nine.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "email"]}
+{"text": "Since you are already here, let's get started.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "email"]}
+{"text": "I finished the report three days ago and sent it to Priya.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "email"]}
+{"text": "Every day since last March, he has walked to work.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "news"]}
+{"text": "The train that left an hour ago is due in Leeds at noon.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "news"]}
+{"text": "The package that arrived yesterday contains the test samples.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "academic"]}
+{"text": "What did you do yesterday?", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "texting"]}
+{"text": "Have you seen her since Monday?", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "texting"]}
+{"text": "Prices rose in 2022. Since then, they have gone up steadily.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "news"]}
+{"text": "The committee approved the budget in May. Since then, spending has risen.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "academic"]}
+{"text": "Ms. Okafor has chaired the panel since last spring.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "academic"]}
+{"text": "Since 2019 is the year we opened, the anniversary party is in March.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "formal"]}
+{"text": "The report we sent last week is attached again.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "email"]}
+{"text": "I know him from university; we met ten years ago.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "texting"]}
+{"text": "Since the server is down, I am working from the backup.", "expect": [], "tags": ["tense", "tricky-correct", "no-false-alarm", "technical"]}

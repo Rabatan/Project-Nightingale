@@ -149,7 +149,7 @@ const PATTERNS: Pattern[] = [
       // "and his brother live" may have a plural subject: "my sister and his brother live".
       if (before === "and" || before === "or" || before === "nor") return null;
       // A past-time sentence wants the past tense, not -s: leave it to the past-tense pattern.
-      const sentence = text.slice(0, at).split(/[.!?]\s+/).pop() ?? "";
+      const sentence = (text.slice(0, at).split(/[.!?]\s+/).pop() ?? "") + (text.slice(at).split(/[.!?](?:\s|$)/)[0] ?? "");
       if (/\b(?:yesterday|last (?:night|week|month|year|weekend)|ago)\b/i.test(sentence)) return null;
       // "The client work was late": the verb-looking word is a noun in a compound.
       const after = text.slice(at + m[0].length).match(/^\s+([\p{L}'’]+)/u)?.[1]?.toLowerCase() ?? "";
