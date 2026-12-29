@@ -427,3 +427,49 @@ describe("apostrophes", () => {
     expect(await lib.check("Your welcome to the team was lovely.")).toEqual([]);
   });
 });
+
+describe("tense with time phrases", () => {
+  it("puts a bare verb into the past when the clause has a past time", async () => {
+    expect(await fixAll("We visit the Lahore office last month.")).toBe("We visited the Lahore office last month.");
+    expect(await fixAll("Three years ago, she move to Toronto.")).toBe("Three years ago, she moved to Toronto.");
+    expect(await fixAll("I write to the bank twelve days ago but nobody has replied.")).toBe("I wrote to the bank twelve days ago but nobody has replied.");
+    expect(await fixAll("My cousin ask me for money again yesterday.")).toBe("My cousin asked me for money again yesterday.");
+  });
+  it("leaves questions, reported speech, comparisons, habits and possessives alone", async () => {
+    expect(await lib.check("Did you call him yesterday? I saw them leave two hours ago.")).toEqual([]);
+    expect(await lib.check("He says he saw her yesterday. She tells me the parcel came yesterday.")).toEqual([]);
+    expect(await lib.check("We pay less than we did a year ago. They take the same bus as last year.")).toEqual([]);
+    expect(await lib.check("The files I send every week arrived late last week. Last year's figures show a rise.")).toEqual([]);
+  });
+  it("replaces the present perfect with the simple past before a finished time", async () => {
+    expect(await fixAll("I have seen him yesterday at the mall.")).toBe("I saw him yesterday at the mall.");
+    expect(await fixAll("She has joined the company in 2019.")).toBe("She joined the company in 2019.");
+    expect(await fixAll("He has gone to Lahore last week.")).toBe("He went to Lahore last week.");
+  });
+  it("keeps correct perfects", async () => {
+    expect(await lib.check("I would have finished it yesterday. Have you seen her since Monday?")).toEqual([]);
+    expect(await lib.check("The company has grown from ten staff in 2015 to 200 today.")).toEqual([]);
+    expect(await lib.check("I have lived here since 2015. Since then, prices have gone up.")).toEqual([]);
+  });
+  it("uses the present perfect with since + a starting point", async () => {
+    expect(await fixAll("I am living in Karachi since 2015.")).toBe("I have been living in Karachi since 2015.");
+    expect(await fixAll("She is working here since March.")).toBe("She has been working here since March.");
+    expect(await fixAll("I know him since childhood.")).toBe("I have known him since childhood.");
+    expect(await fixAll("My brother works in Dubai since last year.")).toBe("My brother has been working in Dubai since last year.");
+  });
+  it("leaves 'since' meaning 'because' alone", async () => {
+    expect(await lib.check("Since you are here, let's start. Since the server is down, I am working from the backup.")).toEqual([]);
+    expect(await lib.check("He is the best captain since 2010.")).toEqual([]);
+  });
+  it("does not flag 'have you seen'", async () => {
+    expect(await lib.check("Have you seen her? I haven't seen it.")).toEqual([]);
+  });
+});
+
+describe("tense with time phrases: compound nouns", () => {
+  it("fixes a noun subject's verb before a plural object, but not a compound noun", async () => {
+    expect(await fixAll("Last year the company give bonuses to all staff.")).toBe("Last year the company gave bonuses to all staff.");
+    expect(await lib.check("Last week the client visit reports were late.")).toEqual([]);
+    expect(await lib.check("Yesterday the sales call ended early.")).toEqual([]);
+  });
+});

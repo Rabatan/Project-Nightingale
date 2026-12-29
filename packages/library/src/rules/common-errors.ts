@@ -35,7 +35,7 @@ export const commonErrors = phraseRule({
     { find: "(?<=\\b(?:an|any|no|the|little|big|positive|negative|significant|major|minor|huge|real|direct|lasting|great|some|much) )affect(?= on\\b)", fix: "effect", why: "The noun is \"effect\": something has an effect on something else." },
     { find: "your(?= (?:going to|not|done)(?![\\p{L}-]))", fix: "you're", why: "Use \"you're\" (you are) here; \"your\" shows possession." },
     { find: "(supposably)", fix: "supposedly", why: "The word is \"supposedly\"." },
-    { find: "(?:i|you|we|they) seen", fix: undefined, why: "Use \"saw\" or \"have seen\"." },
+    { find: "(?<!(?:have|has|had|having|haven't|hasn't|hadn't) )(?:i|you|we|they) seen", fix: undefined, why: "Use \"saw\" or \"have seen\"." },
     ...participles,
   ],
 });
