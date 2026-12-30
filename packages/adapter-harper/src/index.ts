@@ -25,7 +25,7 @@ export class HarperChecker implements Checker {
     accepts?: (text: string, start: number, end: number, replacement: string) => boolean;
   } = {}) {
     this.linter = new LocalLinter({ binary });
-    this.skip = new Set(options.skipKinds ?? []);
+    this.skip = new Set([...ALWAYS_SKIP, ...(options.skipKinds ?? [])]);
     this.accepts = options.accepts;
   }
 
@@ -63,6 +63,12 @@ export class HarperChecker implements Checker {
     return out;
   }
 }
+
+/**
+ * Harper's "Regionalism" lints call British words wrong in American English ("lorry" → "truck",
+ * "petrol" → "gas"). Nightingale accepts every English dialect, so these are always false alarms.
+ */
+const ALWAYS_SKIP = ["Regionalism"];
 
 const unique = (xs: string[]) => [...new Set(xs)];
 

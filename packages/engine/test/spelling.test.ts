@@ -27,6 +27,18 @@ describe("spelling engine", () => {
   it("knows everyday software terms", async () => {
     expect(await flagged("Run npm, rebase the fixup, then refactor the config on localhost.")).toEqual([]);
   });
+  it("capitalises lowercase days, months, languages and countries", async () => {
+    const out = await p.check("We meet on monday in 12 october, speak urdu, and many indians' friends left pakistan.");
+    expect(out.map((s) => [s.original, s.replacements[0]])).toEqual([
+      ["monday", "Monday"], ["october", "October"], ["urdu", "Urdu"], ["indians", "Indians"], ["pakistan", "Pakistan"],
+    ]);
+    expect(out.every((s) => s.ruleId === "proper-noun-capital")).toBe(true);
+  });
+  it("leaves capitalised proper nouns and look-alike common words alone", async () => {
+    expect(await flagged("Monday was busy. Pakistan's team flew to Canada in January.")).toEqual([]);
+    expect(await flagged("You may march on, polish the china and carve the turkey, said the august judge.")).toEqual([]);
+    expect(await flagged("See https://example.com/monday or #mondaymotivation or sales_january.csv today.")).toEqual([]);
+  });
   it("flags unknown words even without a fix", async () => {
     expect(await flagged("this is xqzvbt here")).toEqual(["xqzvbt"]);
   });
