@@ -37,3 +37,39 @@ export const COMMON_NAMES = new Set([
   "priya", "ravi", "rahul", "arjun", "anil", "sunil", "deepak", "pooja", "neha", "anjali", "kavya",
   "safwan", "rizwan", "farhan", "kamran", "salman", "adnan", "junaid", "waqar", "asif", "arif",
 ]);
+
+/**
+ * Proper nouns that English always capitalises: days, months, languages, nationalities
+ * and countries. Written lowercase ("on monday", "from pakistan", "speaks urdu"), the
+ * fix is the capital, not a look-alike word. Written for Nightingale (no outside source).
+ * Left out on purpose because the lowercase word is also an ordinary word: may, march,
+ * august, china, turkey, polish, jordan, chad, guinea, japan, roman, swiss, latin, dutch.
+ */
+const PROPER_LIST = [
+  // Days (and plurals: "on mondays").
+  "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday",
+  "Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays", "Sundays",
+  // Months.
+  "January", "February", "April", "June", "July", "September", "October", "November", "December",
+  // Languages.
+  "English", "Urdu", "Hindi", "Arabic", "Punjabi", "Bengali", "Bangla", "Persian", "Farsi", "Pashto",
+  "Sindhi", "Tamil", "Telugu", "Marathi", "Gujarati", "Malayalam", "Kannada", "Nepali", "Sinhala",
+  "French", "Spanish", "German", "Italian", "Portuguese", "Russian", "Chinese", "Mandarin",
+  "Cantonese", "Japanese", "Korean", "Turkish", "Indonesian", "Malay", "Swahili", "Hebrew", "Greek",
+  // Nationalities (and plurals).
+  "Pakistani", "Pakistanis", "Indian", "Indians", "Bangladeshi", "Bangladeshis", "British", "American",
+  "Americans", "Canadian", "Canadians", "Australian", "Australians", "Egyptian", "Egyptians", "Saudi",
+  "Saudis", "Mexican", "Mexicans", "Nigerian", "Nigerians", "Afghan", "Afghans", "Iranian", "Iranians",
+  "Emirati", "Emiratis",
+  "Malaysian", "Malaysians", "Filipino", "Filipinos", "Italians", "Germans", "Russians",
+  // Countries and regions.
+  "Pakistan", "India", "Bangladesh", "Nepal", "Afghanistan", "Iran", "Iraq", "Egypt", "Qatar",
+  "Kuwait", "Oman", "Bahrain", "Dubai", "England", "Scotland", "Wales", "Britain", "Ireland",
+  "America", "Canada", "Australia", "Mexico", "Germany", "France", "Spain", "Italy", "Russia",
+  "Malaysia", "Indonesia", "Singapore", "Nigeria", "Kenya", "Europe", "Asia", "Africa",
+];
+
+/** lowercase → capitalised form. Single words only. */
+export const PROPER_NOUNS: ReadonlyMap<string, string> = new Map(
+  PROPER_LIST.filter((w) => !w.includes(" ")).map((w) => [w.toLowerCase(), w]),
+);

@@ -2,7 +2,7 @@ import { makeSuggestion, type CheckContext, type Checker, type Suggestion, type 
 import { knownCandidates } from "./candidates.js";
 import { Dictionary } from "./dictionary.js";
 import { typoDistance } from "./distance.js";
-import { COMMON_NAMES } from "./extra-words.js";
+import { COMMON_NAMES, PROPER_NOUNS } from "./extra-words.js";
 
 export interface SpellingOptions {
   dictionary?: Dictionary;
@@ -51,6 +51,13 @@ export class SpellingChecker implements Checker {
 
       // Hyphenated words: check each part on its own.
       for (const part of splitParts(t)) {
+        // Days, months, languages, countries: the fix for "monday" is "Monday", not "money".
+        const proper = properNoun(part.text);
+        if (proper !== undefined) {
+          if (proper !== part.text && part.text === part.text.toLowerCase()) out.push(capitalSuggestion(part, proper));
+          continue;
+        }
+        if (nextToNumber(tokens, i)) continue; // 5km, v2beta
         if (this.dict.knows(part.text) || ctx.userDictionary.has(part.text.toLowerCase())) continue;
         const ranked = this.rank(part.text)
           .filter((c) => !this.accepts || this.accepts(text, part.start, part.end, c.word))
@@ -136,9 +143,32 @@ function skipWord(t: Token, tokens: Token[], i: number, text: string, atStart: b
   const after = text.slice(t.end, t.end + 2);
   if (/(:\/\/|www\.|[@#/\\_]|\.\w*)$/.test(before) && !/\s$/.test(before)) return true;
   if (/^(\.\w|@|_|\/|:\/)/.test(after)) return true;
-  const prev = tokens[i - 1], next = tokens[i + 1];
-  if (prev?.kind === "number" || next?.kind === "number") return true; // 5km, v2beta
   return false;
+}
+
+function nextToNumber(tokens: Token[], i: number): boolean {
+  return tokens[i - 1]?.kind === "number" || tokens[i + 1]?.kind === "number";
+}
+
+/** The capitalised form of a day, month, language or country (with plural/possessive), if it is one. */
+function properNoun(word: string): string | undefined {
+  const m = /^(.*?)(['’]s|s['’]|['’])?$/u.exec(word)!;
+  let base = m[1]!, tail = m[2] ?? "";
+  if (tail.length === 2 && /^s/.test(tail)) { base += "s"; tail = tail.slice(1); } // "Indians'"
+  const hit = PROPER_NOUNS.get(base.toLowerCase());
+  return hit === undefined ? undefined : hit + tail;
+}
+
+function capitalSuggestion(part: { text: string; start: number; end: number }, proper: string): Suggestion {
+  return makeSuggestion({
+    start: part.start, end: part.end, original: part.text,
+    replacements: [proper],
+    category: "mechanics",
+    confidence: 0.95,
+    source: "engine",
+    ruleId: "proper-noun-capital",
+    explanation: `Days, months, languages, nationalities and countries start with a capital: "${proper}".`,
+  });
 }
 
 function matchCase(original: string, word: string): string {

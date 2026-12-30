@@ -1,0 +1,60 @@
+{"text": "Hey, I can't make it on monday, sorry!", "expect": [{"original": "monday", "fix": "Monday"}], "tags": ["capitalization", "texting"]}
+{"text": "My cousin is visiting from pakistan next week, so I'm super excited!", "expect": [{"original": "pakistan", "fix": "Pakistan"}], "tags": ["capitalization", "texting", "en-PK"]}
+{"text": "Thanks for the update, Priya. Can we push the review to monday afternoon?", "expect": [{"original": "monday", "fix": "Monday"}], "tags": ["capitalization", "email"]}
+{"text": "Many students in pakistan study English as a second language.", "expect": [{"original": "pakistan", "fix": "Pakistan"}], "tags": ["capitalization", "academic", "en-PK"]}
+{"text": "Just landed in spain and the tapas here are unreal!!", "expect": [{"original": "spain", "fix": "Spain"}], "tags": ["capitalization", "social-media"]}
+{"text": "I have been studying german for two years, and it is getting easier.", "expect": [{"original": "german", "fix": "German"}], "tags": ["capitalization", "non-native"]}
+{"text": "The economy of germany grew rapidly during the 1960s.", "expect": [{"original": "germany", "fix": "Germany"}], "tags": ["capitalization", "academic"]}
+{"text": "The canadian government announced new rules for students from india last month.", "expect": [{"original": "canadian", "fix": "Canadian"}, {"original": "india", "fix": "India"}], "tags": ["capitalization", "academic"]}
+{"text": "Hi team, the client from mexico wants to reschedule the call to wednesday.", "expect": [{"original": "mexico", "fix": "Mexico"}, {"original": "wednesday", "fix": "Wednesday"}], "tags": ["capitalization", "email"]}
+{"text": "Bro, did you see the match on sunday? Pakistan won by 3 wickets!!", "expect": [{"original": "sunday", "fix": "Sunday"}], "tags": ["capitalization", "texting", "en-PK"]}
+{"text": "Nothing beats a quiet sunday morning with chai and urdu poetry.", "expect": [{"original": "sunday", "fix": "Sunday"}, {"original": "urdu", "fix": "Urdu"}], "tags": ["capitalization", "social-media", "en-PK"]}
+{"text": "For centuries, persian literature has influenced urdu poetry.", "expect": [{"original": "persian", "fix": "Persian"}, {"original": "urdu", "fix": "Urdu"}], "tags": ["capitalization", "academic", "en-PK"]}
+{"text": "Could you confirm the budget before monday? We need to finish the proposal for the british client.", "expect": [{"original": "monday", "fix": "Monday"}, {"original": "british", "fix": "British"}], "tags": ["capitalization", "email"]}
+{"text": "Bhai, I am coming to america in september for my sister's wedding.", "expect": [{"original": "america", "fix": "America"}, {"original": "september", "fix": "September"}], "tags": ["capitalization", "texting", "en-IN"]}
+{"text": "Heading to malaysia for a holiday, anyone have tips?", "expect": [{"original": "malaysia", "fix": "Malaysia"}], "tags": ["capitalization", "social-media"]}
+{"text": "The population of bangladesh and nepal has grown quickly since 1950.", "expect": [{"original": "bangladesh", "fix": "Bangladesh"}, {"original": "nepal", "fix": "Nepal"}], "tags": ["capitalization", "academic"]}
+{"text": "My brother is a saudi engineer who works in Riyadh.", "expect": [{"original": "saudi", "fix": "Saudi"}], "tags": ["capitalization", "non-native", "ar"]}
+{"text": "Dear Professor Khan, I want to take an arabic course next semester if seats are available.", "expect": [{"original": "arabic", "fix": "Arabic"}], "tags": ["capitalization", "email", "ar"]}
+{"text": "My friends from mexico cooked tacos for us tonight, and they were delicious!!", "expect": [{"original": "mexico", "fix": "Mexico"}], "tags": ["capitalization", "social-media", "es"]}
+{"text": "In my class we compared japanese and chinese cooking styles.", "expect": [{"original": "japanese", "fix": "Japanese"}, {"original": "chinese", "fix": "Chinese"}], "tags": ["capitalization", "academic", "zh"]}
+{"text": "Dear Ms. Sharma, please share the attendance report before wednesday.", "expect": [{"original": "wednesday", "fix": "Wednesday"}], "tags": ["capitalization", "email", "en-IN"]}
+{"text": "The mall is closed on sunday, so we can go to the cinema instead.", "expect": [{"original": "sunday", "fix": "Sunday"}], "tags": ["capitalization", "texting"]}
+{"text": "Finally ran my first half marathon in germany!! So proud of myself.", "expect": [{"original": "germany", "fix": "Germany"}], "tags": ["capitalization", "social-media"]}
+{"text": "Last year, the government of pakistan announced a new education policy.", "expect": [{"original": "pakistan", "fix": "Pakistan"}], "tags": ["capitalization", "academic", "en-PK"]}
+{"text": "Honestly, mondays are always the busiest day at our clinic.", "expect": [{"original": "mondays", "fix": "Mondays"}], "tags": ["capitalization", "social-media"]}
+{"text": "Many indians live in canada and work in the tech industry.", "expect": [{"original": "indians", "fix": "Indians"}, {"original": "canada", "fix": "Canada"}], "tags": ["capitalization", "academic", "en-IN"]}
+{"text": "Lol, the bus was late again on tuesday.", "expect": [{"original": "tuesday", "fix": "Tuesday"}], "tags": ["capitalization", "texting"]}
+{"text": "Your payment for the course is due on thursday, so please check your account.", "expect": [{"original": "thursday", "fix": "Thursday"}], "tags": ["capitalization", "email"]}
+{"text": "I have been working in england for three years.", "expect": [{"original": "england", "fix": "England"}], "tags": ["capitalization", "non-native", "en-PK"]}
+{"text": "The british empire ruled india for almost two centuries.", "expect": [{"original": "british", "fix": "British"}, {"original": "india", "fix": "India"}], "tags": ["capitalization", "academic", "en-IN"]}
+{"text": "Please bring your laptops to the training room on sunday morning.", "expect": [{"original": "sunday", "fix": "Sunday"}], "tags": ["capitalization", "email"]}
+{"text": "Honestly, the food in egypt is amazing, and the people are so kind.", "expect": [{"original": "egypt", "fix": "Egypt"}], "tags": ["capitalization", "social-media", "ar"]}
+{"text": "Dude, the new hindi movie is actually really good. You have to watch it.", "expect": [{"original": "hindi", "fix": "Hindi"}], "tags": ["capitalization", "texting", "en-IN"]}
+{"text": "Scholars often note that arabic shares many roots with Hebrew.", "expect": [{"original": "arabic", "fix": "Arabic"}], "tags": ["capitalization", "academic", "ar"]}
+{"text": "Our exams start on 12 october and finish before Diwali.", "expect": [{"original": "october", "fix": "October"}], "tags": ["capitalization", "en-IN", "en-GB"]}
+{"text": "She was born in february 2001 in a small town near Multan.", "expect": [{"original": "february", "fix": "February"}], "tags": ["capitalization", "non-native", "en-PK"]}
+{"text": "We will fly to australia in december to see my aunt.", "expect": [{"original": "australia", "fix": "Australia"}, {"original": "december", "fix": "December"}], "tags": ["capitalization", "non-native"]}
+{"text": "My father speaks punjabi with his friends and urdu at work.", "expect": [{"original": "punjabi", "fix": "Punjabi"}, {"original": "urdu", "fix": "Urdu"}], "tags": ["capitalization", "en-PK"]}
+{"text": "He is studying french and spanish at university.", "expect": [{"original": "french", "fix": "French"}, {"original": "spanish", "fix": "Spanish"}], "tags": ["capitalization", "non-native", "es"]}
+{"text": "The bengali new year usually falls in april.", "expect": [{"original": "bengali", "fix": "Bengali"}, {"original": "april", "fix": "April"}], "tags": ["capitalization", "en-IN"]}
+{"text": "Hey, are we still meeting on Monday? I can bring my Urdu notes.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct", "texting"]}
+{"text": "Sorry, I may be late on Friday because the train is delayed.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct", "texting"]}
+{"text": "Can you help me polish the slides before the March meeting?", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct", "texting"]}
+{"text": "My mum says the turkey will be ready by six.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct", "en-GB"]}
+{"text": "Dear team, the August report is attached for your review.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct", "email"]}
+{"text": "Please send your feedback to sunday.team@example.org by Thursday.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct", "email", "urls"]}
+{"text": "The Polish delegation presented its findings in March.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct", "academic"]}
+{"text": "The august professor delivered the opening lecture to a full hall.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct", "academic"]}
+{"text": "Visit https://example.com/monday to view the weekly rota.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct", "technical", "urls"]}
+{"text": "Post your progress with #mondaymotivation so the team can follow it.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct", "social-media"]}
+{"text": "Open sales_january.csv and check that the totals match the ledger.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct", "technical"]}
+{"text": "The script reads march_data.json and writes a summary to stdout.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct", "technical"]}
+{"text": "The lorry arrives at the depot on Tuesday morning.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct", "en-GB"]}
+{"text": "Boxing Day falls on a Saturday in 2026.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct", "en-GB"]}
+{"text": "My cousin from Kerala speaks Malayalam and a little Tamil.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct", "en-IN"]}
+{"text": "Pakistan's cricket team plays its next match in Lahore on Saturday.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct", "en-PK"]}
+{"text": "Monday was busy, so we moved the review to Tuesday.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct"]}
+{"text": "Canada is cold in January, but the lakes stay beautiful.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct"]}
+{"text": "We roasted a turkey for dinner and served it on fine china.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct"]}
+{"text": "The soldiers will march to the border at dawn, and you may join them.", "expect": [], "tags": ["capitalization", "no-false-alarm", "tricky-correct"]}
