@@ -473,3 +473,35 @@ describe("tense with time phrases: compound nouns", () => {
     expect(await lib.check("Yesterday the sales call ended early.")).toEqual([]);
   });
 });
+
+describe("noun-number", () => {
+  const nn = async (t: string) => (await lib.check(t)).filter((s) => s.ruleId === "noun-number");
+  it("pluralises nouns after numbers and quantifiers", async () => {
+    expect(await fixAll("I have two sister who live in Lahore.")).toBe("I have two sisters who live in Lahore.");
+    expect(await fixAll("We stayed for several day before we left.")).toBe("We stayed for several days before we left.");
+    expect(await fixAll("Only three person came.")).toBe("Only three people came.");
+    expect(await fixAll("Both brother of mine work in Dubai.")).toBe("Both brothers of mine work in Dubai.");
+  });
+  it("singularises nouns after every/each", async () => {
+    expect(await fixAll("Every students must bring a pen.")).toBe("Every student must bring a pen.");
+    expect(await fixAll("Each employees gets lunch.")).toBe("Each employee gets lunch.");
+  });
+  it("fixes irregular plurals", async () => {
+    expect(await fixAll("The childs were playing.")).toBe("The children were playing.");
+    expect(await fixAll("Two mans came in.")).toBe("Two men came in.");
+    expect(await fixAll("I hurt both my foots.")).toBe("I hurt both my feet.");
+    expect(await fixAll("He lost two tooths and saw twenty sheeps.")).toBe("He lost two teeth and saw twenty sheep.");
+  });
+  it("leaves compounds, verbs and correct look-alikes alone", async () => {
+    for (const t of ["Both brother and sister came.", "All the year round it rains.", "The two year contract ended.",
+      "She mans the desk and he foots the bill.", "The peoples of Asia differ.", "Every two weeks we meet.",
+      "Our men's team won.", "The Childs family lives here.", "These are my sister's books."])
+      expect(await nn(t)).toEqual([]);
+  });
+  it("keeps 'every one of' for other checkers", async () => {
+    const { nounNumber } = await import("../src/rules/noun-number.js");
+    const t = "Every one of the students passed.";
+    expect(nounNumber.accepts!(t, 0, 9, "Everyone")).toBe(false);
+    expect(nounNumber.accepts!("Every one came.", 0, 9, "Everyone")).toBe(true);
+  });
+});
