@@ -1,0 +1,53 @@
+{"text": "I have two sister who live in Lahore, btw.", "expect": [{"original": "sister", "fix": "sisters"}], "tags": ["plural", "noun-number", "texting", "en-PK", "non-native"]}
+{"text": "There were many friend at the party last night, so it was very crowded.", "expect": [{"original": "friend", "fix": "friends"}], "tags": ["plural", "noun-number", "non-native"]}
+{"text": "We stayed at the hotel for several day before we went home.", "expect": [{"original": "day", "fix": "days"}], "tags": ["plural", "noun-number", "non-native"]}
+{"text": "All the student in my class passed the test, which made the teacher happy.", "expect": [{"original": "student", "fix": "students"}], "tags": ["plural", "noun-number", "non-native", "en-IN"]}
+{"text": "Both brother of mine work in Dubai and they are very busy.", "expect": [{"original": "brother", "fix": "brothers"}], "tags": ["plural", "noun-number", "en-PK", "non-native"]}
+{"text": "My cousin got married three year ago, in a small village near Multan.", "expect": [{"original": "year", "fix": "years"}], "tags": ["plural", "noun-number", "en-PK", "non-native"]}
+{"text": "We are facing a lot of problem with the new software at the office. Please advise.", "expect": [{"original": "problem", "fix": "problems"}], "tags": ["plural", "noun-number", "email", "en-IN", "non-native"]}
+{"text": "Please send me these book before Friday so I can read them.", "expect": [{"original": "book", "fix": "books"}], "tags": ["plural", "noun-number", "non-native"]}
+{"text": "Dear Ms. Khan, please find attached the three report for the quarterly review.", "expect": [{"original": "report", "fix": "reports"}], "tags": ["plural", "noun-number", "email", "en-PK", "non-native"]}
+{"text": "Only three person came to the meeting on Sunday.", "expect": [{"original": "person", "fix": "people"}], "tags": ["plural", "noun-number", "non-native", "ar"]}
+{"text": "One of my friend is getting married next month.", "expect": [{"original": "One of my friend", "fix": "One of my friends"}], "tags": ["plural", "noun-number", "non-native", "en-IN"]}
+{"text": "He is one of our best customer, so please call him back today.", "expect": [{"original": "customer", "fix": "customers"}], "tags": ["plural", "noun-number", "email", "non-native"]}
+{"text": "I will be on leave for two week from Monday.", "expect": [{"original": "week", "fix": "weeks"}], "tags": ["plural", "noun-number", "email", "en-IN", "non-native"]}
+{"text": "The childs were playing in the park when the rain started.", "expect": [{"original": "childs", "fix": "children"}], "tags": ["plural", "noun-number", "non-native", "zh"]}
+{"text": "Our school has many childrens who come from poor families.", "expect": [{"original": "childrens", "fix": "children"}], "tags": ["plural", "noun-number", "en-PK", "non-native"]}
+{"text": "Two mans came to the shop asking for directions to the bus station.", "expect": [{"original": "mans", "fix": "men"}], "tags": ["plural", "noun-number", "non-native", "es"]}
+{"text": "Three womans from our office are going to the conference next week.", "expect": [{"original": "womans", "fix": "women"}], "tags": ["plural", "noun-number", "non-native", "ar"]}
+{"text": "The doctor checked my teeths and said I need a filling.", "expect": [{"original": "teeths", "fix": "teeth"}], "tags": ["plural", "noun-number", "non-native"]}
+{"text": "I hurt both my foots while climbing the hill yesterday.", "expect": [{"original": "foots", "fix": "feet"}], "tags": ["plural", "noun-number", "texting", "non-native"]}
+{"text": "There were three mouses in the kitchen last night, so we bought a trap.", "expect": [{"original": "mouses", "fix": "mice"}], "tags": ["plural", "noun-number", "non-native"]}
+{"text": "The farmer has twenty sheeps near the river.", "expect": [{"original": "sheeps", "fix": "sheep"}], "tags": ["plural", "noun-number", "non-native", "en-IN"]}
+{"text": "Many peoples came to the meeting, but only a few of them spoke.", "expect": [{"original": "peoples", "fix": "people"}], "tags": ["plural", "noun-number", "non-native", "ar"]}
+{"text": "The mens in the team wore new uniforms for the match.", "expect": [{"original": "mens", "fix": "men"}], "tags": ["plural", "noun-number", "non-native"]}
+{"text": "My little brother lost two tooths this week.", "expect": [{"original": "tooths", "fix": "teeth"}], "tags": ["plural", "noun-number", "non-native", "es"]}
+{"text": "We saw a family of deers near the lake.", "expect": [{"original": "deers", "fix": "deer"}], "tags": ["plural", "noun-number", "non-native"]}
+{"text": "Every students must bring a pen to the exam hall.", "expect": [{"original": "students", "fix": "student"}], "tags": ["plural", "noun-number", "non-native", "en-PK"]}
+{"text": "Each employees gets a free lunch on Fridays.", "expect": [{"original": "employees", "fix": "employee"}], "tags": ["plural", "noun-number", "non-native", "email"]}
+{"text": "Every teachers in our school attends the monthly meeting.", "expect": [{"original": "teachers", "fix": "teacher"}], "tags": ["plural", "noun-number", "non-native", "en-IN"]}
+{"text": "I told each customers about the new discount offer this morning.", "expect": [{"original": "customers", "fix": "customer"}], "tags": ["plural", "noun-number", "non-native"]}
+{"text": "Every passengers must show a valid ticket at the gate.", "expect": [{"original": "passengers", "fix": "passenger"}], "tags": ["plural", "noun-number", "non-native"]}
+{"text": "Each doctors at the clinic has her own room.", "expect": [{"original": "doctors", "fix": "doctor"}], "tags": ["plural", "noun-number", "non-native"]}
+{"text": "Every farmers in the village received a new seed packet from the government.", "expect": [{"original": "farmers", "fix": "farmer"}], "tags": ["plural", "noun-number", "non-native", "en-PK"]}
+{"text": "Each students in the lab wore safety goggles during the experiment.", "expect": [{"original": "students", "fix": "student"}], "tags": ["plural", "noun-number", "non-native", "academic"]}
+{"text": "Every workers on the night shift gets a meal allowance.", "expect": [{"original": "workers", "fix": "worker"}], "tags": ["plural", "noun-number", "non-native"]}
+{"text": "Each boys in the class has to present a project on Monday.", "expect": [{"original": "boys", "fix": "boy"}], "tags": ["plural", "noun-number", "non-native", "zh"]}
+{"text": "She mans the front desk on weekends.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
+{"text": "He always foots the bill when we eat out.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
+{"text": "These days I mostly work from home.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
+{"text": "Every two weeks the team meets to review the plan.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
+{"text": "Each of the students received a certificate.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
+{"text": "I have spent a lot of time on this report.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
+{"text": "Many thanks for your quick reply.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
+{"text": "Both teams played well, and the match ended in a draw.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
+{"text": "We signed a two-year contract with the internet provider last spring.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
+{"text": "My brother is five foot ten and plays basketball for the college team.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
+{"text": "The farmer kept three sheep, two goats and a small herd of cattle.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
+{"text": "The constitution recognizes the rights of the indigenous peoples of Canada.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
+{"text": "Biologists have described several fishes that live only in this lake.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
+{"text": "Please read chapter two before class; the answer to question three is on page 5.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
+{"text": "She upgraded from an iPhone 12 to an iPhone 15 last year.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
+{"text": "The family donated two lakh rupees to the flood relief fund.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
+{"text": "Every one of the passengers had a valid ticket.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
+{"text": "The two sister schools share a playground and a library.", "expect": [], "tags": ["tricky-correct", "no-false-alarm", "noun-number"]}
