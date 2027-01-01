@@ -20,6 +20,7 @@ import { prepositions } from "./rules/prepositions.js";
 import { apostrophes } from "./rules/apostrophes.js";
 import { tenseMarkers } from "./rules/tense-markers.js";
 import { nounNumber } from "./rules/noun-number.js";
+import { verbPatterns } from "./rules/verb-patterns.js";
 
 export type { Rule } from "./rule.js";
 
@@ -29,7 +30,7 @@ export const ALL_RULES: Rule[] = [
   // mechanics
   repeatedWord, aAn, sentenceCapital, extraSpaces, punctuation, lowercaseI,
   // grammar
-  commonErrors, learnerPhrases, didPast, learnerGrammar, confusedWords, verbForms, learnerNouns, prepositions, apostrophes, tenseMarkers, nounNumber,
+  commonErrors, learnerPhrases, didPast, learnerGrammar, confusedWords, verbForms, learnerNouns, prepositions, apostrophes, tenseMarkers, nounNumber, verbPatterns,
   // clarity and style
   wordy, longSentence, passive,
 ];

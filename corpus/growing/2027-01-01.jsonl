@@ -1,0 +1,58 @@
+{"text": "Honestly, I enjoy to read Urdu poetry before sleeping because it calms my mind.", "expect": [{"original": "to read", "fix": "reading"}], "tags": ["gerund", "verb-pattern", "non-native", "en-PK"]}
+{"text": "My sister enjoyed to cook biryani for the whole family during Eid.", "expect": [{"original": "to cook", "fix": "cooking"}], "tags": ["gerund", "verb-pattern", "non-native", "en-PK"]}
+{"text": "We will enjoy to visit the lake in Nathia next summer if the weather is good.", "expect": [{"original": "to visit", "fix": "visiting"}], "tags": ["gerund", "verb-pattern", "non-native", "en-PK"]}
+{"text": "Students must avoid to use mobile phones during the exam.", "expect": [{"original": "to use", "fix": "using"}], "tags": ["gerund", "verb-pattern", "non-native", "academic"]}
+{"text": "Ravi tries to avoid to argue with his manager in front of the clients.", "expect": [{"original": "to argue", "fix": "arguing"}], "tags": ["gerund", "verb-pattern", "non-native", "en-IN"]}
+{"text": "Hamza always avoids to eat sweets after 9 pm because his doctor told him.", "expect": [{"original": "to eat", "fix": "eating"}], "tags": ["gerund", "verb-pattern", "non-native", "en-PK"]}
+{"text": "I will finish to write the report by Friday, insha Allah.", "expect": [{"original": "to write", "fix": "writing"}], "tags": ["gerund", "verb-pattern", "non-native", "en-PK", "email"]}
+{"text": "She finished to paint the kitchen wall yesterday and now it looks so nice.", "expect": [{"original": "to paint", "fix": "painting"}], "tags": ["gerund", "verb-pattern", "non-native"]}
+{"text": "Could you finish to check the invoices before the meeting tomorrow?", "expect": [{"original": "to check", "fix": "checking"}], "tags": ["gerund", "verb-pattern", "non-native", "email"]}
+{"text": "Would you mind to send me the notes from today's lecture?", "expect": [{"original": "to send", "fix": "sending"}], "tags": ["gerund", "verb-pattern", "non-native", "texting"]}
+{"text": "Would you mind to share the slides with the team after the call, please?", "expect": [{"original": "to share", "fix": "sharing"}], "tags": ["gerund", "verb-pattern", "non-native", "email"]}
+{"text": "Sir, would you mind to check my essay before I submit it on Monday?", "expect": [{"original": "to check", "fix": "checking"}], "tags": ["gerund", "verb-pattern", "non-native", "en-PK", "email"]}
+{"text": "My father suggested to take the bus instead of driving through the city centre.", "expect": [{"original": "to take", "fix": "taking"}], "tags": ["gerund", "verb-pattern", "non-native", "en-GB"]}
+{"text": "The doctor suggested to drink more water every day.", "expect": [{"original": "to drink", "fix": "drinking"}], "tags": ["gerund", "verb-pattern", "non-native", "ar"]}
+{"text": "We suggest to book the hall early because the wedding season is coming.", "expect": [{"original": "to book", "fix": "booking"}], "tags": ["gerund", "verb-pattern", "non-native", "en-PK", "email"]}
+{"text": "Please consider to apply for the scholarship before the deadline.", "expect": [{"original": "to apply", "fix": "applying"}], "tags": ["gerund", "verb-pattern", "non-native", "academic"]}
+{"text": "Our manager considers to hire two more engineers next quarter.", "expect": [{"original": "to hire", "fix": "hiring"}], "tags": ["gerund", "verb-pattern", "non-native", "en-IN"]}
+{"text": "I consider to move to Toronto after my exams, but my parents are not sure.", "expect": [{"original": "to move", "fix": "moving"}], "tags": ["gerund", "verb-pattern", "non-native"]}
+{"text": "The company denies to release the data about the accident.", "expect": [{"original": "to release", "fix": "releasing"}], "tags": ["gerund", "verb-pattern", "non-native", "news"]}
+{"text": "I miss to play cricket with my cousins in the village.", "expect": [{"original": "to play", "fix": "playing"}], "tags": ["gerund", "verb-pattern", "non-native", "en-PK"]}
+{"text": "We must postpone to discuss the budget until the finance team returns.", "expect": [{"original": "to discuss", "fix": "discussing"}], "tags": ["gerund", "verb-pattern", "non-native", "email"]}
+{"text": "I am looking forward to meet you at the airport next Sunday.", "expect": [{"original": "meet", "fix": "meeting"}], "tags": ["gerund", "verb-pattern", "non-native", "email", "en-IN"]}
+{"text": "We are looking forward to hear your feedback on the draft.", "expect": [{"original": "hear", "fix": "hearing"}], "tags": ["gerund", "verb-pattern", "non-native", "email"]}
+{"text": "I am used to wake up at 5 am for fajr prayer since I was a child.", "expect": [{"original": "wake", "fix": "waking"}], "tags": ["gerund", "verb-pattern", "non-native", "en-PK"]}
+{"text": "Since I moved to Dubai, I'm used to drive a big car in the heat.", "expect": [{"original": "drive", "fix": "driving"}], "tags": ["gerund", "verb-pattern", "non-native", "ar"]}
+{"text": "She got used to eat spicy food after moving to Hyderabad.", "expect": [{"original": "eat", "fix": "eating"}], "tags": ["gerund", "verb-pattern", "non-native", "en-IN"]}
+{"text": "Have you got used to live alone in a foreign country yet?", "expect": [{"original": "live", "fix": "living"}], "tags": ["gerund", "verb-pattern", "non-native", "en-GB"]}
+{"text": "My manager made me to rewrite the whole report on Friday, so I was very tired.", "expect": [{"original": "to rewrite", "fix": "rewrite"}], "tags": ["bare-infinitive", "verb-pattern", "non-native", "en-PK"]}
+{"text": "Kindly let me to know the date of the interview once you confirm it.", "expect": [{"original": "to know", "fix": "know"}], "tags": ["bare-infinitive", "verb-pattern", "non-native", "en-IN", "email"]}
+{"text": "The teacher made us to write an essay about our village during the holidays.", "expect": [{"original": "to write", "fix": "write"}], "tags": ["bare-infinitive", "verb-pattern", "non-native", "en-PK"]}
+{"text": "Please let him to finish the project first, because he is the only one who knows the code.", "expect": [{"original": "to finish", "fix": "finish"}], "tags": ["bare-infinitive", "verb-pattern", "non-native", "technical"]}
+{"text": "The doctor made her to take a rest for one week after the surgery.", "expect": [{"original": "to take", "fix": "take"}], "tags": ["bare-infinitive", "verb-pattern", "non-native", "ar"]}
+{"text": "Our landlord never lets us to keep pets in the flat.", "expect": [{"original": "to keep", "fix": "keep"}], "tags": ["bare-infinitive", "verb-pattern", "non-native", "en-GB"]}
+{"text": "The heavy rain made them to cancel the cricket match yesterday.", "expect": [{"original": "to cancel", "fix": "cancel"}], "tags": ["bare-infinitive", "verb-pattern", "non-native", "en-PK"]}
+{"text": "Could you please let me to check the invoice and reply by tomorrow?", "expect": [{"original": "to check", "fix": "check"}], "tags": ["bare-infinitive", "verb-pattern", "non-native", "email"]}
+{"text": "How about go to the Murree hills this weekend, if the weather is good?", "expect": [{"original": "go", "fix": "going"}], "tags": ["gerund", "verb-pattern", "non-native", "en-PK", "texting"]}
+{"text": "Thanks for come to the meeting early, which helped us a lot.", "expect": [{"original": "come", "fix": "coming"}], "tags": ["gerund", "verb-pattern", "non-native", "email"]}
+{"text": "Instead of take the bus, I walked to the office because the weather was nice.", "expect": [{"original": "take", "fix": "taking"}], "tags": ["gerund", "verb-pattern", "non-native", "zh"]}
+{"text": "She left the party without say goodbye to anyone, which surprised everyone.", "expect": [{"original": "say", "fix": "saying"}], "tags": ["gerund", "verb-pattern", "non-native", "es"]}
+{"text": "What about meet the client at the airport instead of the hotel?", "expect": [{"original": "meet", "fix": "meeting"}], "tags": ["gerund", "verb-pattern", "non-native", "email"]}
+{"text": "Thank you for send the documents so quickly, sir. We really appreciate it.", "expect": [{"original": "send", "fix": "sending"}], "tags": ["gerund", "verb-pattern", "non-native", "en-IN", "email"]}
+{"text": "He finished the project without ask for any help from the team.", "expect": [{"original": "ask", "fix": "asking"}], "tags": ["gerund", "verb-pattern", "non-native", "ar"]}
+{"text": "Instead of write the full report, they just made a short summary.", "expect": [{"original": "write", "fix": "writing"}], "tags": ["gerund", "verb-pattern", "non-native", "zh"]}
+{"text": "We decided going by train because the road to Karachi was closed.", "expect": [{"original": "going", "fix": "to go"}], "tags": ["infinitive", "verb-pattern", "non-native", "en-PK"]}
+{"text": "The company agreed paying the full amount after the audit was finished.", "expect": [{"original": "paying", "fix": "to pay"}], "tags": ["infinitive", "verb-pattern", "non-native", "formal"]}
+{"text": "My brother refused accepting the job offer from the bank.", "expect": [{"original": "accepting", "fix": "to accept"}], "tags": ["infinitive", "verb-pattern", "non-native", "es"]}
+{"text": "She promised calling her parents every Sunday from the hostel.", "expect": [{"original": "calling", "fix": "to call"}], "tags": ["infinitive", "verb-pattern", "non-native", "en-IN"]}
+{"text": "Finally we managed finishing the assignment just before midnight.", "expect": [{"original": "finishing", "fix": "to finish"}], "tags": ["infinitive", "verb-pattern", "non-native", "academic"]}
+{"text": "I hope meeting you again when I visit Bangalore next year.", "expect": [{"original": "meeting", "fix": "to meet"}], "tags": ["infinitive", "verb-pattern", "non-native", "en-IN", "email"]}
+{"text": "We can't afford buying a new car this year because of the expenses.", "expect": [{"original": "buying", "fix": "to buy"}], "tags": ["infinitive", "verb-pattern", "non-native", "ar"]}
+{"text": "The new road is considered to be the safest route to the city centre.", "expect": [], "tags": ["verb-pattern", "tricky-correct", "no-false-alarm"]}
+{"text": "The match was postponed to allow repairs to the stadium roof.", "expect": [], "tags": ["verb-pattern", "tricky-correct", "no-false-alarm"]}
+{"text": "We look forward to the meeting on Monday and to your reply before then.", "expect": [], "tags": ["verb-pattern", "tricky-correct", "no-false-alarm"]}
+{"text": "My grandfather used to live in Lahore before he moved to Dubai.", "expect": [], "tags": ["verb-pattern", "tricky-correct", "no-false-alarm"]}
+{"text": "This sharp blade is used to cut paper in the office.", "expect": [], "tags": ["verb-pattern", "tricky-correct", "no-false-alarm"]}
+{"text": "Our team made it to the final after a tough semi-final.", "expect": [], "tags": ["verb-pattern", "tricky-correct", "no-false-alarm"]}
+{"text": "Thanks for the help, but we could not have finished without help from the neighbours.", "expect": [], "tags": ["verb-pattern", "tricky-correct", "no-false-alarm"]}
+{"text": "What about work on the new wing?", "expect": [], "tags": ["verb-pattern", "tricky-correct", "no-false-alarm"]}

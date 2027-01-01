@@ -505,3 +505,38 @@ describe("noun-number", () => {
     expect(nounNumber.accepts!("Every one came.", 0, 9, "Everyone")).toBe(true);
   });
 });
+
+describe("verb-patterns", () => {
+  const vp = async (t: string) => (await lib.check(t)).filter((s) => s.ruleId === "verb-patterns");
+  it("builds -ing forms", async () => {
+    const { gerund } = await import("../src/rules/verb-patterns.js");
+    expect(["swim", "write", "argue", "see", "lie", "play", "begin", "visit"].map(gerund))
+      .toEqual(["swimming", "writing", "arguing", "seeing", "lying", "playing", "beginning", "visiting"]);
+  });
+  it("fixes verb + to where -ing is needed", async () => {
+    expect(await fixAll("I enjoy to swim.")).toBe("I enjoy swimming.");
+    expect(await fixAll("Would you mind to send it?")).toBe("Would you mind sending it?");
+    expect(await fixAll("I am looking forward to meet you.")).toBe("I am looking forward to meeting you.");
+    expect(await fixAll("She got used to eat spicy food.")).toBe("She got used to eating spicy food.");
+  });
+  it("drops 'to' after let/make + person", async () => {
+    expect(await fixAll("He made me to stay late.")).toBe("He made me stay late.");
+    expect(await fixAll("Please let us to know.")).toBe("Please let us know.");
+  });
+  it("uses -ing after prepositions", async () => {
+    expect(await fixAll("How about go to the beach?")).toBe("How about going to the beach?");
+    expect(await fixAll("He left without say goodbye.")).toBe("He left without saying goodbye.");
+  });
+  it("uses 'to' after decide, agree, hope…", async () => {
+    expect(await fixAll("We decided going by train.")).toBe("We decided to go by train.");
+    expect(await fixAll("I hope meeting you soon.")).toBe("I hope to meet you soon.");
+  });
+  it("leaves correct patterns alone", async () => {
+    for (const t of ["Bear in mind to bring your ID.", "It is considered to be rude.", "They made it to the airport.",
+      "I look forward to your reply.", "He used to drive a bus.", "The knife is used to cut bread.",
+      "What about work on the new wing?", "Without sleep, I can't work.", "The offer was suggested to him.",
+      "She decided going abroad was a mistake.", "We agreed meeting times with the client.",
+      "Everyone is looking forward to lunch.", "The match was postponed to allow repairs."])
+      expect(await vp(t), t).toEqual([]);
+  });
+});
