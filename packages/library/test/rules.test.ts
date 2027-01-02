@@ -37,6 +37,23 @@ describe("new rules", () => {
     expect(await fixAll("It ended.Then we left.")).toBe("It ended. Then we left.");
     expect(await fixAll("Wow!!")).toBe("Wow!");
   });
+  it("punctuation: colons, ?/! spacing, double dots, parentheses", async () => {
+    expect(await fixAll("Note:the office is closed.")).toBe("Note: the office is closed.");
+    expect(await fixAll("Agenda:Budget review.")).toBe("Agenda: Budget review.");
+    expect(await fixAll("Really?she left.")).toBe("Really? she left.");
+    expect(await fixAll("Wow!this is great.")).toBe("Wow! this is great.");
+    expect(await fixAll("Thanks for the gift..")).toBe("Thanks for the gift.");
+    expect(await fixAll("Pens, books etc.. are fine.")).toBe("Pens, books etc. are fine.");
+    expect(await fixAll("I am late ( traffic ) today.")).toBe("I am late (traffic) today.");
+    expect(await fixAll("See the invoice(for March) now.")).toBe("See the invoice (for March) now.");
+  });
+  it("punctuation: leaves code, URLs, times, ratios and emoticons alone", async () => {
+    for (const t of [
+      "Visit https://x.org?ref=home today.", "Search label:bug before filing.", "Mix it 3:1 at 10:30.",
+      "Call max(left, right) in the loop.", "List the friend(s) here.", "Thanks :) and sorry :-(",
+      "He waited... but nobody came.", "Use f(x) = x + 1.",
+    ]) expect(await lib.check(t)).toEqual([]);
+  });
   it("leaves numbers, times, ellipses and abbreviations alone", async () => {
     expect(await lib.check("It costs 1,000 dollars at 10:30 in the U.S. and e.g. here... Wait.")).toEqual([]);
   });
