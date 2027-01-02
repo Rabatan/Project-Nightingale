@@ -28,7 +28,11 @@ export const sentenceCapital: Rule = {
         const next = tokens[i + 1];
         const followedBySpace = !next || next.kind === "space" || next.kind === "newline";
         const abbreviation = t.text === "." && (prevWord.length === 1 || ABBREVIATIONS.has(prevWord.toLowerCase()));
-        if (followedBySpace && !abbreviation) atStart = true;
+        // "call back... but he never did": a lowercase word after an ellipsis continues the sentence.
+        const ellipsis = t.text === "." && tokens[i - 1]?.kind === "punct" && tokens[i - 1]!.text === "." &&
+          tokens[i - 2]?.kind === "punct" && tokens[i - 2]!.text === ".";
+        const ellipsisChar = t.text.includes("…") || t.text === "...";
+        if (followedBySpace && !abbreviation && !ellipsis && !ellipsisChar) atStart = true;
       } else if (t.kind === "newline") {
         atStart = true;
       } else if (t.kind === "number") {

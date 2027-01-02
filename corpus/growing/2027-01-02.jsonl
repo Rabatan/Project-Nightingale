@@ -1,0 +1,55 @@
+{"text": "Dear Sir, kindly find attached the invoice(for March) and please confirm receipt by Friday.", "expect": [{"original": "(", "fix": " ("}], "tags": ["punctuation", "non-native", "en-PK", "email"]}
+{"text": "Bhai, I will reach office late today ( traffic is too much) so start the meeting without me.", "expect": [{"original": " ", "fix": ""}], "tags": ["punctuation", "non-native", "en-IN", "texting"]}
+{"text": "Meeting notes:the client wants the final design by next week.", "expect": [{"original": ":", "fix": ": "}], "tags": ["punctuation", "non-native", "ar", "email"]}
+{"text": "Really?she already left the office without telling anyone.", "expect": [{"original": "?", "fix": "? "}], "tags": ["punctuation", "non-native", "en-PK", "texting"]}
+{"text": "Sorry for the delay!the server was down this morning, but it is fixed now.", "expect": [{"original": "!", "fix": "! "}], "tags": ["punctuation", "non-native", "en-IN", "email"]}
+{"text": "Please share the updated budget sheet with the team..", "expect": [{"original": "..", "fix": "."}], "tags": ["punctuation", "non-native", "ar", "email"]}
+{"text": "We checked the vendor list, the price list, the catalogue etc.. and found three options.", "expect": [{"original": "..", "fix": "."}], "tags": ["punctuation", "non-native", "en-PK", "email"]}
+{"text": "Call me when you reach home (I am waiting ).", "expect": [{"original": " ", "fix": ""}], "tags": ["punctuation", "non-native", "en-PK", "texting"]}
+{"text": "Kindly note:the store will remain closed on Sunday for stock counting.", "expect": [{"original": ":", "fix": ": "}], "tags": ["punctuation", "non-native", "en-IN", "email"]}
+{"text": "Thanks for your patience , we will update you soon.", "expect": [{"original": " ", "fix": ""}], "tags": ["punctuation", "non-native", "ar", "email"]}
+{"text": "Are you coming to the party tonight ?", "expect": [{"original": " ", "fix": ""}], "tags": ["punctuation", "non-native", "en-IN", "texting"]}
+{"text": "Please complete the survey ( it takes two minutes) before Monday.", "expect": [{"original": " ", "fix": ""}], "tags": ["punctuation", "non-native", "ar", "email"]}
+{"text": "Bro!where are you? We are all waiting downstairs.", "expect": [{"original": "!", "fix": "! "}], "tags": ["punctuation", "non-native", "en-PK", "texting"]}
+{"text": "Dear team, the training session is postponed to Thursday.. Kindly adjust your schedule.", "expect": [{"original": "..", "fix": "."}], "tags": ["punctuation", "non-native", "en-IN", "email"]}
+{"text": "The printer on the second floor is not working(since Monday).", "expect": [{"original": "(", "fix": " ("}], "tags": ["punctuation", "non-native", "ar", "email"]}
+{"text": "OK, I will send the file in ten minutes.. Wait for me.", "expect": [{"original": "..", "fix": "."}], "tags": ["punctuation", "non-native", "en-IN", "texting"]}
+{"text": "Please update the attendance register:the HR team needs it by 5 pm.", "expect": [{"original": ":", "fix": ": "}], "tags": ["punctuation", "non-native", "ar", "email"]}
+{"text": "Agenda:Budget review, hiring plan and the new office lease.", "expect": [{"original": ":", "fix": ": "}], "tags": ["punctuation", "non-native", "en-PK", "email"]}
+{"text": "Important:please bring your ID card to the exam hall.", "expect": [{"original": ":", "fix": ": "}], "tags": ["punctuation", "non-native", "en-IN", "academic"]}
+{"text": "Reminder:we have a team lunch on Friday at 1 pm.", "expect": [{"original": ":", "fix": ": "}], "tags": ["punctuation", "non-native", "en-PK", "email"]}
+{"text": "The workshop (organised by the IT department ) starts at ten.", "expect": [{"original": " ", "fix": ""}], "tags": ["punctuation", "non-native", "en-GB", "email"]}
+{"text": "My cousin lives in Dubai ( he works in a bank).", "expect": [{"original": " ", "fix": ""}], "tags": ["punctuation", "non-native", "ar", "texting"]}
+{"text": "Please send the documents(passport copy and CNIC) by tomorrow.", "expect": [{"original": "(", "fix": " ("}], "tags": ["punctuation", "non-native", "en-PK", "email"]}
+{"text": "We will meet at the usual place(near the main gate).", "expect": [{"original": "(", "fix": " ("}], "tags": ["punctuation", "non-native", "en-IN", "texting"]}
+{"text": "Congratulations!you really deserve this promotion.", "expect": [{"original": "!", "fix": "! "}], "tags": ["punctuation", "non-native", "en-IN", "social-media"]}
+{"text": "Why?we already paid the full amount last week.", "expect": [{"original": "?", "fix": "? "}], "tags": ["punctuation", "non-native", "ar", "texting"]}
+{"text": "Thank you so much for the gift..", "expect": [{"original": "..", "fix": "."}], "tags": ["punctuation", "non-native", "en-PK", "texting"]}
+{"text": "The results will be announced on Monday.. Good luck to everyone.", "expect": [{"original": "..", "fix": "."}], "tags": ["punctuation", "non-native", "en-IN", "email"]}
+{"text": "Please bring pens, notebooks, calculators etc.. to the class.", "expect": [{"original": "..", "fix": "."}], "tags": ["punctuation", "non-native", "en-PK", "academic"]}
+{"text": "I have attached the CV for your kind consideration .", "expect": [{"original": " ", "fix": ""}], "tags": ["punctuation", "non-native", "en-IN", "email"]}
+{"text": "Can you call me after the meeting ?", "expect": [{"original": " ", "fix": ""}], "tags": ["punctuation", "non-native", "ar", "texting"]}
+{"text": "Dear Madam , I am writing to request two days of leave.", "expect": [{"original": " ", "fix": ""}], "tags": ["punctuation", "non-native", "en-PK", "email"]}
+{"text": "The flight was delayed ; we reached Lahore at midnight.", "expect": [{"original": " ", "fix": ""}], "tags": ["punctuation", "non-native", "en-PK", "email"]}
+{"text": "Wow!this view from the hotel is amazing.", "expect": [{"original": "!", "fix": "! "}], "tags": ["punctuation", "non-native", "es", "social-media"]}
+{"text": "The meeting has been moved to 5:30 pm on Thursday, so please arrive a few minutes early.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "email"]}
+{"text": "The shuttle departs at 14:00 and returns at 16:30, so book your seat in advance.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "email"]}
+{"text": "The mixture needs a ratio of 3:1 water to concentrate, as stated on the label.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "technical"]}
+{"text": "Many sermons begin with a reading from John 3:16, which is widely quoted.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "academic"]}
+{"text": "Please read the full guidance at https://example.com/a?b=1 before you submit the form.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "email"]}
+{"text": "The final version is saved as report_v2.final.pdf in the shared folder.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "technical"]}
+{"text": "Call `foo()` after the setup step, and then check the value it returns.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "technical"]}
+{"text": "Use `max(left, right)` when you need the larger of the two values.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "technical"]}
+{"text": "The report covers several countries, e.g. the U.S. and Canada, and it was reviewed by Dr. Patel last week.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "academic"]}
+{"text": "The appointment is at 9:30 a.m., so please bring your Ph.D. certificate for verification.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "academic", "en-IN"]}
+{"text": "The ticket cost Rs. 1,500 per person, including lunch and the guided tour.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "en-PK", "social-media"]}
+{"text": "He said he would call back... but he never did.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "texting"]}
+{"text": "Sorry I missed your call :-(", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "texting"]}
+{"text": "You actually forgot the tickets?!", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "social-media"]}
+{"text": "The contract offers two options: (a) renew the lease for a year, or (b) move out at the end of the month.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "email"]}
+{"text": "Please list the friend(s) who will join us on Saturday.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "texting"]}
+{"text": "Our library is open 9:00-5:00, Monday to Friday, and closed on public holidays.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "en-GB", "email"]}
+{"text": "Note: the office will be closed on Friday (Jumma) for maintenance.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "en-PK", "email"]}
+{"text": "She asked, \"Are you coming?\" and then left without waiting.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "email"]}
+{"text": "Go to ../config and open the settings file there.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "technical"]}
+{"text": "Search the tracker for label:bug before you open a new issue.", "expect": [], "tags": ["punctuation", "tricky-correct", "no-false-alarm", "technical"]}
